@@ -46,7 +46,24 @@ from shop_tracker import start_auto_updater
 tele_apihelper.READ_TIMEOUT = 90
 tele_apihelper.CONNECT_TIMEOUT = 30
 
-TELEGRAM_API_TOKEN = "8813664145:AAGQ641OYRt_HFeYoLCO3mgPop0h5TN2MWs"
+def _load_env_file(env_path: Path) -> None:
+    if not env_path.is_file():
+        return
+    for raw_line in env_path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, val = line.split("=", 1)
+        key = key.strip()
+        val = val.strip().strip('"').strip("'")
+        os.environ.setdefault(key, val)
+
+
+_load_env_file(Path(__file__).resolve().parent / ".env")
+TELEGRAM_API_TOKEN = (os.environ.get("TELEGRAM_API_TOKEN") or "").strip()
+
+if not TELEGRAM_API_TOKEN:
+    raise RuntimeError("Missing TELEGRAM_API_TOKEN in .env or environment variables.")
 
 telegram_bot = telebot.TeleBot(TELEGRAM_API_TOKEN)
 
