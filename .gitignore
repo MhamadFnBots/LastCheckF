@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Environment & secrets
+.env
+.env.*
+*secret*
+*token*
+
+# Bot data, folders & local caches
+accounts/
+cache/
+epic_api_responses/
+img/
+MIXEDDOCS/
+bypasser/
+styles/
+badges/
+themes/
+users/
+cosmetic_icons/
+*.log
