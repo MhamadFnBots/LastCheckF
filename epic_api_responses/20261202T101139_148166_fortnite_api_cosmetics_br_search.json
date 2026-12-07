@@ -1,0 +1,3760 @@
+{
+  "tag": "fortnite_api_cosmetics_br_search",
+  "method": "GET",
+  "url": "https://fortnite-api.com/v2/cosmetics/br/search/ids?language=en&id=character_foundkelp_bolt&id=cid_070_athena_commando_m_cupid&id=cid_a_316_athena_commando_m_lateral_k8xd9&id=cid_188_athena_commando_f_streetracerwhite&id=cid_274_athena_commando_m_feathers&id=character_harborsnow&id=cid_166_athena_commando_f_lifeguard&id=character_gatherbelt&id=character_thunderballet&id=character_plankcoverage_c&id=cid_535_athena_commando_m_traveler&id=cid_242_athena_commando_f_bullseye&id=character_snowycoast&id=cid_047_athena_commando_f_holidayreindeer&id=cid_038_athena_commando_m_disco&id=cid_112_athena_commando_m_brite&id=character_steedshimmer_shire&id=character_localtalent_daisy&id=cid_a_102_athena_commando_m_assemblel&id=cid_118_athena_commando_f_valor&id=cid_081_athena_commando_f_space&id=character_futurerabbit&id=character_lilsplit_sprinkles&id=cid_280_athena_commando_m_snowman&id=cid_a_186_athena_commando_m_lars&id=cid_286_athena_commando_f_neoncat&id=cid_085_athena_commando_m_twitch&id=cid_069_athena_commando_f_pinkbear&id=cid_a_046_athena_commando_f_assembler&id=cid_197_athena_commando_f_biker&id=character_squibblysquid&id=character_vilesting_crude&id=character_plankcoverage&id=character_facetblom&id=character_plankcoverway_c&id=cid_150_athena_commando_f_soccergirlc&id=cid_119_athena_commando_f_candy&id=character_plankcoverage_b&id=character_vigorknackgolf&id=cid_351_athena_commando_f_fireelf&id=cid_464_athena_commando_m_flamingo&id=cid_230_athena_commando_m_werewolf&id=cid_293_athena_commando_m_ravenwinter&id=cid_488_athena_commando_m_rustremix&id=cid_a_268_athena_commando_m_assemblek&id=cid_161_athena_commando_m_drift&id=cid_350_athena_commando_m_masterkey&id=character_alpacalean_gel&id=cid_315_athena_commando_m_teriyakifish&id=character_snowknight_helm",
+  "status": 200,
+  "saved_at_utc": "2026-12-02T10:11:39.148205+00:00",
+  "response": {
+    "status": 200,
+    "data": [
+      {
+        "id": "Character_FoundKelp_Bolt",
+        "name": "The Foundation (Reforged)",
+        "description": "He will lead us to victory. One of the Seven.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "The New Seven",
+          "text": "Part of the The New Seven set.",
+          "backendValue": "JusticeWall"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_foundkelp_bolt/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_foundkelp_bolt/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_foundkelp_bolt/wide.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "The Foundation (Reforged)",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "New Classic Foundation",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/progressive/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "Frost-Ready Foundation",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/progressive/stage3.png"
+              },
+              {
+                "tag": "Stage4",
+                "name": "Stealth Tech Foundation",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/progressive/stage4.png"
+              },
+              {
+                "tag": "Stage6",
+                "name": "Ice-Touched Foundation",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/progressive/stage6.png"
+              },
+              {
+                "tag": "Stage5",
+                "name": "Icebreaker Foundation",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/progressive/stage5.png"
+              },
+              {
+                "tag": "Stage7",
+                "name": "Workplace Foundation",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/progressive/stage7.png"
+              }
+            ]
+          },
+          {
+            "channel": "Particle",
+            "type": "Helmet",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/particle/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/particle/stage2.png"
+              }
+            ]
+          },
+          {
+            "channel": "Emissive",
+            "type": "visors",
+            "options": [
+              {
+                "tag": "Emissive1",
+                "name": "At Ease",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/emissive/emissive1.png"
+              },
+              {
+                "tag": "Emissive2",
+                "name": "Combat Elite",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/emissive/emissive2.png"
+              },
+              {
+                "tag": "Emissive3",
+                "name": "Target Locked",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/emissive/emissive3.png"
+              },
+              {
+                "tag": "Emissive4",
+                "name": "Battle Ready",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/emissive/emissive4.png"
+              },
+              {
+                "tag": "Emissive5",
+                "name": "Action Check",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/emissive/emissive5.png"
+              },
+              {
+                "tag": "Emissive6",
+                "name": "Full Power",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_foundkelp_bolt/variants/emissive/emissive6.png"
+              }
+            ]
+          }
+        ],
+        "builtInEmoteIds": [
+          "EID_FoundKelpHelm"
+        ],
+        "added": "2026-03-19T06:29:28Z"
+      },
+      {
+        "id": "CID_070_Athena_Commando_M_Cupid",
+        "name": "Love Ranger",
+        "description": "Aim for the heart.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Royale Hearts",
+          "text": "Part of the Royale Hearts set.",
+          "backendValue": "RoyaleHearts"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "2",
+          "text": "Introduced in Chapter 1, Season 2.",
+          "backendValue": 2
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_070_athena_commando_m_cupid/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_070_athena_commando_m_cupid/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_070_athena_commando_m_cupid/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_070_athena_commando_m_cupid/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_070_athena_commando_m_cupid/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_070_athena_commando_m_cupid/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_cupida/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_cupida/large.png"
+          }
+        },
+        "showcaseVideo": "7rPI4_WheJY",
+        "added": "2019-11-20T12:50:28Z"
+      },
+      {
+        "id": "CID_A_316_Athena_Commando_M_Lateral_K8XD9",
+        "name": "Spider-Man (No Way Home)",
+        "description": "High school was hard enough even before Peter Parker got spider-powers.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "marvel",
+          "displayValue": "MARVEL SERIES",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "series": {
+          "value": "MARVEL SERIES",
+          "colors": [
+            "ed1c24ff",
+            "d60203ff",
+            "b30102ff",
+            "610709ff",
+            "280102ff"
+          ],
+          "backendValue": "MarvelSeries"
+        },
+        "set": {
+          "value": "No Way Home",
+          "text": "Part of the No Way Home set.",
+          "backendValue": "CreepStep"
+        },
+        "introduction": {
+          "chapter": "3",
+          "season": "1",
+          "text": "Introduced in Chapter 3, Season 1.",
+          "backendValue": 19
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_316_athena_commando_m_lateral_k8xd9/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_316_athena_commando_m_lateral_k8xd9/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_316_athena_commando_m_lateral_k8xd9/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_316_athena_commando_m_lateral_k8xd9/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_316_athena_commando_m_lateral_k8xd9/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_316_athena_commando_m_lateral_k8xd9/wide.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Parts",
+            "type": "mask",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Unmasked",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_316_athena_commando_m_lateral_k8xd9/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Mask",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_316_athena_commando_m_lateral_k8xd9/variants/parts/stage2.png"
+              }
+            ]
+          },
+          {
+            "channel": "Material",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "Red & Black Suit",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_316_athena_commando_m_lateral_k8xd9/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Black & Gold Suit",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_a_316_athena_commando_m_lateral_k8xd9/variants/material/mat2.png"
+              }
+            ]
+          }
+        ],
+        "builtInEmoteIds": [
+          "EID_Lateral_7QJD6"
+        ],
+        "showcaseVideo": "r5xyvKvkg5w",
+        "added": "2021-12-16T14:25:26Z"
+      },
+      {
+        "id": "CID_188_Athena_Commando_F_StreetRacerWhite",
+        "name": "Whiteout",
+        "description": "Break away from the pack.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Vanishing Point",
+          "text": "Part of the Vanishing Point set.",
+          "backendValue": "StreetRacerWhite"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "5",
+          "text": "Introduced in Chapter 1, Season 5.",
+          "backendValue": 5
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_188_athena_commando_f_streetracerwhite/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_188_athena_commando_f_streetracerwhite/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_188_athena_commando_f_streetracerwhite/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_188_athena_commando_f_streetracerwhite/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_188_athena_commando_f_streetracerwhite/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_188_athena_commando_f_streetracerwhite/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_streetracerwhiteb/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_streetracerwhiteb/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Parts",
+            "type": "HEADGEAR",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "HELMET",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_188_athena_commando_f_streetracerwhite/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "NO HELMET",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_188_athena_commando_f_streetracerwhite/variants/parts/stage2.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "FrF5uJE7dCI",
+        "added": "2019-11-20T12:50:19Z"
+      },
+      {
+        "id": "CID_274_Athena_Commando_M_Feathers",
+        "name": "Tender Defender",
+        "description": "Protect your nuggets.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Fowl Play",
+          "text": "Part of the Fowl Play set.",
+          "backendValue": "Feathers"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "6",
+          "text": "Introduced in Chapter 1, Season 6.",
+          "backendValue": 6
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_274_athena_commando_m_feathers/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_274_athena_commando_m_feathers/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_274_athena_commando_m_feathers/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_274_athena_commando_m_feathers/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_274_athena_commando_m_feathers/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_274_athena_commando_m_feathers/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_tenderdefender/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_tenderdefender/large.png"
+          }
+        },
+        "metaTags": [
+          "Cosmetics.Emote.CharacterGroup.BigHead"
+        ],
+        "showcaseVideo": "2kzCDRxZvks",
+        "added": "2019-11-20T12:50:11Z"
+      },
+      {
+        "id": "Character_HarborSnow",
+        "name": "Yeddy",
+        "description": "Yeddy's always ready.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "1",
+          "text": "Introduced in Chapter 7, Season 1.",
+          "backendValue": 39
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_harborsnow/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_harborsnow/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_harborsnow/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_harborsnow/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_harborsnow/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_harborsnow/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_harborsnow/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_harborsnow/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Parts",
+            "type": "Glasses",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_harborsnow/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_harborsnow/variants/parts/stage2.png"
+              }
+            ]
+          },
+          {
+            "channel": "Material",
+            "type": "Reactive",
+            "options": [
+              {
+                "tag": "Mat0",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_harborsnow/variants/material/mat0.png"
+              },
+              {
+                "tag": "Mat1",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_harborsnow/variants/material/mat1.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-03-18T11:00:14Z"
+      },
+      {
+        "id": "CID_166_Athena_Commando_F_Lifeguard",
+        "name": "Sun Strider",
+        "description": "It's all fun in the sun.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Rescue Patrol",
+          "text": "Part of the Rescue Patrol set.",
+          "backendValue": "Lifeguard"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "5",
+          "text": "Introduced in Chapter 1, Season 5.",
+          "backendValue": 5
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_166_athena_commando_f_lifeguard/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_166_athena_commando_f_lifeguard/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_166_athena_commando_f_lifeguard/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_166_athena_commando_f_lifeguard/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_166_athena_commando_f_lifeguard/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_166_athena_commando_f_lifeguard/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_summerheroesb/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_summerheroesb/large.png"
+          }
+        },
+        "showcaseVideo": "QMKKAzWaIeU",
+        "added": "2019-11-20T12:50:20Z"
+      },
+      {
+        "id": "Character_GatherBelt",
+        "name": "Jess",
+        "description": "Never mess with an Outlander.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_gatherbelt/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_gatherbelt/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_gatherbelt/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_gatherbelt/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_gatherbelt/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_gatherbelt/wide.png"
+          }
+        },
+        "added": "2026-04-16T08:20:44Z"
+      },
+      {
+        "id": "Character_ThunderBallet",
+        "name": "Corascana",
+        "description": "Watch the dancing of the storm.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "series": {
+          "value": "CREW SERIES",
+          "colors": [
+            "bacaf2ff",
+            "bacaf2ff",
+            "b30102ff",
+            "3f386dff",
+            "3f386dff"
+          ],
+          "backendValue": "CrewSeries"
+        },
+        "set": {
+          "value": "Storm Dancer",
+          "text": "Part of the Storm Dancer set.",
+          "backendValue": "FrigidWings"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_thunderballet/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_thunderballet/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_thunderballet/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_thunderballet/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_thunderballet/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_thunderballet/wide.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "Corascana",
+                "unlockRequirements": "Corascana",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_thunderballet/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Dawnlight Legacy",
+                "unlockRequirements": "Corascana",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_thunderballet/variants/material/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "Auric Legacy",
+                "unlockRequirements": "Corascana",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_thunderballet/variants/material/mat3.png"
+              },
+              {
+                "tag": "Mat4",
+                "name": "Phase Legacy",
+                "unlockRequirements": "Corascana",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_thunderballet/variants/material/mat4.png"
+              },
+              {
+                "tag": "Mat5",
+                "name": "Rimebound Legacy",
+                "unlockRequirements": "Corascana",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_thunderballet/variants/material/mat5.png"
+              },
+              {
+                "tag": "Mat6",
+                "name": "Cosmic Legacy",
+                "unlockRequirements": "Corascana",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_thunderballet/variants/material/mat6.png"
+              }
+            ]
+          },
+          {
+            "channel": "Parts",
+            "type": "reactivity",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "on",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_thunderballet/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_thunderballet/variants/parts/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-05-14T10:11:56Z"
+      },
+      {
+        "id": "Character_PlankCoverAge_C",
+        "name": "Kickdown",
+        "description": "Command the circuit.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "F1 Racers",
+          "text": "Part of the F1 Racers set.",
+          "backendValue": "BronzeLoud"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "6",
+          "text": "Introduced in Chapter 6, Season 6.",
+          "backendValue": 38
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_plankcoverage_c/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_plankcoverage_c/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_plankcoverage_c/wide.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "Fortnite",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Aston Martin F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/variants/material/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "Mercedes-AMG F1 Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/variants/material/mat3.png"
+              },
+              {
+                "tag": "Mat4",
+                "name": "KICK Sauber F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/variants/material/mat4.png"
+              },
+              {
+                "tag": "Mat5",
+                "name": "Williams Racing",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/variants/material/mat5.png"
+              },
+              {
+                "tag": "Mat6",
+                "name": "Haas F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/variants/material/mat6.png"
+              },
+              {
+                "tag": "Mat7",
+                "name": "Alpine F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/variants/material/mat7.png"
+              },
+              {
+                "tag": "Mat8",
+                "name": "Red Bull Racing",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/variants/material/mat8.png"
+              },
+              {
+                "tag": "Mat9",
+                "name": "Scuderia Ferrari",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/variants/material/mat9.png"
+              },
+              {
+                "tag": "Mat10",
+                "name": "McLaren F1 Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/variants/material/mat10.png"
+              },
+              {
+                "tag": "Mat11",
+                "name": "Racing Bulls F1 Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/variants/material/mat11.png"
+              }
+            ]
+          },
+          {
+            "channel": "Parts",
+            "type": "Helmet",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_c/variants/parts/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-11-19T22:20:50Z"
+      },
+      {
+        "id": "CID_535_Athena_Commando_M_Traveler",
+        "name": "Zorgoton",
+        "description": "Freed from the lab, and out for justice.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "UFO",
+          "text": "Part of the UFO set.",
+          "backendValue": "AbandonedCrowd"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "X",
+          "text": "Introduced in Chapter 1, Season X.",
+          "backendValue": 10
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_535_athena_commando_m_traveler/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_535_athena_commando_m_traveler/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_535_athena_commando_m_traveler/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_535_athena_commando_m_traveler/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_535_athena_commando_m_traveler/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_535_athena_commando_m_traveler/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_traveler/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_traveler/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "STYLE",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "DEFAULT",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_535_athena_commando_m_traveler/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "DARK",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_535_athena_commando_m_traveler/variants/material/mat2.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "MILUrkd6GXM",
+        "added": "2019-11-20T12:49:50Z"
+      },
+      {
+        "id": "CID_242_Athena_Commando_F_Bullseye",
+        "name": "Bullseye",
+        "description": "I never miss.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Bullseye",
+          "text": "Part of the Bullseye set.",
+          "backendValue": "Bullseye"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "6",
+          "text": "Introduced in Chapter 1, Season 6.",
+          "backendValue": 6
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_242_athena_commando_f_bullseye/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_242_athena_commando_f_bullseye/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_242_athena_commando_f_bullseye/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_242_athena_commando_f_bullseye/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_242_athena_commando_f_bullseye/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_242_athena_commando_f_bullseye/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_bullseyeb/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_bullseyeb/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "STYLE",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "DEFAULT",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_242_athena_commando_f_bullseye/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "PIXEL HEART",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_242_athena_commando_f_bullseye/variants/material/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "TECH",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_242_athena_commando_f_bullseye/variants/material/mat3.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "aIP2JjxqxPE",
+        "added": "2019-11-20T12:50:14Z"
+      },
+      {
+        "id": "Character_SnowyCoast",
+        "name": "Kickoff Yeddy",
+        "description": "Yeddy's ready for the play.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_snowycoast/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_snowycoast/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_snowycoast/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_snowycoast/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_snowycoast/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_snowycoast/wide.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "Reactive",
+            "options": [
+              {
+                "tag": "Mat0",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowycoast/variants/material/mat0.png"
+              },
+              {
+                "tag": "Mat1",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowycoast/variants/material/mat1.png"
+              }
+            ]
+          },
+          {
+            "channel": "Parts",
+            "type": "Glasses",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowycoast/variants/parts/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowycoast/variants/parts/mat2.png"
+              }
+            ]
+          }
+        ],
+        "metaTags": [
+          "Cosmetics.Emote.CharacterGroup.BigHead"
+        ],
+        "showcaseVideo": "ULtz2qqy5ko",
+        "added": "2026-07-16T08:32:04Z"
+      },
+      {
+        "id": "CID_047_Athena_Commando_F_HolidayReindeer",
+        "name": "Red-Nosed Raider",
+        "description": "It's time for some reindeer games.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "1",
+          "text": "Introduced in Chapter 1, Season 1.",
+          "backendValue": 1
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_047_athena_commando_f_holidayreindeer/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_047_athena_commando_f_holidayreindeer/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_047_athena_commando_f_holidayreindeer/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_047_athena_commando_f_holidayreindeer/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_047_athena_commando_f_holidayreindeer/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_047_athena_commando_f_holidayreindeer/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_holidayreindeer/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_holidayreindeer/large.png"
+          }
+        },
+        "showcaseVideo": "RfQfJVMZNE0",
+        "added": "2019-11-20T12:50:28Z"
+      },
+      {
+        "id": "CID_038_Athena_Commando_M_Disco",
+        "name": "Funk Ops",
+        "description": "Boogie on down to umbrella town.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Fortnite Fever",
+          "text": "Part of the Fortnite Fever set.",
+          "backendValue": "FortniteFever"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "1",
+          "text": "Introduced in Chapter 1, Season 1.",
+          "backendValue": 1
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_038_athena_commando_m_disco/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_038_athena_commando_m_disco/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_038_athena_commando_m_disco/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_038_athena_commando_m_disco/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_038_athena_commando_m_disco/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_038_athena_commando_m_disco/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_discoa/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_discoa/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Parts",
+            "type": "STYLE",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "DEFAULT",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_038_athena_commando_m_disco/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "NEW GLASSES",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_038_athena_commando_m_disco/variants/parts/stage2.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "6hB4NctAJoc",
+        "added": "2019-11-20T12:50:30Z"
+      },
+      {
+        "id": "CID_112_Athena_Commando_M_Brite",
+        "name": "Brite Gunner",
+        "description": "Look on the bright side.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Sunshine And Rainbows",
+          "text": "Part of the Sunshine And Rainbows set.",
+          "backendValue": "SunshineAndRainbows"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "3",
+          "text": "Introduced in Chapter 1, Season 3.",
+          "backendValue": 3
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_112_athena_commando_m_brite/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_112_athena_commando_m_brite/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_112_athena_commando_m_brite/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_112_athena_commando_m_brite/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_112_athena_commando_m_brite/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_112_athena_commando_m_brite/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_brightgunner/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_brightgunner/large.png"
+          }
+        },
+        "showcaseVideo": "oU55Ge1tj8Y",
+        "added": "2019-11-20T12:50:25Z"
+      },
+      {
+        "id": "Character_SteedShimmer_Shire",
+        "name": "Dasha",
+        "description": "Rules are made to be broken.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Rowdy Reputation",
+          "text": "Part of the Rowdy Reputation set.",
+          "backendValue": "RopeSlide"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_steedshimmer_shire/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_steedshimmer_shire/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_steedshimmer_shire/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_steedshimmer_shire/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_steedshimmer_shire/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_steedshimmer_shire/wide.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Dasha",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_steedshimmer_shire/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Tactical Dasha",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_steedshimmer_shire/variants/progressive/stage2.png"
+              }
+            ]
+          },
+          {
+            "channel": "Parts",
+            "type": "Helmet",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_steedshimmer_shire/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "on",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_steedshimmer_shire/variants/parts/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-03-19T06:29:28Z"
+      },
+      {
+        "id": "Character_LocalTalent_Daisy",
+        "name": "Heatwave PJ",
+        "description": "Hit 'em with the beat.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Radio Runner",
+          "text": "Part of the Radio Runner set.",
+          "backendValue": "BasinForge"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_localtalent_daisy/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_localtalent_daisy/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_localtalent_daisy/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_localtalent_daisy/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_localtalent_daisy/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_localtalent_daisy/wide.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Heatwave PJ",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_localtalent_daisy/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Nightlife PJ",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_localtalent_daisy/variants/progressive/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "DJ PJ",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_localtalent_daisy/variants/progressive/stage3.png"
+              }
+            ]
+          },
+          {
+            "channel": "Emissive",
+            "type": "reactivity",
+            "options": [
+              {
+                "tag": "Emissive1",
+                "name": "on",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_localtalent_daisy/variants/emissive/emissive1.png"
+              }
+            ]
+          },
+          {
+            "channel": "Particle",
+            "type": "Super Level",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_localtalent_daisy/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Bright Runner PJ",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_localtalent_daisy/variants/particle/particle2.png"
+              },
+              {
+                "tag": "Particle3",
+                "name": "Darkwave PJ",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_localtalent_daisy/variants/particle/particle3.png"
+              },
+              {
+                "tag": "Particle4",
+                "name": "Astral Flare PJ",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_localtalent_daisy/variants/particle/particle4.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-06-06T03:03:15Z"
+      },
+      {
+        "id": "CID_A_102_Athena_Commando_M_AssembleL",
+        "name": "Lok-Bot",
+        "description": "A robot finding his way in the world.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Lok-Bot",
+          "text": "Part of the Lok-Bot set.",
+          "backendValue": "KeyBot"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "7",
+          "text": "Introduced in Chapter 2, Season 7.",
+          "backendValue": 17
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_102_athena_commando_m_assemblel/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_102_athena_commando_m_assemblel/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_102_athena_commando_m_assemblel/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_102_athena_commando_m_assemblel/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_102_athena_commando_m_assemblel/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_102_athena_commando_m_assemblel/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_assemblel/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_assemblel/large.png"
+          }
+        },
+        "metaTags": [
+          "Cosmetics.MetaTags.Special.BigHeadHelm"
+        ],
+        "added": "2021-05-25T08:48:30Z"
+      },
+      {
+        "id": "CID_118_Athena_Commando_F_Valor",
+        "name": "Valor",
+        "description": "A beacon for hope.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Valiant",
+          "text": "Part of the Valiant set.",
+          "backendValue": "Valiant"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "4",
+          "text": "Introduced in Chapter 1, Season 4.",
+          "backendValue": 4
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_118_athena_commando_f_valor/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_118_athena_commando_f_valor/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_118_athena_commando_f_valor/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_118_athena_commando_f_valor/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_118_athena_commando_f_valor/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_118_athena_commando_f_valor/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_valor/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_valor/large.png"
+          }
+        },
+        "showcaseVideo": "Sf6PlLTeRPo",
+        "added": "2019-11-20T12:50:24Z"
+      },
+      {
+        "id": "CID_081_Athena_Commando_F_Space",
+        "name": "Moonwalker",
+        "description": "Boldly going for victory.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Space Explorers",
+          "text": "Part of the Space Explorers set.",
+          "backendValue": "SpaceExplorers"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "3",
+          "text": "Introduced in Chapter 1, Season 3.",
+          "backendValue": 3
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_081_athena_commando_f_space/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_081_athena_commando_f_space/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_081_athena_commando_f_space/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_081_athena_commando_f_space/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_081_athena_commando_f_space/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_081_athena_commando_f_space/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_astronaut/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_astronaut/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Parts",
+            "type": "STYLE",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "DEFAULT",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_081_athena_commando_f_space/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "VISOR DOWN",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_081_athena_commando_f_space/variants/parts/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "NO HELMET",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_081_athena_commando_f_space/variants/parts/stage3.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "MH2fuQ_8qoM",
+        "added": "2019-11-20T12:50:27Z"
+      },
+      {
+        "id": "Character_FutureRabbit",
+        "name": "Bunnii O'Hare",
+        "description": "The fastest Hopper on the circuit.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "series": {
+          "value": "CREW SERIES",
+          "colors": [
+            "bacaf2ff",
+            "bacaf2ff",
+            "b30102ff",
+            "3f386dff",
+            "3f386dff"
+          ],
+          "backendValue": "CrewSeries"
+        },
+        "set": {
+          "value": "Hopper Extraordinaire",
+          "text": "Part of the Hopper Extraordinaire set.",
+          "backendValue": "EquinoxMaximum"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_futurerabbit/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_futurerabbit/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_futurerabbit/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_futurerabbit/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_futurerabbit/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_futurerabbit/wide.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "Bunnii O'Hare",
+                "unlockRequirements": "Bunnii O'Hare",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_futurerabbit/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Hopper's Legacy",
+                "unlockRequirements": "Bunnii O'Hare",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_futurerabbit/variants/material/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "Auric Legacy",
+                "unlockRequirements": "Bunnii O'Hare",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_futurerabbit/variants/material/mat3.png"
+              },
+              {
+                "tag": "Mat4",
+                "name": "Phase Legacy",
+                "unlockRequirements": "Bunnii O'Hare",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_futurerabbit/variants/material/mat4.png"
+              },
+              {
+                "tag": "Mat5",
+                "name": "Rimebound Legacy",
+                "unlockRequirements": "Bunnii O'Hare",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_futurerabbit/variants/material/mat5.png"
+              },
+              {
+                "tag": "Mat6",
+                "name": "Cosmic Legacy",
+                "unlockRequirements": "Bunnii O'Hare",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_futurerabbit/variants/material/mat6.png"
+              }
+            ]
+          },
+          {
+            "channel": "Parts",
+            "type": "Hood",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_futurerabbit/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_futurerabbit/variants/parts/stage2.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "yrI7KFtcts8",
+        "added": "2026-06-25T12:03:20Z"
+      },
+      {
+        "id": "Character_LilSplit_Sprinkles",
+        "name": "Lil Split",
+        "description": "This split is bananas.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Splittin' Image",
+          "text": "Part of the Splittin' Image set.",
+          "backendValue": "ExactPicture"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "OG",
+          "text": "Introduced in Chapter 4, Season OG.",
+          "backendValue": 27
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_lilsplit_sprinkles/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_lilsplit_sprinkles/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_lilsplit_sprinkles/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_lilsplit_sprinkles/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_lilsplit_sprinkles/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_lilsplit_sprinkles/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_lilsplit_sprinkles/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_lilsplit_sprinkles/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Lil Split",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_lilsplit_sprinkles/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Strawberry Lil Split",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_lilsplit_sprinkles/variants/progressive/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "Matcha Lil Split",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_lilsplit_sprinkles/variants/progressive/stage3.png"
+              },
+              {
+                "tag": "Stage4",
+                "name": "Hot Fudge Lil Split",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_lilsplit_sprinkles/variants/progressive/stage4.png"
+              },
+              {
+                "tag": "Stage5",
+                "name": "Time Breaker Lil Split",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_lilsplit_sprinkles/variants/progressive/stage5.png"
+              }
+            ]
+          },
+          {
+            "channel": "Material",
+            "type": "headphones",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_lilsplit_sprinkles/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "on",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_lilsplit_sprinkles/variants/material/mat2.png"
+              }
+            ]
+          },
+          {
+            "channel": "Particle",
+            "type": "Shutter Shades",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_lilsplit_sprinkles/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "on",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_lilsplit_sprinkles/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "metaTags": [
+          "Cosmetics.Emote.CharacterGroup.Banana",
+          "Cosmetics.MetaTags.Special.BodySwap.Full"
+        ],
+        "added": "2023-11-03T09:12:39Z"
+      },
+      {
+        "id": "CID_280_Athena_Commando_M_Snowman",
+        "name": "Slushy Soldier",
+        "description": "Make every day a snow day.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_280_athena_commando_m_snowman/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_280_athena_commando_m_snowman/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_280_athena_commando_m_snowman/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_280_athena_commando_m_snowman/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_280_athena_commando_m_snowman/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_280_athena_commando_m_snowman/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_snowman/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_snowman/large.png"
+          }
+        },
+        "metaTags": [
+          "Cosmetics.MetaTags.Special.BigHeadHelm"
+        ],
+        "showcaseVideo": "g444sEGasR4",
+        "added": "2019-11-20T12:48:08Z"
+      },
+      {
+        "id": "CID_A_186_Athena_Commando_M_Lars",
+        "name": "Lars",
+        "description": "Storm scientist and founding member of Steel Wool.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Steel Wool",
+          "text": "Part of the Steel Wool set.",
+          "backendValue": "MetalSheep"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "7",
+          "text": "Introduced in Chapter 2, Season 7.",
+          "backendValue": 17
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_186_athena_commando_m_lars/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_186_athena_commando_m_lars/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_186_athena_commando_m_lars/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_186_athena_commando_m_lars/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_186_athena_commando_m_lars/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_186_athena_commando_m_lars/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_lars/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_lars/large.png"
+          }
+        },
+        "added": "2021-08-17T08:35:25Z"
+      },
+      {
+        "id": "CID_286_Athena_Commando_F_NeonCat",
+        "name": "Lynx",
+        "description": "Who needs nine lives when one is enough?",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Lynx",
+          "text": "Part of the Lynx set.",
+          "backendValue": "NeonCat"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_286_athena_commando_f_neoncat/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_286_athena_commando_f_neoncat/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_286_athena_commando_f_neoncat/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_286_athena_commando_f_neoncat/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_286_athena_commando_f_neoncat/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_286_athena_commando_f_neoncat/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_neoncat/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_neoncat/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Parts",
+            "type": "STAGE",
+            "options": [
+              {
+                "tag": "Stage0",
+                "name": "Stage 1",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_286_athena_commando_f_neoncat/variants/parts/stage0.png"
+              },
+              {
+                "tag": "Stage1",
+                "name": "Stage 2",
+                "unlockRequirements": "Earn 30,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_286_athena_commando_f_neoncat/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Stage 3",
+                "unlockRequirements": "Earn 125,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_286_athena_commando_f_neoncat/variants/parts/stage2.png"
+              },
+              {
+                "tag": "Stage4",
+                "name": "Stage 3 - NO PONYTAIL",
+                "unlockRequirements": "Earn 125,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_286_athena_commando_f_neoncat/variants/parts/stage4.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "Stage 4",
+                "unlockRequirements": "Earn 325,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_286_athena_commando_f_neoncat/variants/parts/stage3.png"
+              },
+              {
+                "tag": "Stage5",
+                "name": "Stage 4 - NO PONYTAIL",
+                "unlockRequirements": "Earn 325,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_286_athena_commando_f_neoncat/variants/parts/stage5.png"
+              }
+            ]
+          },
+          {
+            "channel": "Particle",
+            "type": "CLOTHING",
+            "options": [
+              {
+                "tag": "Mat0",
+                "name": "Default",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_286_athena_commando_f_neoncat/variants/particle/mat0.png"
+              },
+              {
+                "tag": "Mat1",
+                "name": "Red",
+                "unlockRequirements": "Complete 15 Weekly Challenges",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_286_athena_commando_f_neoncat/variants/particle/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Blue",
+                "unlockRequirements": "Complete 35 Weekly Challenges",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_286_athena_commando_f_neoncat/variants/particle/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "Black",
+                "unlockRequirements": "Complete 55 Weekly Challenges",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_286_athena_commando_f_neoncat/variants/particle/mat3.png"
+              }
+            ]
+          }
+        ],
+        "metaTags": [
+          "Cosmetics.MetaTags.Trait.NeckOnBody"
+        ],
+        "showcaseVideo": "Z_zvRP64M3o",
+        "added": "2019-11-20T12:50:11Z"
+      },
+      {
+        "id": "CID_085_Athena_Commando_M_Twitch",
+        "name": "Sub Commander",
+        "description": "Show 'em how it's done.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "3",
+          "text": "Introduced in Chapter 1, Season 3.",
+          "backendValue": 3
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_085_athena_commando_m_twitch/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_085_athena_commando_m_twitch/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_085_athena_commando_m_twitch/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_085_athena_commando_m_twitch/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_085_athena_commando_m_twitch/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_085_athena_commando_m_twitch/wide.png"
+          }
+        },
+        "added": "2019-11-20T12:50:27Z"
+      },
+      {
+        "id": "CID_069_Athena_Commando_F_PinkBear",
+        "name": "Cuddle Team Leader",
+        "description": "Hug it out.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Royale Hearts",
+          "text": "Part of the Royale Hearts set.",
+          "backendValue": "RoyaleHearts"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "2",
+          "text": "Introduced in Chapter 1, Season 2.",
+          "backendValue": 2
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_069_athena_commando_f_pinkbear/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_069_athena_commando_f_pinkbear/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_069_athena_commando_f_pinkbear/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_069_athena_commando_f_pinkbear/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_069_athena_commando_f_pinkbear/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_069_athena_commando_f_pinkbear/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_pinkbear/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_pinkbear/large.png"
+          }
+        },
+        "searchTags": [
+          "Pink",
+          "Bear"
+        ],
+        "metaTags": [
+          "Cosmetics.Emote.CharacterGroup.BigHead"
+        ],
+        "showcaseVideo": "xcQafbsgVvk",
+        "added": "2019-11-20T12:50:28Z"
+      },
+      {
+        "id": "CID_A_046_Athena_Commando_F_AssembleR",
+        "name": "Robo-Ray",
+        "description": "Robot chassis for extended field operations.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "#17",
+          "text": "Part of the #17 set.",
+          "backendValue": "NumberSeventeen"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "6",
+          "text": "Introduced in Chapter 2, Season 6.",
+          "backendValue": 16
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_046_athena_commando_f_assembler/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_046_athena_commando_f_assembler/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_046_athena_commando_f_assembler/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_046_athena_commando_f_assembler/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_046_athena_commando_f_assembler/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_046_athena_commando_f_assembler/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_assembler/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_assembler/large.png"
+          }
+        },
+        "showcaseVideo": "CIBwyrfaEN4",
+        "added": "2021-03-17T11:14:28Z"
+      },
+      {
+        "id": "CID_197_Athena_Commando_F_Biker",
+        "name": "Chopper",
+        "description": "No one crosses Chopper and rides away.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Biker Brigade",
+          "text": "Part of the Biker Brigade set.",
+          "backendValue": "Biker"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "5",
+          "text": "Introduced in Chapter 1, Season 5.",
+          "backendValue": 5
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_197_athena_commando_f_biker/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_197_athena_commando_f_biker/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_197_athena_commando_f_biker/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_197_athena_commando_f_biker/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_197_athena_commando_f_biker/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_197_athena_commando_f_biker/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_biker01/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_biker01/large.png"
+          }
+        },
+        "showcaseVideo": "W-VA59_k2EU",
+        "added": "2019-11-20T12:50:19Z"
+      },
+      {
+        "id": "Character_SquibblySquid",
+        "name": "Squibbly",
+        "description": "Fishstick can Ink himself.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Squibbly Society",
+          "text": "Part of the Squibbly Society set.",
+          "backendValue": "TentacleGale"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_squibblysquid/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_squibblysquid/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_squibblysquid/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_squibblysquid/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_squibblysquid/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_squibblysquid/wide.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Squibbly",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_squibblysquid/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Dread Punisher Squibbly",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_squibblysquid/variants/progressive/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "Squibbly Chef",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_squibblysquid/variants/progressive/stage3.png"
+              }
+            ]
+          },
+          {
+            "channel": "Particle",
+            "type": "Super Level",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_squibblysquid/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Zero Shard",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_squibblysquid/variants/particle/particle2.png"
+              },
+              {
+                "tag": "Particle3",
+                "name": "Green Nebula",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_squibblysquid/variants/particle/particle3.png"
+              },
+              {
+                "tag": "Particle4",
+                "name": "Frigid Glow",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_squibblysquid/variants/particle/particle4.png"
+              }
+            ]
+          }
+        ],
+        "metaTags": [
+          "Cosmetics.Emote.CharacterGroup.BigHead"
+        ],
+        "added": "2026-03-19T06:29:28Z"
+      },
+      {
+        "id": "Character_VileSting_Crude",
+        "name": "The Order (Reforged)",
+        "description": "Her perseverance will save us all. One of the Seven.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "The New Seven",
+          "text": "Part of the The New Seven set.",
+          "backendValue": "JusticeWall"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_vilesting_crude/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_vilesting_crude/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_vilesting_crude/wide.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "The Order (Reforged)",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Stealth Tech Order",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/progressive/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "Ultraviolet Order",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/progressive/stage3.png"
+              }
+            ]
+          },
+          {
+            "channel": "Parts",
+            "type": "Helmet",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/parts/stage2.png"
+              }
+            ]
+          },
+          {
+            "channel": "Emissive",
+            "type": "visors",
+            "options": [
+              {
+                "tag": "Emissive1",
+                "name": "Situational Scan",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/emissive/emissive1.png"
+              },
+              {
+                "tag": "Emissive2",
+                "name": "Focus Fire",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/emissive/emissive2.png"
+              },
+              {
+                "tag": "Emissive3",
+                "name": "Target Locked",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/emissive/emissive3.png"
+              },
+              {
+                "tag": "Emissive4",
+                "name": "At Ease",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/emissive/emissive4.png"
+              },
+              {
+                "tag": "Emissive5",
+                "name": "Combat Elite",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/emissive/emissive5.png"
+              },
+              {
+                "tag": "Emissive6",
+                "name": "Battle Blossom",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/emissive/emissive6.png"
+              }
+            ]
+          },
+          {
+            "channel": "Particle",
+            "type": "Super Level",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Zero Shard",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/particle/particle2.png"
+              },
+              {
+                "tag": "Particle3",
+                "name": "Green Nebula",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/particle/particle3.png"
+              },
+              {
+                "tag": "Particle4",
+                "name": "Frigid Glow",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vilesting_crude/variants/particle/particle4.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-03-19T06:29:28Z"
+      },
+      {
+        "id": "Character_PlankCoverAge",
+        "name": "Torque",
+        "description": "Victory is always in sight.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "F1 Racers",
+          "text": "Part of the F1 Racers set.",
+          "backendValue": "BronzeLoud"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "6",
+          "text": "Introduced in Chapter 6, Season 6.",
+          "backendValue": 38
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_plankcoverage/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_plankcoverage/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_plankcoverage/wide.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "Fortnite",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Aston Martin F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/variants/material/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "Mercedes-AMG F1 Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/variants/material/mat3.png"
+              },
+              {
+                "tag": "Mat4",
+                "name": "KICK Sauber F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/variants/material/mat4.png"
+              },
+              {
+                "tag": "Mat5",
+                "name": "Williams Racing",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/variants/material/mat5.png"
+              },
+              {
+                "tag": "Mat6",
+                "name": "Haas F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/variants/material/mat6.png"
+              },
+              {
+                "tag": "Mat7",
+                "name": "Alpine F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/variants/material/mat7.png"
+              },
+              {
+                "tag": "Mat8",
+                "name": "Red Bull Racing",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/variants/material/mat8.png"
+              },
+              {
+                "tag": "Mat9",
+                "name": "Scuderia Ferrari",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/variants/material/mat9.png"
+              },
+              {
+                "tag": "Mat10",
+                "name": "McLaren F1 Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/variants/material/mat10.png"
+              },
+              {
+                "tag": "Mat11",
+                "name": "Racing Bulls F1 Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/variants/material/mat11.png"
+              }
+            ]
+          },
+          {
+            "channel": "Parts",
+            "type": "Helmet",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage/variants/parts/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-11-19T22:20:50Z"
+      },
+      {
+        "id": "Character_FacetBlom",
+        "name": "Genji",
+        "description": "Cyborg ninja of legend.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "gaminglegends",
+          "displayValue": "Gaming Legends Series",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "series": {
+          "value": "Gaming Legends Series",
+          "colors": [
+            "8078ffff",
+            "5328d6ff",
+            "3e1398ff",
+            "28085fff",
+            "0d0027ff"
+          ],
+          "backendValue": "PlatformSeries"
+        },
+        "set": {
+          "value": "Overwatch",
+          "text": "Part of the Overwatch set.",
+          "backendValue": "AlpineSaturn"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_facetblom/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_facetblom/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_facetblom/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_facetblom/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_facetblom/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_facetblom/wide.png"
+          }
+        },
+        "showcaseVideo": "TLsJdBZqP_U",
+        "added": "2026-05-14T09:00:00Z"
+      },
+      {
+        "id": "Character_PlankCoverWay_C",
+        "name": "RPM",
+        "description": "Nothing beats the thrill of the race.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "F1 Racers",
+          "text": "Part of the F1 Racers set.",
+          "backendValue": "BronzeLoud"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "6",
+          "text": "Introduced in Chapter 6, Season 6.",
+          "backendValue": 38
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_plankcoverway_c/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_plankcoverway_c/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_plankcoverway_c/wide.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "Fortnite",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Aston Martin F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/variants/material/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "Mercedes-AMG F1 Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/variants/material/mat3.png"
+              },
+              {
+                "tag": "Mat4",
+                "name": "KICK Sauber F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/variants/material/mat4.png"
+              },
+              {
+                "tag": "Mat5",
+                "name": "Williams Racing",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/variants/material/mat5.png"
+              },
+              {
+                "tag": "Mat6",
+                "name": "Haas F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/variants/material/mat6.png"
+              },
+              {
+                "tag": "Mat7",
+                "name": "Alpine F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/variants/material/mat7.png"
+              },
+              {
+                "tag": "Mat8",
+                "name": "Red Bull Racing",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/variants/material/mat8.png"
+              },
+              {
+                "tag": "Mat9",
+                "name": "Scuderia Ferrari",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/variants/material/mat9.png"
+              },
+              {
+                "tag": "Mat10",
+                "name": "McLaren F1 Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/variants/material/mat10.png"
+              },
+              {
+                "tag": "Mat11",
+                "name": "Racing Bulls F1 Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/variants/material/mat11.png"
+              }
+            ]
+          },
+          {
+            "channel": "Parts",
+            "type": "Helmet",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverway_c/variants/parts/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-11-19T22:20:50Z"
+      },
+      {
+        "id": "CID_150_Athena_Commando_F_SoccerGirlC",
+        "name": "Finesse Finisher",
+        "description": "Represent your country in style!",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Goalbound",
+          "text": "Part of the Goalbound set.",
+          "backendValue": "Soccer"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "4",
+          "text": "Introduced in Chapter 1, Season 4.",
+          "backendValue": 4
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_150_athena_commando_f_soccergirlc/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_150_athena_commando_f_soccergirlc/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_150_athena_commando_f_soccergirlc/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_soccergirl_c/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_soccergirl_c/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "JerseyColor",
+            "type": "REPRESENTING COUNTRY",
+            "options": [
+              {
+                "tag": "Fortnite",
+                "name": "FORTNITE",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/fortnite.png"
+              },
+              {
+                "tag": "Argentina",
+                "name": "ARGENTINA",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/argentina.png"
+              },
+              {
+                "tag": "Australia",
+                "name": "AUSTRALIA",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/australia.png"
+              },
+              {
+                "tag": "Belgium",
+                "name": "BELGIUM",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/belgium.png"
+              },
+              {
+                "tag": "Brazil",
+                "name": "BRAZIL",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/brazil.png"
+              },
+              {
+                "tag": "Canada",
+                "name": "CANADA",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/canada.png"
+              },
+              {
+                "tag": "Colombia",
+                "name": "COLOMBIA",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/colombia.png"
+              },
+              {
+                "tag": "Denmark",
+                "name": "DENMARK",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/denmark.png"
+              },
+              {
+                "tag": "Egypt",
+                "name": "EGYPT",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/egypt.png"
+              },
+              {
+                "tag": "England",
+                "name": "ENGLAND",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/england.png"
+              },
+              {
+                "tag": "France",
+                "name": "FRANCE",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/france.png"
+              },
+              {
+                "tag": "Germany",
+                "name": "GERMANY",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/germany.png"
+              },
+              {
+                "tag": "Iceland",
+                "name": "ICELAND",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/iceland.png"
+              },
+              {
+                "tag": "Italy",
+                "name": "ITALY",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/italy.png"
+              },
+              {
+                "tag": "Ireland",
+                "name": "IRELAND",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/ireland.png"
+              },
+              {
+                "tag": "Japan",
+                "name": "JAPAN",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/japan.png"
+              },
+              {
+                "tag": "Korea",
+                "name": "SOUTH KOREA",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/korea.png"
+              },
+              {
+                "tag": "Mexico",
+                "name": "MEXICO",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/mexico.png"
+              },
+              {
+                "tag": "Netherlands",
+                "name": "NETHERLANDS",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/netherlands.png"
+              },
+              {
+                "tag": "NewZealand",
+                "name": "NEW ZEALAND",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/newzealand.png"
+              },
+              {
+                "tag": "Nigeria",
+                "name": "NIGERIA",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/nigeria.png"
+              },
+              {
+                "tag": "Norway",
+                "name": "NORWAY",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/norway.png"
+              },
+              {
+                "tag": "Poland",
+                "name": "POLAND",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/poland.png"
+              },
+              {
+                "tag": "Portugal",
+                "name": "PORTUGAL",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/portugal.png"
+              },
+              {
+                "tag": "Russia",
+                "name": "RUSSIA",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/russia.png"
+              },
+              {
+                "tag": "Saudi",
+                "name": "SAUDI ARABIA",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/saudi.png"
+              },
+              {
+                "tag": "Spain",
+                "name": "SPAIN",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/spain.png"
+              },
+              {
+                "tag": "Sweden",
+                "name": "SWEDEN",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/sweden.png"
+              },
+              {
+                "tag": "Switzerland",
+                "name": "SWITZERLAND",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/switzerland.png"
+              },
+              {
+                "tag": "Terkey",
+                "name": "TURKEY",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/terkey.png"
+              },
+              {
+                "tag": "Uruguay",
+                "name": "URUGUAY",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/uruguay.png"
+              },
+              {
+                "tag": "USA",
+                "name": "USA",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_150_athena_commando_f_soccergirlc/variants/jerseycolor/usa.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "H8YbcZ1smXM",
+        "added": "2019-11-20T12:50:21Z"
+      },
+      {
+        "id": "CID_119_Athena_Commando_F_Candy",
+        "name": "Zoey",
+        "description": "Candy-coated chaos.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Sweet Tooth",
+          "text": "Part of the Sweet Tooth set.",
+          "backendValue": "SweetTooth"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "4",
+          "text": "Introduced in Chapter 1, Season 4.",
+          "backendValue": 4
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_119_athena_commando_f_candy/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_119_athena_commando_f_candy/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_119_athena_commando_f_candy/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_119_athena_commando_f_candy/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_119_athena_commando_f_candy/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_119_athena_commando_f_candy/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_candyb/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_candyb/large.png"
+          }
+        },
+        "showcaseVideo": "a4HrPtPZUlI",
+        "added": "2019-11-20T12:50:24Z"
+      },
+      {
+        "id": "Character_PlankCoverAge_B",
+        "name": "Circuit",
+        "description": "Hit the limit and keep going.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "F1 Racers",
+          "text": "Part of the F1 Racers set.",
+          "backendValue": "BronzeLoud"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "6",
+          "text": "Introduced in Chapter 6, Season 6.",
+          "backendValue": 38
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_plankcoverage_b/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_plankcoverage_b/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_plankcoverage_b/wide.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "Fortnite",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Aston Martin F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/variants/material/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "Mercedes-AMG F1 Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/variants/material/mat3.png"
+              },
+              {
+                "tag": "Mat4",
+                "name": "KICK Sauber F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/variants/material/mat4.png"
+              },
+              {
+                "tag": "Mat5",
+                "name": "Williams Racing",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/variants/material/mat5.png"
+              },
+              {
+                "tag": "Mat6",
+                "name": "Haas F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/variants/material/mat6.png"
+              },
+              {
+                "tag": "Mat7",
+                "name": "Alpine F1® Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/variants/material/mat7.png"
+              },
+              {
+                "tag": "Mat8",
+                "name": "Red Bull Racing",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/variants/material/mat8.png"
+              },
+              {
+                "tag": "Mat9",
+                "name": "Scuderia Ferrari",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/variants/material/mat9.png"
+              },
+              {
+                "tag": "Mat10",
+                "name": "McLaren F1 Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/variants/material/mat10.png"
+              },
+              {
+                "tag": "Mat11",
+                "name": "Racing Bulls F1 Team",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/variants/material/mat11.png"
+              }
+            ]
+          },
+          {
+            "channel": "Parts",
+            "type": "Helmet",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_plankcoverage_b/variants/parts/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-11-19T22:20:50Z"
+      },
+      {
+        "id": "Character_VigorKnackGolf",
+        "name": "Elite Mongraal",
+        "description": "From Sidcup to the Shadows.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "Mongraal",
+          "text": "Part of the Mongraal set.",
+          "backendValue": "SharkHelmet"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_vigorknackgolf/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_vigorknackgolf/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_vigorknackgolf/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_vigorknackgolf/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_vigorknackgolf/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_vigorknackgolf/wide.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Parts",
+            "type": "Mask",
+            "options": [
+              {
+                "tag": "Stage0",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vigorknackgolf/variants/parts/stage0.png"
+              },
+              {
+                "tag": "Stage1",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_vigorknackgolf/variants/parts/stage1.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-06-26T15:30:37Z"
+      },
+      {
+        "id": "CID_351_Athena_Commando_F_FireElf",
+        "name": "Ember",
+        "description": "Take steady aim with hands of flame.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Ashen Guard",
+          "text": "Part of the Ashen Guard set.",
+          "backendValue": "FireElf"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "8",
+          "text": "Introduced in Chapter 1, Season 8.",
+          "backendValue": 8
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_351_athena_commando_f_fireelf/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_351_athena_commando_f_fireelf/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_351_athena_commando_f_fireelf/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_351_athena_commando_f_fireelf/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_351_athena_commando_f_fireelf/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_351_athena_commando_f_fireelf/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_fireelf/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_fireelf/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "STYLE",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "DEFAULT",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_351_athena_commando_f_fireelf/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "NIGHT",
+                "unlockRequirements": "During Season 8 Complete 4 Overtime Challenges",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_351_athena_commando_f_fireelf/variants/material/mat2.png"
+              }
+            ]
+          }
+        ],
+        "metaTags": [
+          "Cosmetics.Emote.CharacterGroup.Skirts"
+        ],
+        "showcaseVideo": "UpAinFbO2lA",
+        "added": "2019-11-20T12:50:05Z"
+      },
+      {
+        "id": "CID_464_Athena_Commando_M_Flamingo",
+        "name": "King Flamingo",
+        "description": "Some of us were born to fly...",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Flamingo",
+          "text": "Part of the Flamingo set.",
+          "backendValue": "Flamingo"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "9",
+          "text": "Introduced in Chapter 1, Season 9.",
+          "backendValue": 9
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_464_athena_commando_m_flamingo/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_464_athena_commando_m_flamingo/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_464_athena_commando_m_flamingo/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_464_athena_commando_m_flamingo/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_464_athena_commando_m_flamingo/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_464_athena_commando_m_flamingo/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_flamingo/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_flamingo/large.png"
+          }
+        },
+        "showcaseVideo": "fadBhItUBm4",
+        "added": "2019-11-20T12:49:55Z"
+      },
+      {
+        "id": "CID_230_Athena_Commando_M_Werewolf",
+        "name": "Dire",
+        "description": "Leader of the pack.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Full Moon",
+          "text": "Part of the Full Moon set.",
+          "backendValue": "Werewolf"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "6",
+          "text": "Introduced in Chapter 1, Season 6.",
+          "backendValue": 6
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_230_athena_commando_m_werewolf/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_230_athena_commando_m_werewolf/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_230_athena_commando_m_werewolf/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_230_athena_commando_m_werewolf/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_230_athena_commando_m_werewolf/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_230_athena_commando_m_werewolf/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_werewolfa/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_werewolfa/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "STAGE",
+            "options": [
+              {
+                "tag": "Stage0",
+                "name": "HUMAN",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_230_athena_commando_m_werewolf/variants/progressive/stage0.png"
+              },
+              {
+                "tag": "Stage1",
+                "name": "HALF-WOLF",
+                "unlockRequirements": "Gain 30,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_230_athena_commando_m_werewolf/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "BROWN WEREWOLF",
+                "unlockRequirements": "Gain 70,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_230_athena_commando_m_werewolf/variants/progressive/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "GREY WEREWOLF",
+                "unlockRequirements": "Gain 120,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_230_athena_commando_m_werewolf/variants/progressive/stage3.png"
+              },
+              {
+                "tag": "Stage4",
+                "name": "WHITE WEREWOLF",
+                "unlockRequirements": "Gain 180,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_230_athena_commando_m_werewolf/variants/progressive/stage4.png"
+              },
+              {
+                "tag": "Stage5",
+                "name": "BLACK WEREWOLF",
+                "unlockRequirements": "Gain 250,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_230_athena_commando_m_werewolf/variants/progressive/stage5.png"
+              }
+            ]
+          },
+          {
+            "channel": "ClothingColor",
+            "type": "CLOTHING COLOR",
+            "options": [
+              {
+                "tag": "Mat0",
+                "name": "RED",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_230_athena_commando_m_werewolf/variants/clothingcolor/mat0.png"
+              },
+              {
+                "tag": "Mat1",
+                "name": "BLUE",
+                "unlockRequirements": "Complete 20 Weekly Challenges",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_230_athena_commando_m_werewolf/variants/clothingcolor/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "YELLOW",
+                "unlockRequirements": "Complete 40 Weekly Challenges",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_230_athena_commando_m_werewolf/variants/clothingcolor/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "BROWN",
+                "unlockRequirements": "Complete 60 Weekly Challenges",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_230_athena_commando_m_werewolf/variants/clothingcolor/mat3.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "ywPDSj4N5GE",
+        "added": "2019-11-20T12:50:16Z"
+      },
+      {
+        "id": "CID_293_Athena_Commando_M_RavenWinter",
+        "name": "Frozen Raven",
+        "description": "Brooding master of frozen feathers.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "frozen",
+          "displayValue": "Frozen Series",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "series": {
+          "value": "Frozen Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/frozenseries.png",
+          "colors": [
+            "d8edffff",
+            "0059edff",
+            "009bd4ff",
+            "0059edff",
+            "86ddffff"
+          ],
+          "backendValue": "FrozenSeries"
+        },
+        "set": {
+          "value": "Frozen Legends",
+          "text": "Part of the Frozen Legends set.",
+          "backendValue": "FrozenLegends"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_293_athena_commando_m_ravenwinter/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_293_athena_commando_m_ravenwinter/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_293_athena_commando_m_ravenwinter/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_293_athena_commando_m_ravenwinter/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_293_athena_commando_m_ravenwinter/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_293_athena_commando_m_ravenwinter/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_ravenwinter/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_ravenwinter/large.png"
+          }
+        },
+        "showcaseVideo": "iNBFVx77KOE",
+        "added": "2019-11-20T12:50:10Z"
+      },
+      {
+        "id": "CID_488_Athena_Commando_M_RustRemix",
+        "name": "X-Lord",
+        "description": "Ransack every dimension.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Storm Scavenger",
+          "text": "Part of the Storm Scavenger set.",
+          "backendValue": "StormScavenger"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "X",
+          "text": "Introduced in Chapter 1, Season X.",
+          "backendValue": 10
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_488_athena_commando_m_rustremix/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_488_athena_commando_m_rustremix/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_488_athena_commando_m_rustremix/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_488_athena_commando_m_rustremix/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_488_athena_commando_m_rustremix/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_488_athena_commando_m_rustremix/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_rustremix/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_rustremix/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "STAGE",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "ROAD READY",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_488_athena_commando_m_rustremix/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "SCAVENGER",
+                "unlockRequirements": "Unlocked during Season X",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_488_athena_commando_m_rustremix/variants/progressive/stage2.png"
+              }
+            ]
+          },
+          {
+            "channel": "Material",
+            "type": "COLOR",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "BLACK",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_488_athena_commando_m_rustremix/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "RUST",
+                "unlockRequirements": "Unlocked during Season X",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_488_athena_commando_m_rustremix/variants/material/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "CRIMSON",
+                "unlockRequirements": "Unlocked during Season X",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_488_athena_commando_m_rustremix/variants/material/mat3.png"
+              },
+              {
+                "tag": "Mat4",
+                "name": "HUNTER",
+                "unlockRequirements": "Unlocked during Season X",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_488_athena_commando_m_rustremix/variants/material/mat4.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "2-Ay_uknfjE",
+        "added": "2019-11-20T12:49:53Z"
+      },
+      {
+        "id": "CID_A_268_Athena_Commando_M_AssembleK",
+        "name": "Robo-Kevin",
+        "description": "Homebase's triangular technologist. ",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Triangle Bot",
+          "text": "Part of the Triangle Bot set.",
+          "backendValue": "TriMech"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "8",
+          "text": "Introduced in Chapter 2, Season 8.",
+          "backendValue": 18
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_a_268_athena_commando_m_assemblek/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_a_268_athena_commando_m_assemblek/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_a_268_athena_commando_m_assemblek/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_a_268_athena_commando_m_assemblek/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_a_268_athena_commando_m_assemblek/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_a_268_athena_commando_m_assemblek/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_assemblek/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_assemblek/large.png"
+          }
+        },
+        "metaTags": [
+          "Cosmetics.MetaTags.Special.BigHeadHelm"
+        ],
+        "added": "2021-11-16T10:03:55Z"
+      },
+      {
+        "id": "CID_161_Athena_Commando_M_Drift",
+        "name": "Drift",
+        "description": "Journey into the unknown, and find your way to victory.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Drift",
+          "text": "Part of the Drift set.",
+          "backendValue": "Drift"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "5",
+          "text": "Introduced in Chapter 1, Season 5.",
+          "backendValue": 5
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_161_athena_commando_m_drift/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_161_athena_commando_m_drift/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_161_athena_commando_m_drift/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_161_athena_commando_m_drift/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_161_athena_commando_m_drift/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_161_athena_commando_m_drift/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_drift_stage3/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_drift_stage3/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "STYLE",
+            "options": [
+              {
+                "tag": "Stage0",
+                "name": "BASE",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_161_athena_commando_m_drift/variants/progressive/stage0.png"
+              },
+              {
+                "tag": "Stage1",
+                "name": "STAGE 1",
+                "unlockRequirements": "Gain 10,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_161_athena_commando_m_drift/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "STAGE 2",
+                "unlockRequirements": "Gain 25,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_161_athena_commando_m_drift/variants/progressive/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "STAGE 3",
+                "unlockRequirements": "Gain 50,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_161_athena_commando_m_drift/variants/progressive/stage3.png"
+              },
+              {
+                "tag": "Stage4",
+                "name": "STAGE 4",
+                "unlockRequirements": "Gain 100,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_161_athena_commando_m_drift/variants/progressive/stage4.png"
+              },
+              {
+                "tag": "Stage5",
+                "name": "STAGE 5",
+                "unlockRequirements": "Gain 200,000 XP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_161_athena_commando_m_drift/variants/progressive/stage5.png"
+              }
+            ]
+          }
+        ],
+        "metaTags": [
+          "Cosmetics.MetaTags.Trait.HeadCovered",
+          "Cosmetics.MetaTags.Special.BodySwap.Full"
+        ],
+        "showcaseVideo": "UHizR4pH6HQ",
+        "added": "2019-11-20T12:50:22Z"
+      },
+      {
+        "id": "CID_350_Athena_Commando_M_MasterKey",
+        "name": "Master Key",
+        "description": "Unlock your true potential. The key lies within.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Key Force",
+          "text": "Part of the Key Force set.",
+          "backendValue": "MasterKey"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "8",
+          "text": "Introduced in Chapter 1, Season 8.",
+          "backendValue": 8
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_350_athena_commando_m_masterkey/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_350_athena_commando_m_masterkey/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_350_athena_commando_m_masterkey/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_350_athena_commando_m_masterkey/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_350_athena_commando_m_masterkey/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_350_athena_commando_m_masterkey/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_masterkey/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_masterkey/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Parts",
+            "type": "STYLE",
+            "options": [
+              {
+                "tag": "Stage0",
+                "name": "DEFAULT",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_350_athena_commando_m_masterkey/variants/parts/stage0.png"
+              },
+              {
+                "tag": "Stage1",
+                "name": "MASK",
+                "unlockRequirements": "Reach Season 8 Battle Pass Tier 99",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_350_athena_commando_m_masterkey/variants/parts/stage1.png"
+              }
+            ]
+          },
+          {
+            "channel": "Material",
+            "type": "COLOR",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "DEFAULT",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_350_athena_commando_m_masterkey/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "WHITE",
+                "unlockRequirements": "During Season 8 Complete 6 Overtime Challenges",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_350_athena_commando_m_masterkey/variants/material/mat2.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "EZOQxfWO69E",
+        "added": "2019-11-20T12:50:05Z"
+      },
+      {
+        "id": "Character_AlpacaLean_Gel",
+        "name": "John Wick (Pen & Ink)",
+        "description": "Yeah, I'm thinking I'm back.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "John Wick (Pen & Ink)",
+          "text": "Part of the John Wick (Pen & Ink) set.",
+          "backendValue": "LowBee"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_alpacalean_gel/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_alpacalean_gel/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_alpacalean_gel/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "John Wick (Pen & Ink)",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_alpacalean_gel/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "John Wick (Chapter Two)",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_alpacalean_gel/variants/progressive/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "John Wick (The Simpsons)",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_alpacalean_gel/variants/progressive/stage3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-06-06T03:03:15Z"
+      },
+      {
+        "id": "CID_315_Athena_Commando_M_TeriyakiFish",
+        "name": "Fishstick",
+        "description": "Keep far away from Maki Master.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Fish Food",
+          "text": "Part of the Fish Food set.",
+          "backendValue": "TeriyakiFish"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_315_athena_commando_m_teriyakifish/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_315_athena_commando_m_teriyakifish/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_315_athena_commando_m_teriyakifish/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_315_athena_commando_m_teriyakifish/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_315_athena_commando_m_teriyakifish/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_315_athena_commando_m_teriyakifish/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_teriyakifish/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_teriyakifish/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Parts",
+            "type": "STYLE",
+            "options": [
+              {
+                "tag": "Stage0",
+                "name": "DEFAULT",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_315_athena_commando_m_teriyakifish/variants/parts/stage0.png"
+              },
+              {
+                "tag": "Stage1",
+                "name": "PIRATE",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_315_athena_commando_m_teriyakifish/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "VR",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_315_athena_commando_m_teriyakifish/variants/parts/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "WORLD CUP",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_315_athena_commando_m_teriyakifish/variants/parts/stage3.png"
+              },
+              {
+                "tag": "Stage4",
+                "name": "Champion Fishstick",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_315_athena_commando_m_teriyakifish/variants/parts/stage4.png"
+              }
+            ]
+          }
+        ],
+        "metaTags": [
+          "Cosmetics.Emote.CharacterGroup.BigHead"
+        ],
+        "showcaseVideo": "mdozB3-YuNs",
+        "added": "2019-11-20T12:50:09Z"
+      },
+      {
+        "id": "Character_SnowKnight_Helm",
+        "name": "Spectra Knight",
+        "description": "There is honor in every knight.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Prismatic Knight",
+          "text": "Part of the Prismatic Knight set.",
+          "backendValue": "BrightChampion"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "OG",
+          "text": "Introduced in Chapter 4, Season OG.",
+          "backendValue": 27
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_snowknight_helm/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_snowknight_helm/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_snowknight_helm/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_snowknight/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_snowknight/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "Helmet",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Knight's Helm",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Royale Helm",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/variants/progressive/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "Spider Helm",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/variants/progressive/stage3.png"
+              },
+              {
+                "tag": "Stage4",
+                "name": "Dark Helm",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/variants/progressive/stage4.png"
+              },
+              {
+                "tag": "Stage5",
+                "name": "Ultima Helm",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/variants/progressive/stage5.png"
+              }
+            ]
+          },
+          {
+            "channel": "Particle",
+            "type": "Helmet Pattern",
+            "options": [
+              {
+                "tag": "Stage21",
+                "name": "Warrior",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/variants/particle/stage21.png"
+              },
+              {
+                "tag": "Stage22",
+                "name": "Protector",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/variants/particle/stage22.png"
+              },
+              {
+                "tag": "Stage23",
+                "name": "Defender",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/variants/particle/stage23.png"
+              },
+              {
+                "tag": "Stage24",
+                "name": "Challenger",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/variants/particle/stage24.png"
+              }
+            ]
+          },
+          {
+            "channel": "Pattern",
+            "type": "Body Pattern",
+            "options": [
+              {
+                "tag": "Stage11",
+                "name": "Justice",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/variants/pattern/stage11.png"
+              },
+              {
+                "tag": "Stage12",
+                "name": "Peace",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/variants/pattern/stage12.png"
+              },
+              {
+                "tag": "Stage13",
+                "name": "Integrity",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/variants/pattern/stage13.png"
+              },
+              {
+                "tag": "Stage14",
+                "name": "Strength",
+                "image": "https://fortnite-api.com/images/cosmetics/br/character_snowknight_helm/variants/pattern/stage14.png"
+              }
+            ]
+          }
+        ],
+        "added": "2023-11-03T09:12:39Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "tag": "fortnite_api_cosmetics_br_search",
+  "method": "GET",
+  "url": "https://fortnite-api.com/v2/cosmetics/br/search/ids?language=en&id=backpack_maltburger&id=bid_970_orderguard&id=backpack_squibblysquid&id=backpack_quickburst&id=backpack_marchtreat_guitar&id=backpack_auracop&id=backpack_citadel",
+  "status": 200,
+  "saved_at_utc": "2026-12-06T21:19:27.138364+00:00",
+  "response": {
+    "status": 200,
+    "data": [
+      {
+        "id": "Backpack_MaltBurger",
+        "name": "Model Delta-7B Aethersprite",
+        "description": "A perfect replica of General Anakin Skywalker's ship.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "starwars",
+          "displayValue": "Star Wars Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Star Wars Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+          "colors": [
+            "ffd800ff",
+            "2555b2ff",
+            "0a1833ff",
+            "040a14ff",
+            "050500ff"
+          ],
+          "backendValue": "ColumbusSeries"
+        },
+        "set": {
+          "value": "The Clone Wars",
+          "text": "Part of the The Clone Wars set.",
+          "backendValue": "AluminumFlea"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_maltburger/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_maltburger/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_maltburger/featured.png"
+        },
+        "added": "2026-04-30T13:00:51Z"
+      },
+      {
+        "id": "BID_970_OrderGuard",
+        "name": "Buzz Pack",
+        "description": "Built for the grind. ",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "IO Inquest",
+          "text": "Part of the IO Inquest set.",
+          "backendValue": "NewHotness"
+        },
+        "introduction": {
+          "chapter": "3",
+          "season": "2",
+          "text": "Introduced in Chapter 3, Season 2.",
+          "backendValue": 20
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_970_orderguard/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/bid_970_orderguard/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/bid_970_orderguard/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "color",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Buzz Pack",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_970_orderguard/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Arctic Tac",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_970_orderguard/variants/progressive/stage2.png"
+              },
+              {
+                "tag": "Stage4",
+                "name": "Ultra-Charge",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_970_orderguard/variants/progressive/stage4.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "Solar Storm",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_970_orderguard/variants/progressive/stage3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2022-03-20T14:09:41Z"
+      },
+      {
+        "id": "Backpack_SquibblySquid",
+        "name": "Fishstick Pincushion",
+        "description": "Poke with all manner of sharp objects.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Squibbly Society",
+          "text": "Part of the Squibbly Society set.",
+          "backendValue": "TentacleGale"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_squibblysquid/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_squibblysquid/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_squibblysquid/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Fishstick Pincushion",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_squibblysquid/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Dread Fishstick Pincushion",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_squibblysquid/variants/progressive/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-03-19T06:29:28Z"
+      },
+      {
+        "id": "Backpack_QuickBurst",
+        "name": "Metalhead",
+        "description": "Hotheaded Nitro skull. ",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Badlands Scavenger",
+          "text": "Part of the Badlands Scavenger set.",
+          "backendValue": "DustyContainer"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "3",
+          "text": "Introduced in Chapter 5, Season 3.",
+          "backendValue": 30
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_quickburst/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_quickburst/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_quickburst/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Metalhead",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_quickburst/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Corrosive Metalhead",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_quickburst/variants/progressive/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2024-05-24T08:11:50Z"
+      },
+      {
+        "id": "Backpack_MarchTreat_Guitar",
+        "name": "Lovely Kizuna",
+        "description": "A sweet cyber strummer. ",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "KizunaAI",
+          "text": "Part of the KizunaAI set.",
+          "backendValue": "BonePlate"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "1",
+          "text": "Introduced in Chapter 7, Season 1.",
+          "backendValue": 39
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_marchtreat_guitar/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_marchtreat_guitar/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_marchtreat_guitar/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Reactivity",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_marchtreat_guitar/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_marchtreat_guitar/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-01-10T23:57:48Z"
+      },
+      {
+        "id": "Backpack_AuraCop",
+        "name": "Outlaw's Knife Rack",
+        "description": "Stay sharp and rack 'em up.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Golden Gunslinger",
+          "text": "Part of the Golden Gunslinger set.",
+          "backendValue": "ShinyGunpowder"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "2",
+          "text": "Introduced in Chapter 6, Season 2.",
+          "backendValue": 34
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_auracop/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_auracop/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_auracop/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Parts",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Outlaw's Knife Rack",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_auracop/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "GHOST Outlaw's Knife Rack",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_auracop/variants/parts/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-03-11T08:32:47Z"
+      },
+      {
+        "id": "Backpack_Citadel",
+        "name": "Protector of the Pledge",
+        "description": "Hold fast against all enemies.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Dominion's Dawn",
+          "text": "Part of the Dominion's Dawn set.",
+          "backendValue": "PowerLight"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "1",
+          "text": "Introduced in Chapter 4, Season 1.",
+          "backendValue": 23
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_citadel/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_citadel/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_citadel/featured.png"
+        },
+        "added": "2022-12-04T18:22:30Z"
+      }
+    ]
+  }
+}

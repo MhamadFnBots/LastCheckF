@@ -1,0 +1,101 @@
+{
+  "tag": "get_fortnite_profile_theater0",
+  "method": "POST",
+  "url": "https://fortnite-public-service-prod11.ol.epicgames.com/fortnite/api/game/v2/profile/056ad8e632fb48fca5323abb7194c825/client/QueryProfile?profileId=theater0&rvn=-1",
+  "status": 200,
+  "saved_at_utc": "2026-12-02T13:44:21.737021+00:00",
+  "response": {
+    "profileRevision": 1,
+    "profileId": "theater0",
+    "profileChangesBaseRevision": 1,
+    "profileChanges": [
+      {
+        "changeType": "fullProfileUpdate",
+        "enableConstructDelta": true,
+        "profile": {
+          "created": "2026-12-01T18:08:30.363Z",
+          "updated": "2026-12-01T18:08:30.363Z",
+          "rvn": 1,
+          "wipeNumber": 9,
+          "accountId": "056ad8e632fb48fca5323abb7194c825",
+          "profileId": "theater0",
+          "version": "season40_4020_ConsumeDefenderPostSchematic_April_2026",
+          "stats": {
+            "attributes": {
+              "player_loadout": {
+                "primaryQuickBarRecord": {
+                  "slots": [
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    }
+                  ]
+                },
+                "secondaryQuickBarRecord": {
+                  "slots": [
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    }
+                  ]
+                },
+                "zonesCompleted": 0,
+                "bPlayerIsNew": true
+              }
+            }
+          },
+          "commandRevision": 0,
+          "_id": "023b600311e24154b41c732951aa3915",
+          "items": {}
+        }
+      }
+    ],
+    "profileCommandRevision": 0,
+    "creationTime": "2026-12-01T18:08:30.363Z",
+    "serverTime": "2026-12-02T13:44:15.319Z",
+    "responseVersion": 1
+  }
+}

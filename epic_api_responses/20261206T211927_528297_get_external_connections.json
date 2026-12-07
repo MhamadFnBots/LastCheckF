@@ -1,0 +1,38 @@
+{
+  "tag": "get_external_connections",
+  "method": "GET",
+  "url": "https://account-public-service-prod03.ol.epicgames.com/account/api/public/account/28a9add029d8433cb7ebc5a3be5690b5/externalAuths",
+  "status": 200,
+  "saved_at_utc": "2026-12-06T21:19:27.528320+00:00",
+  "response": [
+    {
+      "accountId": "28a9add029d8433cb7ebc5a3be5690b5",
+      "type": "google",
+      "externalAuthId": "113062456568884221939",
+      "externalAuthIdType": "google_user_id",
+      "externalDisplayName": "Ahmad",
+      "authIds": [
+        {
+          "id": "113062456568884221939",
+          "type": "google_user_id"
+        }
+      ],
+      "dateAdded": "2026-05-23T08:35:35.196Z"
+    },
+    {
+      "accountId": "28a9add029d8433cb7ebc5a3be5690b5",
+      "type": "xbl",
+      "externalAuthId": "2535450285033227",
+      "externalAuthIdType": "xuid",
+      "externalDisplayName": "akam4245",
+      "authIds": [
+        {
+          "id": "2535450285033227",
+          "type": "xuid"
+        }
+      ],
+      "dateAdded": "2026-10-25T00:01:00.644Z",
+      "regionInfo": "GREAT BRITAIN"
+    }
+  ]
+}

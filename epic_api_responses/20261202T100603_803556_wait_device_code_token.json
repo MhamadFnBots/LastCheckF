@@ -1,0 +1,15 @@
+{
+  "tag": "wait_device_code_token",
+  "method": "POST",
+  "url": "https://account-public-service-prod03.ol.epicgames.com/account/api/oauth/token",
+  "status": 400,
+  "saved_at_utc": "2026-12-02T10:06:03.803586+00:00",
+  "response": {
+    "errorCode": "errors.com.epicgames.account.oauth.authorization_pending",
+    "errorMessage": "The authorization server request is still pending as the end user has yet to visit and enter the verification code.",
+    "messageVars": [],
+    "numericErrorCode": 18115,
+    "originatingService": "com.epicgames.account.public",
+    "intent": "prod"
+  }
+}

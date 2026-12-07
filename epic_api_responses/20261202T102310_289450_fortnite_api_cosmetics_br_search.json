@@ -1,0 +1,160 @@
+{
+  "tag": "fortnite_api_cosmetics_br_search",
+  "method": "GET",
+  "url": "https://fortnite-api.com/v2/cosmetics/br/search/ids?language=en&id=solo_umbrella&id=glider_discobutler&id=umbrella_season_41&id=glider_id_105_snowboard",
+  "status": 200,
+  "saved_at_utc": "2026-12-02T10:23:10.289479+00:00",
+  "response": {
+    "status": 200,
+    "data": [
+      {
+        "id": "Solo_Umbrella",
+        "name": "The Umbrella",
+        "description": "The fabled victory umbrella.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "common",
+          "displayValue": "Common",
+          "backendValue": "EFortRarity::Common"
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/solo_umbrella/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/solo_umbrella/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/solo_umbrella/featured.png"
+        },
+        "searchTags": [
+          "Umbrella"
+        ],
+        "added": "2019-11-20T12:50:59Z"
+      },
+      {
+        "id": "Glider_DiscoButler",
+        "name": "Zap-Brella",
+        "description": "An onamato-brella.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "dc",
+          "displayValue": "DC SERIES",
+          "backendValue": "EFortRarity::Common"
+        },
+        "series": {
+          "value": "DC SERIES",
+          "image": "https://fortnite-api.com/images/cosmetics/series/dcuseries.png",
+          "colors": [
+            "007af1ff",
+            "0053a9ff",
+            "003f82ff",
+            "003169ff",
+            "001f47ff"
+          ],
+          "backendValue": "DCUSeries"
+        },
+        "set": {
+          "value": "Gotham City Summer",
+          "text": "Part of the Gotham City Summer set.",
+          "backendValue": "RiverFall"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_discobutler/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_discobutler/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_discobutler/featured.png"
+        },
+        "searchTags": [
+          "Umbrella"
+        ],
+        "added": "2026-07-16T08:32:04Z"
+      },
+      {
+        "id": "Umbrella_Season_41",
+        "name": "Dark Cube-rella",
+        "description": "Take a dark voyage.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/umbrella_season_41/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/umbrella_season_41/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/umbrella_season_41/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Dark Cube-rella",
+                "image": "https://fortnite-api.com/images/cosmetics/br/umbrella_season_41/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Chaotic Cube-rella",
+                "image": "https://fortnite-api.com/images/cosmetics/br/umbrella_season_41/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-06-06T03:03:15Z"
+      },
+      {
+        "id": "Glider_ID_105_SnowBoard",
+        "name": "Royale Air",
+        "description": "Don't forget your lift ticket.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Powder Patrol",
+          "text": "Part of the Powder Patrol set.",
+          "backendValue": "Snowboard"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_id_105_snowboard/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_id_105_snowboard/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_id_105_snowboard/featured.png"
+        },
+        "added": "2019-11-20T12:51:05Z"
+      }
+    ]
+  }
+}

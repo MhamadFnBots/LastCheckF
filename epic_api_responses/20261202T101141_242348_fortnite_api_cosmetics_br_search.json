@@ -1,0 +1,1523 @@
+{
+  "tag": "fortnite_api_cosmetics_br_search",
+  "method": "GET",
+  "url": "https://fortnite-api.com/v2/cosmetics/br/search/ids?language=en&id=spid_045_oni&id=toy_009_burgerelite&id=eid_yeet&id=emoticon_s40_reload&id=eid_myidol&id=emoji_penguin&id=emoji_awww&id=emoji_s18_cerealbox&id=eid_piratepeak&id=eid_iciclecane&id=spray_briskreigncc&id=spray_vigorknackfncs&id=spid_299_themarch&id=spid_133_butterfly&id=spray_musketslinger2&id=spray_livelysugar&id=eid_kpopdance01&id=emoji_tp&id=emoticon_metricspoon_t01&id=eid_dragrace&id=eid_indiandance&id=emoji_cuddle&id=emoticon_vilesting&id=emoji_durrrburger&id=emoji_badapple&id=eid_bestmates&id=spray_localtalent&id=spid_050_fullmoon&id=spray_s27_ranked_rebelclaw&id=eid_dontbesquare&id=emoji_kaboom&id=spid_059_dj&id=eid_funkyfeather&id=toy_008_tomatoelite&id=toy_001_basketball&id=spray_lemonwrath2&id=eid_wave&id=eid_candydance&id=emoji_sun&id=emoticon_funkyfeather&id=eid_facepalm&id=spid_445_rainbowroyale&id=spray_s40_pscupbr&id=toy_010_icepuck&id=eid_thumbsdown&id=spray_hangspec&id=spray_rebelclaw2&id=eid_omega&id=emoji_dynamite&id=eid_nerdstomp",
+  "status": 200,
+  "saved_at_utc": "2026-12-02T10:11:41.242386+00:00",
+  "response": {
+    "status": 200,
+    "data": [
+      {
+        "id": "SPID_045_Oni",
+        "name": "Oni",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Shogun",
+          "text": "Part of the Shogun set.",
+          "backendValue": "SamuraiUltra"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "6",
+          "text": "Introduced in Chapter 1, Season 6.",
+          "backendValue": 6
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spid_045_oni/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spid_045_oni/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spid_045_oni/decal.png"
+          }
+        },
+        "added": "2019-11-20T12:49:39Z"
+      },
+      {
+        "id": "TOY_009_BurgerElite",
+        "name": "Fancy Burger",
+        "description": "Extra Greasy.",
+        "type": {
+          "value": "toy",
+          "displayValue": "Toy",
+          "backendValue": "AthenaToy"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Durrr Burger",
+          "text": "Part of the Durrr Burger set.",
+          "backendValue": "DurrrBurger"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/toy_009_burgerelite/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/toy_009_burgerelite/icon.png"
+        },
+        "added": "2019-11-20T12:49:33Z"
+      },
+      {
+        "id": "EID_Yeet",
+        "name": "Dip",
+        "description": "Take a dip.",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "4",
+          "text": "Introduced in Chapter 1, Season 4.",
+          "backendValue": 4
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_yeet/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_yeet/icon.png"
+        },
+        "showcaseVideo": "fxYKOQzCo4s",
+        "added": "2019-11-20T12:49:41Z"
+      },
+      {
+        "id": "Emoticon_S40_Reload",
+        "name": "Stay Elite",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emoji",
+          "displayValue": "Emoticon",
+          "backendValue": "AthenaEmoji"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoticon_s40_reload/smallicon.png"
+        },
+        "added": "2026-04-16T08:20:44Z"
+      },
+      {
+        "id": "EID_MyIdol",
+        "name": "My Idol!",
+        "description": "...in the presence of a legend.",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "5",
+          "text": "Introduced in Chapter 1, Season 5.",
+          "backendValue": 5
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_myidol/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_myidol/icon.png"
+        },
+        "showcaseVideo": "JE_y4fs1dqY",
+        "added": "2019-11-20T12:49:43Z"
+      },
+      {
+        "id": "Emoji_Penguin",
+        "name": "Penguin",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emoji",
+          "displayValue": "Emoticon",
+          "backendValue": "AthenaEmoji"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoji_penguin/smallicon.png"
+        },
+        "added": "2019-11-20T12:49:33Z"
+      },
+      {
+        "id": "Emoji_Awww",
+        "name": "Awww",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emoji",
+          "displayValue": "Emoticon",
+          "backendValue": "AthenaEmoji"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "3",
+          "text": "Introduced in Chapter 1, Season 3.",
+          "backendValue": 3
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoji_awww/smallicon.png"
+        },
+        "added": "2019-11-20T12:49:33Z"
+      },
+      {
+        "id": "Emoji_S18_CerealBox",
+        "name": "Blaargh!",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emoji",
+          "displayValue": "Emoticon",
+          "backendValue": "AthenaEmoji"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Unicorn Flakes!!!",
+          "text": "Part of the Unicorn Flakes!!! set.",
+          "backendValue": "FrostedOats"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "8",
+          "text": "Introduced in Chapter 2, Season 8.",
+          "backendValue": 18
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoji_s18_cerealbox/smallicon.png"
+        },
+        "added": "2021-09-13T06:55:38Z"
+      },
+      {
+        "id": "EID_PiratePeak",
+        "name": "Take the Wheel",
+        "description": "Cap'n, the helm is yours... forever.",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Everburning Sea",
+          "text": "Part of the Everburning Sea set.",
+          "backendValue": "OrangePane"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_piratepeak/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_piratepeak/icon.png"
+        },
+        "added": "2026-04-01T08:41:08Z"
+      },
+      {
+        "id": "EID_IcicleCane",
+        "name": "Windfrost's Ritual",
+        "description": "Celebrate all that's frozen.",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Elemental Court",
+          "text": "Part of the Elemental Court set.",
+          "backendValue": "AllBall"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_iciclecane/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_iciclecane/icon.png"
+        },
+        "showcaseVideo": "onUpOq8tRz8",
+        "added": "2026-03-19T06:29:28Z"
+      },
+      {
+        "id": "Spray_BriskReignCC",
+        "name": "Ice Kingdom Crest",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Ice Kingdom",
+          "text": "Part of the Ice Kingdom set.",
+          "backendValue": "IceKing"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spray_briskreigncc/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spray_briskreigncc/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spray_briskreigncc/decal.png"
+          }
+        },
+        "added": "2026-03-19T06:29:28Z"
+      },
+      {
+        "id": "Spray_VigorKnackFNCS",
+        "name": "Clovert Ops",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "Mongraal",
+          "text": "Part of the Mongraal set.",
+          "backendValue": "SharkHelmet"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spray_vigorknackfncs/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spray_vigorknackfncs/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spray_vigorknackfncs/decal.png"
+          }
+        },
+        "added": "2026-06-26T15:30:37Z"
+      },
+      {
+        "id": "SPID_299_TheMarch",
+        "name": "D.C. 63",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "7",
+          "text": "Introduced in Chapter 2, Season 7.",
+          "backendValue": 17
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spid_299_themarch/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spid_299_themarch/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spid_299_themarch/decal.png"
+          }
+        },
+        "added": "2021-08-17T08:35:25Z"
+      },
+      {
+        "id": "SPID_133_Butterfly",
+        "name": "Butterfly",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Broken Light",
+          "text": "Part of the Broken Light set.",
+          "backendValue": "BrokenLight"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "X",
+          "text": "Introduced in Chapter 1, Season X.",
+          "backendValue": 10
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spid_133_butterfly/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spid_133_butterfly/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spid_133_butterfly/decal.png"
+          }
+        },
+        "added": "2019-11-20T12:49:36Z"
+      },
+      {
+        "id": "Spray_MusketSlinger2",
+        "name": "Nolan Takes Aim",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Maverick Mastermind",
+          "text": "Part of the Maverick Mastermind set.",
+          "backendValue": "RadicalBrain"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "4",
+          "text": "Introduced in Chapter 4, Season 4.",
+          "backendValue": 26
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spray_musketslinger2/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spray_musketslinger2/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spray_musketslinger2/decal.png"
+          }
+        },
+        "added": "2023-08-25T17:49:31Z"
+      },
+      {
+        "id": "Spray_LivelySugar",
+        "name": "Dylan's Attention",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Mercenary Heartbreaker",
+          "text": "Part of the Mercenary Heartbreaker set.",
+          "backendValue": "StampCurtain"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spray_livelysugar/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spray_livelysugar/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spray_livelysugar/decal.png"
+          }
+        },
+        "added": "2026-06-06T03:03:15Z"
+      },
+      {
+        "id": "EID_KPopDance01",
+        "name": "True Heart",
+        "description": "<3",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "4",
+          "text": "Introduced in Chapter 1, Season 4.",
+          "backendValue": 4
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_kpopdance01/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_kpopdance01/icon.png"
+        },
+        "showcaseVideo": "fkviLZiuz0I",
+        "added": "2019-11-20T12:49:43Z"
+      },
+      {
+        "id": "Emoji_TP",
+        "name": "TP",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emoji",
+          "displayValue": "Emoticon",
+          "backendValue": "AthenaEmoji"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "6",
+          "text": "Introduced in Chapter 1, Season 6.",
+          "backendValue": 6
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoji_tp/smallicon.png"
+        },
+        "added": "2019-11-20T12:49:33Z"
+      },
+      {
+        "id": "Emoticon_MetricSpoon_T01",
+        "name": "1K FC",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emoji",
+          "displayValue": "Emoticon",
+          "backendValue": "AthenaEmoji"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoticon_metricspoon_t01/smallicon.png"
+        },
+        "added": "2026-05-14T10:11:56Z"
+      },
+      {
+        "id": "EID_DragRace",
+        "name": "Summer",
+        "description": "In the circle of trust. ",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "5",
+          "text": "Introduced in Chapter 6, Season 5.",
+          "backendValue": 37
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_dragrace/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_dragrace/icon.png"
+        },
+        "showcaseVideo": "Z1flSfmLrks",
+        "added": "2025-08-25T00:00:00Z"
+      },
+      {
+        "id": "EID_IndianDance",
+        "name": "Lavish",
+        "description": "Join in the celebration. ",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "8",
+          "text": "Introduced in Chapter 1, Season 8.",
+          "backendValue": 8
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_indiandance/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_indiandance/icon.png"
+        },
+        "showcaseVideo": "vrGtSwf1qQ8",
+        "added": "2019-11-20T12:48:10Z"
+      },
+      {
+        "id": "Emoji_Cuddle",
+        "name": "Cuddly",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emoji",
+          "displayValue": "Emoticon",
+          "backendValue": "AthenaEmoji"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Royale Hearts",
+          "text": "Part of the Royale Hearts set.",
+          "backendValue": "RoyaleHearts"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "8",
+          "text": "Introduced in Chapter 1, Season 8.",
+          "backendValue": 8
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoji_cuddle/smallicon.png"
+        },
+        "added": "2019-11-20T12:49:33Z"
+      },
+      {
+        "id": "Emoticon_VileSting",
+        "name": "Armor'd GG",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emoji",
+          "displayValue": "Emoticon",
+          "backendValue": "AthenaEmoji"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "The New Seven",
+          "text": "Part of the The New Seven set.",
+          "backendValue": "JusticeWall"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoticon_vilesting/smallicon.png"
+        },
+        "added": "2026-03-19T06:29:28Z"
+      },
+      {
+        "id": "Emoji_DurrrBurger",
+        "name": "Durrr Burger",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emoji",
+          "displayValue": "Emoticon",
+          "backendValue": "AthenaEmoji"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Durrr Burger",
+          "text": "Part of the Durrr Burger set.",
+          "backendValue": "DurrrBurger"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoji_durrrburger/smallicon.png"
+        },
+        "added": "2019-11-20T12:49:33Z"
+      },
+      {
+        "id": "Emoji_BadApple",
+        "name": "Bad Apple",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emoji",
+          "displayValue": "Emoticon",
+          "backendValue": "AthenaEmoji"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "5",
+          "text": "Introduced in Chapter 1, Season 5.",
+          "backendValue": 5
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoji_badapple/smallicon.png"
+        },
+        "added": "2019-11-20T12:49:33Z"
+      },
+      {
+        "id": "EID_BestMates",
+        "name": "Best Mates",
+        "description": "Who's your best mate?",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "3",
+          "text": "Introduced in Chapter 1, Season 3.",
+          "backendValue": 3
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_bestmates/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_bestmates/icon.png"
+        },
+        "showcaseVideo": "pUxOsvEzlAE",
+        "added": "2019-11-20T12:49:45Z"
+      },
+      {
+        "id": "Spray_LocalTalent",
+        "name": "Boom Box!",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Radio Runner",
+          "text": "Part of the Radio Runner set.",
+          "backendValue": "BasinForge"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spray_localtalent/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spray_localtalent/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spray_localtalent/decal.png"
+          }
+        },
+        "added": "2026-06-06T03:03:15Z"
+      },
+      {
+        "id": "SPID_050_FullMoon",
+        "name": "Meow Moon",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "6",
+          "text": "Introduced in Chapter 1, Season 6.",
+          "backendValue": 6
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spid_050_fullmoon/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spid_050_fullmoon/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spid_050_fullmoon/decal.png"
+          }
+        },
+        "added": "2019-11-20T12:49:39Z"
+      },
+      {
+        "id": "Spray_S27_Ranked_RebelClaw",
+        "name": "Unstoppable Renegade",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Storm Scavenger Lynx",
+          "text": "Part of the Storm Scavenger Lynx set.",
+          "backendValue": "RainyHunter"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "OG",
+          "text": "Introduced in Chapter 4, Season OG.",
+          "backendValue": 27
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spray_s27_ranked_rebelclaw/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spray_s27_ranked_rebelclaw/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spray_s27_ranked_rebelclaw/decal.png"
+          }
+        },
+        "added": "2023-11-03T09:12:39Z"
+      },
+      {
+        "id": "EID_DontBeSquare",
+        "name": "So Square",
+        "description": "Like, seriously. So square.",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "3",
+          "text": "Introduced in Chapter 2, Season 3.",
+          "backendValue": 13
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_dontbesquare/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_dontbesquare/icon.png"
+        },
+        "showcaseVideo": "SW0F9t2ATj4",
+        "added": "2020-06-17T08:48:17Z"
+      },
+      {
+        "id": "Emoji_Kaboom",
+        "name": "Kaboom",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emoji",
+          "displayValue": "Emoticon",
+          "backendValue": "AthenaEmoji"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "3",
+          "text": "Introduced in Chapter 1, Season 3.",
+          "backendValue": 3
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoji_kaboom/smallicon.png"
+        },
+        "added": "2019-11-20T12:49:33Z"
+      },
+      {
+        "id": "SPID_059_DJ",
+        "name": "DJ Yonder",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Twin Turntables",
+          "text": "Part of the Twin Turntables set.",
+          "backendValue": "FortniteDJ"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "6",
+          "text": "Introduced in Chapter 1, Season 6.",
+          "backendValue": 6
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spid_059_dj/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spid_059_dj/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spid_059_dj/decal.png"
+          }
+        },
+        "added": "2019-11-20T12:49:39Z"
+      },
+      {
+        "id": "EID_FunkyFeather",
+        "name": "Cluster's Backstroke",
+        "description": "You're swimming with the riches.",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Lucky Duck",
+          "text": "Part of the Lucky Duck set.",
+          "backendValue": "CarbonDrift"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_funkyfeather/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_funkyfeather/icon.png"
+        },
+        "showcaseVideo": "bBtcduBJ-DM",
+        "added": "2026-06-06T03:03:15Z"
+      },
+      {
+        "id": "TOY_008_TomatoElite",
+        "name": "Fancy Tomato",
+        "description": "Saucy!",
+        "type": {
+          "value": "toy",
+          "displayValue": "Toy",
+          "backendValue": "AthenaToy"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Pizza Pit",
+          "text": "Part of the Pizza Pit set.",
+          "backendValue": "PizzaPit"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "6",
+          "text": "Introduced in Chapter 1, Season 6.",
+          "backendValue": 6
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/toy_008_tomatoelite/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/toy_008_tomatoelite/icon.png"
+        },
+        "added": "2019-11-20T12:49:33Z"
+      },
+      {
+        "id": "TOY_001_Basketball",
+        "name": "Basketball",
+        "description": "Shoot a three!",
+        "type": {
+          "value": "toy",
+          "displayValue": "Toy",
+          "backendValue": "AthenaToy"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "5",
+          "text": "Introduced in Chapter 1, Season 5.",
+          "backendValue": 5
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/toy_001_basketball/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/toy_001_basketball/icon.png"
+        },
+        "added": "2019-11-20T12:49:34Z"
+      },
+      {
+        "id": "Spray_LemonWrath2",
+        "name": "I Heart Sprites",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "The Void Unknown",
+          "text": "Part of the The Void Unknown set.",
+          "backendValue": "DistinctGrass"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spray_lemonwrath2/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spray_lemonwrath2/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spray_lemonwrath2/decal.png"
+          }
+        },
+        "added": "2026-06-06T03:03:15Z"
+      },
+      {
+        "id": "EID_Wave",
+        "name": "Wave",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "2",
+          "text": "Introduced in Chapter 1, Season 2.",
+          "backendValue": 2
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_wave/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_wave/icon.png"
+        },
+        "showcaseVideo": "KYs_NPGdDKM",
+        "added": "2019-11-20T12:49:41Z"
+      },
+      {
+        "id": "EID_CandyDance",
+        "name": "Sugar Rush",
+        "description": "Shake it til you crash.",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "X",
+          "text": "Introduced in Chapter 1, Season X.",
+          "backendValue": 10
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_candydance/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_candydance/icon.png"
+        },
+        "showcaseVideo": "yugvUZdT9xg",
+        "added": "2019-11-20T12:49:45Z"
+      },
+      {
+        "id": "Emoji_Sun",
+        "name": "Sunshine",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emoji",
+          "displayValue": "Emoticon",
+          "backendValue": "AthenaEmoji"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "8",
+          "text": "Introduced in Chapter 1, Season 8.",
+          "backendValue": 8
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoji_sun/smallicon.png"
+        },
+        "added": "2019-11-20T12:49:33Z"
+      },
+      {
+        "id": "Emoticon_FunkyFeather",
+        "name": "Cluster's Cheers",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emoji",
+          "displayValue": "Emoticon",
+          "backendValue": "AthenaEmoji"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Lucky Duck",
+          "text": "Part of the Lucky Duck set.",
+          "backendValue": "CarbonDrift"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoticon_funkyfeather/smallicon.png"
+        },
+        "added": "2026-06-06T03:03:15Z"
+      },
+      {
+        "id": "EID_Facepalm",
+        "name": "Face Palm",
+        "description": "The cringe is real.",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "3",
+          "text": "Introduced in Chapter 1, Season 3.",
+          "backendValue": 3
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_facepalm/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_facepalm/icon.png"
+        },
+        "showcaseVideo": "Q2E0v1qlxVI",
+        "added": "2019-11-20T12:49:44Z"
+      },
+      {
+        "id": "SPID_445_RainbowRoyale",
+        "name": "Prismatic Keepsakes",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "3",
+          "season": "3",
+          "text": "Introduced in Chapter 3, Season 3.",
+          "backendValue": 21
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spid_445_rainbowroyale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spid_445_rainbowroyale/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spid_445_rainbowroyale/decal.png"
+          }
+        },
+        "added": "2022-08-30T14:12:20Z"
+      },
+      {
+        "id": "Spray_S40_PSCupBR",
+        "name": "Florin's Victory",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spray_s40_pscupbr/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spray_s40_pscupbr/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spray_s40_pscupbr/decal.png"
+          }
+        },
+        "added": "2026-06-06T03:03:15Z"
+      },
+      {
+        "id": "TOY_010_IcePuck",
+        "name": "Ice Puck",
+        "description": "Drop the puck.",
+        "type": {
+          "value": "toy",
+          "displayValue": "Toy",
+          "backendValue": "AthenaToy"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/toy_010_icepuck/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/toy_010_icepuck/icon.png"
+        },
+        "added": "2019-11-20T12:49:33Z"
+      },
+      {
+        "id": "EID_ThumbsDown",
+        "name": "Thumbs Down",
+        "description": "Nah.",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "4",
+          "text": "Introduced in Chapter 1, Season 4.",
+          "backendValue": 4
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_thumbsdown/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_thumbsdown/icon.png"
+        },
+        "showcaseVideo": "OoVsJo9Q26o",
+        "added": "2019-11-20T12:49:41Z"
+      },
+      {
+        "id": "Spray_HangSpec",
+        "name": "Belt it!",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "O.X.R. Idol",
+          "text": "Part of the O.X.R. Idol set.",
+          "backendValue": "SingerTeam"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "5",
+          "text": "Introduced in Chapter 6, Season 5.",
+          "backendValue": 37
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spray_hangspec/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spray_hangspec/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spray_hangspec/decal.png"
+          }
+        },
+        "added": "2025-08-07T09:33:19Z"
+      },
+      {
+        "id": "Spray_RebelClaw2",
+        "name": "Determined Renegade",
+        "description": "Leave your mark.",
+        "type": {
+          "value": "spray",
+          "displayValue": "Spray",
+          "backendValue": "AthenaSpray"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Storm Scavenger Lynx",
+          "text": "Part of the Storm Scavenger Lynx set.",
+          "backendValue": "RainyHunter"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "OG",
+          "text": "Introduced in Chapter 4, Season OG.",
+          "backendValue": 27
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/spray_rebelclaw2/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/spray_rebelclaw2/icon.png",
+          "other": {
+            "decal": "https://fortnite-api.com/images/cosmetics/br/spray_rebelclaw2/decal.png"
+          }
+        },
+        "added": "2023-11-03T09:12:39Z"
+      },
+      {
+        "id": "EID_Omega",
+        "name": "In The End",
+        "description": "Band together.",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "Linkin Park",
+          "text": "Part of the Linkin Park set.",
+          "backendValue": "TummyContort"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "2",
+          "text": "Introduced in Chapter 6, Season 2.",
+          "backendValue": 34
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_omega/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_omega/icon.png"
+        },
+        "showcaseVideo": "Rx3dGJAXzZA",
+        "added": "2025-03-28T00:00:00Z"
+      },
+      {
+        "id": "Emoji_Dynamite",
+        "name": "Dynamite",
+        "description": "Express yourself on the battlefield.",
+        "type": {
+          "value": "emoji",
+          "displayValue": "Emoticon",
+          "backendValue": "AthenaEmoji"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "4",
+          "text": "Introduced in Chapter 1, Season 4.",
+          "backendValue": 4
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/emoji_dynamite/smallicon.png"
+        },
+        "added": "2019-11-20T12:49:33Z"
+      },
+      {
+        "id": "EID_NerdStomp",
+        "name": "GEEK TIMË",
+        "description": "Nobody better step to you.",
+        "type": {
+          "value": "emote",
+          "displayValue": "Emote",
+          "backendValue": "AthenaDance"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "2",
+          "text": "Introduced in Chapter 6, Season 2.",
+          "backendValue": 34
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/eid_nerdstomp/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/eid_nerdstomp/icon.png"
+        },
+        "added": "2025-04-11T00:00:00Z"
+      }
+    ]
+  }
+}

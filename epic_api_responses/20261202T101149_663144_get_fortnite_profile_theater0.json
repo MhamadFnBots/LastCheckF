@@ -1,0 +1,2764 @@
+{
+  "tag": "get_fortnite_profile_theater0",
+  "method": "POST",
+  "url": "https://fortnite-public-service-prod11.ol.epicgames.com/fortnite/api/game/v2/profile/24a6651722c64c47a39ee34afdee839f/client/QueryProfile?profileId=theater0&rvn=-1",
+  "status": 200,
+  "saved_at_utc": "2026-12-02T10:11:49.663181+00:00",
+  "response": {
+    "profileRevision": 8810,
+    "profileId": "theater0",
+    "profileChangesBaseRevision": 8810,
+    "profileChanges": [
+      {
+        "changeType": "fullProfileUpdate",
+        "enableConstructDelta": true,
+        "profile": {
+          "created": "2017-11-19T21:00:54.972Z",
+          "updated": "2026-10-25T21:47:04.939Z",
+          "rvn": 8810,
+          "wipeNumber": 9,
+          "accountId": "24a6651722c64c47a39ee34afdee839f",
+          "profileId": "theater0",
+          "version": "season40_4020_ConsumeDefenderPostSchematic_April_2026",
+          "stats": {
+            "attributes": {
+              "player_loadout": {
+                "primaryQuickBarRecord": {
+                  "slots": [
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": [
+                        "019ECA98EF3F76198633619367B73922"
+                      ]
+                    },
+                    {
+                      "items": [
+                        "019F55CD5AFF774E8AEB8BF61056C7F5"
+                      ]
+                    },
+                    {
+                      "items": [
+                        "1135B20F0C144877931997C22619744E"
+                      ]
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    }
+                  ]
+                },
+                "secondaryQuickBarRecord": {
+                  "slots": [
+                    {
+                      "items": [
+                        "01A175067FA77FF8A16369BDCB6725A5"
+                      ]
+                    },
+                    {
+                      "items": [
+                        "01A175067FA77824AAF1B2BB28DC96EE"
+                      ]
+                    },
+                    {
+                      "items": [
+                        "01A175067FA77280AEBB182422237406"
+                      ]
+                    },
+                    {
+                      "items": [
+                        "01A175067FA77845ABF7F0DE9AA6284C"
+                      ]
+                    },
+                    {
+                      "items": [
+                        "019F0D7772FC765DBE8B5C0AB1144249"
+                      ]
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    }
+                  ]
+                },
+                "zonesCompleted": 351,
+                "bPlayerIsNew": false
+              }
+            }
+          },
+          "profileLockExpiration": "0001-01-01T00:00:00.000Z",
+          "commandRevision": 2037,
+          "_id": "e07ecf8f838a43edb2f298d0a5510628",
+          "items": {
+            "019fc8de-1578-747b-aa60-23d252797a5c": {
+              "templateId": "Weapon:wid_edged_sword_stormking_sr_ore_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_g_onhit_chargestormkingsword",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_firerate_melee_t05",
+                  "Alteration:aid_att_critchance_t05"
+                ],
+                "durability": 356.38934326171875,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019e0df3-87e4-7cfd-b20f-f402ca5f45f6": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f3258-e523-7586-8393-864758725ca9": {
+              "templateId": "Trap:tid_floor_ward_sr_t05",
+              "attributes": {
+                "level": 41,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_traprange_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_traprange_t04",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_buildingmaxhealth_t05",
+                  "Alteration:aid_att_buildingheal_t01"
+                ],
+                "durability": 20,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f4b28-fd7b-71f9-af6d-30366c5d8204": {
+              "templateId": "Trap:tid_wall_wood_spikes_vr_t05",
+              "attributes": {
+                "level": 48,
+                "durability": 245,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019fc8f0-647e-79fd-aa3a-eeb4271d9b46": {
+              "templateId": "Trap:tid_floor_player_jump_pad",
+              "attributes": {
+                "level": 1,
+                "durability": 620,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019eb5db-c22a-74dd-81b8-9bc0fdaf4e57": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f462a-c055-7bd4-b2aa-412b7f9eb99e": {
+              "templateId": "Trap:tid_floor_spikes_wood_c_t02",
+              "attributes": {
+                "level": 10,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t02",
+                  "Alteration:aid_att_damage_t02"
+                ],
+                "durability": 180,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f55d3-252c-7f12-a340-363716b3b5e3": {
+              "templateId": "Trap:tid_ceiling_gas_sr_t05",
+              "attributes": {
+                "level": 44,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_damage_t04",
+                  "Alteration:aid_att_critdamage_t04",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t01"
+                ],
+                "durability": 36,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019da72d-3e1b-74a2-a600-f6d91cd2b5cd": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "2e816f82-390c-0e17-0026-02cfe4a9dc66": {
+              "templateId": "Ingredient:ingredient_twine_t01",
+              "attributes": {
+                "loadedAmmo": 0,
+                "level": 0,
+                "itemSource": "EFortPickupSourceTypeFlag::Destruction"
+              },
+              "quantity": 136
+            },
+            "019e5415-052e-73e9-a0c3-fdbb10b930fe": {
+              "templateId": "Ingredient:ingredient_mechanical_parts_t01",
+              "attributes": {
+                "itemSource": "None"
+              },
+              "quantity": 45
+            },
+            "019da727-0d96-7450-a4c0-5767dda0dfcd": {
+              "templateId": "Ingredient:ingredient_rare_powercell",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 143
+            },
+            "019f4b2f-0714-7225-b9b8-d106a5e9c059": {
+              "templateId": "Trap:tid_ceiling_gas_vr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_critdamage_t05"
+                ],
+                "durability": 33,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019dc96e-c084-7858-9e10-c77a515df821": {
+              "templateId": "Ingredient:ingredient_twine_t04",
+              "attributes": {
+                "itemSource": "None"
+              },
+              "quantity": 616
+            },
+            "019e5980-2210-79b6-bef4-beb0a0b39813": {
+              "templateId": "Ingredient:ingredient_powder_t05",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019dc970-a13b-7088-a8d7-b2b3a4cc8448": {
+              "templateId": "Ingredient:ingredient_mechanical_parts_t04",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Destruction"
+              },
+              "quantity": 688
+            },
+            "019f3361-8bfd-792c-9aff-212e7dfcb783": {
+              "templateId": "Weapon:wid_sniper_boltaction_uc_ore_t01",
+              "attributes": {
+                "loadedAmmo": 5,
+                "level": 2,
+                "baseClipSize": 5,
+                "durability": 31.25,
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 1
+            },
+            "019f4634-a323-7fe2-9a01-9b74cd0447d5": {
+              "templateId": "Trap:tid_floor_spikes_uc_t01",
+              "attributes": {
+                "level": 5,
+                "durability": 27,
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 1
+            },
+            "9ba904fa-477a-4da7-88b0-bd6efcfc25a9": {
+              "templateId": "Trap:tid_ceiling_falling_sr_t05",
+              "attributes": {
+                "loadedAmmo": 0,
+                "level": 60,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 24
+              },
+              "quantity": 156
+            },
+            "019e41ce-54f4-7ea8-b83c-6a6f78ce6be6": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f2f69-027d-724a-889e-463aedf4fc7e": {
+              "templateId": "Weapon:wid_pistol_autoheavy_founders_vr_ore_t02",
+              "attributes": {
+                "loadedAmmo": 25,
+                "level": 20,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_firerate_ranged_t01",
+                  "Alteration:aid_att_stability_t02",
+                  "Alteration:aid_ele_nature_t02",
+                  "Alteration:aid_att_damage_t03",
+                  "Alteration:aid_att_magazinesize_t01"
+                ],
+                "baseClipSize": 25,
+                "durability": 178.07861328125,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019eeb39-5166-798a-91c2-b35fb5f15e3b": {
+              "templateId": "Ingredient:ingredient_mechanical_parts_t05",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019f0ee5-8835-7de2-9447-70a334a0f271": {
+              "templateId": "Ingredient:ingredient_mechanical_parts_t05",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 663
+            },
+            "019da720-be96-7233-bb31-b8a943b92be6": {
+              "templateId": "Ingredient:ingredient_ore_coal",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Destruction"
+              },
+              "quantity": 251
+            },
+            "1e8a6549-040c-1417-002f-00fcb10fa83c": {
+              "templateId": "Ingredient:ingredient_bacon",
+              "attributes": {
+                "loadedAmmo": 0,
+                "level": 0,
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 395
+            },
+            "019f55d1-2b1a-783d-ae0e-e81f20f8fa24": {
+              "templateId": "Weapon:wid_pistol_semiauto_vr_crystal_t05",
+              "attributes": {
+                "loadedAmmo": 16,
+                "level": 41,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_reloadspeed_ranged_t05",
+                  "Alteration:aid_att_magazinesize_t05",
+                  "Alteration:aid_ele_energy_t05",
+                  "Alteration:aid_att_critdamage_t04",
+                  "Alteration:aid_conditional_boss_dmgbonus_t05"
+                ],
+                "baseClipSize": 16,
+                "durability": 225,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019e353a-1bcf-73cd-b3a0-5ed31b143b12": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f509d-07da-76a5-bd32-83f55b404c52": {
+              "templateId": "Trap:tid_wall_speaker_vr_t05",
+              "attributes": {
+                "level": 47,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_knockbackimpact_t05"
+                ],
+                "durability": 22,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019e41cf-0d7f-72fa-9bcf-20bf1074e621": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019f0ee5-8836-7db9-9d79-007a9d5ea886": {
+              "templateId": "Ingredient:ingredient_twine_t05",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::AI, EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 588
+            },
+            "019f5093-10cb-7b8e-8f88-714245f26704": {
+              "templateId": "Trap:tid_ceiling_falling_vr_t05",
+              "attributes": {
+                "level": 47,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_critchance_t04",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_critdamage_t05"
+                ],
+                "durability": 22,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f4629-965a-78fd-8851-69816722183a": {
+              "templateId": "Trap:tid_floor_spikes_wood_uc_t01",
+              "attributes": {
+                "level": 3,
+                "durability": 202,
+                "itemSource": "EFortPickupSourceTypeFlag::Container, EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019dd5f1-1d6c-757f-afa4-9b9c55a9c4b7": {
+              "templateId": "Ingredient:ingredient_crystal_sunbeam",
+              "attributes": {
+                "itemSource": "None"
+              },
+              "quantity": 96
+            },
+            "019def8f-2621-7ede-820f-78f11b51df4d": {
+              "templateId": "Ingredient:ingredient_mechanical_parts_t02",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 87
+            },
+            "019ecf4a-5961-7695-a817-136ec445ff6c": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019e41f8-41c7-749a-8e9a-8bd3940563c6": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f5099-40ef-7023-a5d4-43e48b6ace59": {
+              "templateId": "Trap:tid_floor_campfire_vr_t05",
+              "attributes": {
+                "level": 48,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_healing_t05",
+                  "Alteration:aid_att_healing_t05"
+                ],
+                "durability": 54,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f3256-374d-7968-a70a-27e1e0ba29ea": {
+              "templateId": "Trap:tid_ceiling_electric_aoe_vr_t05",
+              "attributes": {
+                "level": 45,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_energy_intrin_t05",
+                  "Alteration:aid_att_critchance_t04",
+                  "Alteration:aid_att_critdamage_t04",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_critdamage_t05"
+                ],
+                "durability": 33,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f325f-cfeb-7cef-8426-c9b8f0f0081a": {
+              "templateId": "Trap:tid_wall_cannons_sr_t05",
+              "attributes": {
+                "level": 45,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_buildingmaxhealth_t01"
+                ],
+                "durability": 36,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f5095-eadf-7c40-aaf7-abcfd9975fd0": {
+              "templateId": "Trap:tid_floor_campfire_vr_t05",
+              "attributes": {
+                "level": 41,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_healing_t04",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_healing_t04",
+                  "Alteration:aid_att_healing_t05"
+                ],
+                "durability": 54,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019e6f9a-2702-742f-90e1-4e3d31d4bada": {
+              "templateId": "Weapon:wid_pistol_rocket_sr_crystal_t04",
+              "attributes": {
+                "loadedAmmo": 10,
+                "level": 40,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_critdamage_t03",
+                  "Alteration:aid_att_reloadspeed_ranged_t03",
+                  "Alteration:aid_att_damage_physical_t03",
+                  "Alteration:aid_att_critchance_t03",
+                  "Alteration:aid_conditional_stunned_dmgbonus_t03",
+                  "Alteration:aid_g_affliction_v2"
+                ],
+                "baseClipSize": 10,
+                "durability": 46.44585418701172,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019e6fb2-52ec-766a-91ae-43c7d415dfb6": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019e892c-b4b3-7d82-ba97-752ebf6341f4": {
+              "templateId": "Weapon:wid_assault_auto_founders_sr_crystal_t05",
+              "attributes": {
+                "loadedAmmo": 30,
+                "level": 52,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_ranged_reloadspeed",
+                  "Alteration:aid_att_ranged_headshotdamage_alt1",
+                  "Alteration:aid_g_ranged_energy",
+                  "Alteration:aid_att_ranged_damage_alt2",
+                  "Alteration:aid_att_ranged_critdamage"
+                ],
+                "baseClipSize": 30,
+                "durability": 66.34220123291016,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019f3366-cae9-7d52-aeb2-118fc5e14a99": {
+              "templateId": "Trap:tid_floor_spikes_wood_uc_t01",
+              "attributes": {
+                "level": 2,
+                "durability": 202,
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 1
+            },
+            "019f55cc-7b47-750e-8a8c-d6c6cda51256": {
+              "templateId": "Trap:tid_wall_speaker_vr_t05",
+              "attributes": {
+                "level": 40,
+                "durability": 22,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019f325f-ce72-7f0a-99cc-92aad265406e": {
+              "templateId": "Trap:tid_wall_light_vr_t05",
+              "attributes": {
+                "level": 49,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 22,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f55cf-103c-7260-acbd-988e7f8b8fde": {
+              "templateId": "Trap:tid_wall_electric_vr_t05",
+              "attributes": {
+                "level": 46,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_energy_intrin_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_damage_t04"
+                ],
+                "durability": 33,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "20b3c661-1e03-0419-0008-0179dce5785c": {
+              "templateId": "Ingredient:ingredient_duct_tape",
+              "attributes": {
+                "loadedAmmo": 0,
+                "level": 0,
+                "itemSource": "None"
+              },
+              "quantity": 781
+            },
+            "019f4627-c0fd-772a-b970-f0069db559dc": {
+              "templateId": "Trap:tid_wall_wood_spikes_c_t01",
+              "attributes": {
+                "level": 3,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t01"
+                ],
+                "durability": 180,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f4b2f-0a3a-7bb7-8686-5756df818c98": {
+              "templateId": "Trap:tid_wall_cannons_sr_t05",
+              "attributes": {
+                "level": 40,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_buildingmaxhealth_t01"
+                ],
+                "durability": 36,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f5099-3fef-7302-9688-48547e287ea6": {
+              "templateId": "Trap:tid_floor_spikes_vr_t05",
+              "attributes": {
+                "level": 41,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t04",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_critdamage_t04",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 33,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "09af49f5-1b0c-0e17-0016-00bbe3b681fe": {
+              "templateId": "Ammo:ammodatabulletsheavy",
+              "attributes": {
+                "loadedAmmo": 0,
+                "level": 0,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1000
+            },
+            "019eb5dd-5af0-7078-a1e1-915ff55bc473": {
+              "templateId": "Trap:tid_floor_tar_sr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_fire_intrin_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 24,
+                "itemSource": "None"
+              },
+              "quantity": 167
+            },
+            "019f3365-d8ef-71fa-a730-94a6216287d4": {
+              "templateId": "Trap:tid_wall_speaker_uc_t01",
+              "attributes": {
+                "level": 1,
+                "durability": 18,
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 1
+            },
+            "019e564c-60eb-77b2-b649-ea9d6d4bdd94": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f0878-1b9e-7d75-ba55-1cd992b7cc80": {
+              "templateId": "Trap:tid_ceiling_electric_aoe_sr_t05",
+              "attributes": {
+                "level": 52,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_energy_intrin_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 36,
+                "itemSource": "EFortPickupSourceTypeFlag::Player, EFortPickupSourceTypeFlag::Tossed: EFortPickupSpawnSource::TossedByPlayer"
+              },
+              "quantity": 176
+            },
+            "019f3366-fc92-7bb5-a0e9-aa85a9cdeb14": {
+              "templateId": "Weapon:wid_assault_semiauto_c_ore_t01",
+              "attributes": {
+                "loadedAmmo": 30,
+                "level": 3,
+                "baseClipSize": 30,
+                "durability": 31.25,
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 1
+            },
+            "3c484eef-7e52-4b06-802f-187da6a4deb8": {
+              "templateId": "Ammo:ammodatabulletslight",
+              "attributes": {},
+              "quantity": 5413
+            },
+            "019da556-4d39-7535-a528-4194fc22a1e1": {
+              "templateId": "Ammo:ammodataexplosive",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::AI, EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 120
+            },
+            "019f325c-e140-71a4-bb17-d70e021fd527": {
+              "templateId": "Trap:tid_wall_light_sr_t05",
+              "attributes": {
+                "level": 46,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_buildingmaxhealth_t01"
+                ],
+                "durability": 24,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f5095-f8be-799c-a748-4045848d09a2": {
+              "templateId": "Trap:tid_ceiling_falling_vr_t05",
+              "attributes": {
+                "level": 44,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05"
+                ],
+                "durability": 22,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f5095-f954-7def-ab79-808323e3765e": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 304
+            },
+            "019e9411-1ef3-72fa-962f-2e5276c13d4f": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019f55d2-7bdf-709a-a09b-83752c1be8d0": {
+              "templateId": "Trap:tid_wall_launcher_vr_t05",
+              "attributes": {
+                "level": 43,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_knockbackimpact_t05"
+                ],
+                "durability": 22,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019e9785-96a5-7282-b570-ab49a8d8b344": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f0ed1-85ef-7b74-a0f4-ad6afde3a597": {
+              "templateId": "Trap:tid_ceiling_gas_sr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_effectduration_t05"
+                ],
+                "durability": 36,
+                "itemSource": "None"
+              },
+              "quantity": 16
+            },
+            "019e794b-8ece-7382-b11f-4dfe2e2a8b8d": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f5092-8eed-732e-b1e9-0ec17ccc81aa": {
+              "templateId": "Trap:tid_floor_hoverboard_speed_r_t01",
+              "attributes": {
+                "level": 10,
+                "durability": 620,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019fc8eb-9d11-728e-a96d-f52b8eaa11ed": {
+              "templateId": "Trap:tid_ceiling_electric_aoe_r_t01",
+              "attributes": {
+                "level": 9,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_nature_intrin_t01",
+                  "Alteration:aid_att_critchance_t01"
+                ],
+                "durability": 30,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "01a174f2-5c24-7b7d-8915-3894cfd09671": {
+              "templateId": "Trap:tid_floor_ward_uc_t03",
+              "attributes": {
+                "level": 20,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_maxdurability_trap_t01",
+                  "Alteration:aid_att_maxdurability_trap_t01",
+                  "Alteration:aid_att_damage_t01"
+                ],
+                "durability": 15,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f4b28-fc49-7227-a06b-d3b5ed389725": {
+              "templateId": "Trap:tid_floor_spikes_vr_t05",
+              "attributes": {
+                "level": 50,
+                "durability": 33,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019f55cd-5aff-774e-8aeb-8bf61056c7f5": {
+              "templateId": "Weapon:wid_shotgun_burst_blackmetal_sr_crystal_t05",
+              "attributes": {
+                "loadedAmmo": 10,
+                "level": 60,
+                "alterationDefinitions": [
+                  "Alteration:aid_g_onreload_spawnsparkburst",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_reloadspeed_ranged_t05",
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_reloadspeed_ranged_t05"
+                ],
+                "baseClipSize": 10,
+                "durability": 271.08270263671875,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019dc978-3801-7c5c-bcad-5f77b8ee36cc": {
+              "templateId": "Ingredient:ingredient_ore_brightcore",
+              "attributes": {},
+              "quantity": 179
+            },
+            "019e356e-edb3-79e0-b205-40683e8ae887": {
+              "templateId": "Ingredient:ingredient_twine_t05",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019eb5dd-71a2-71bb-9efb-a0369b449389": {
+              "templateId": "Trap:tid_floor_freeze_sr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_effectduration_t05"
+                ],
+                "durability": 24,
+                "itemSource": "None"
+              },
+              "quantity": 22
+            },
+            "2097db69-382a-4d8b-9e50-887888ca1585": {
+              "templateId": "WorldItem:stoneitemdata",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 5000
+            },
+            "019f55d1-2d0f-7b4d-aedd-f80deace5a3e": {
+              "templateId": "Trap:tid_wall_light_vr_t05",
+              "attributes": {
+                "level": 46,
+                "durability": 22,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019f3367-312e-7cfa-b3d5-fb9eb05a55d6": {
+              "templateId": "Trap:tid_ceiling_gas_uc_t01",
+              "attributes": {
+                "level": 1,
+                "durability": 27,
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 1
+            },
+            "019f5096-3163-7cc8-83a0-9fa467a153b6": {
+              "templateId": "Trap:tid_ceiling_electric_aoe_sr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_nature_intrin_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_buildingheal_t01"
+                ],
+                "durability": 36,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f5095-edce-7887-a648-42302b67bd4c": {
+              "templateId": "Trap:tid_wall_wood_spikes_vr_t05",
+              "attributes": {
+                "level": 48,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_damage_t05"
+                ],
+                "durability": 245,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019dc975-ee73-79bd-b23f-d58cdbbc4e60": {
+              "templateId": "Ingredient:ingredient_ore_obsidian",
+              "attributes": {
+                "itemSource": "None"
+              },
+              "quantity": 117
+            },
+            "019f325c-df4f-7f75-8a30-f5792e933438": {
+              "templateId": "Trap:tid_floor_freeze_sr_t05",
+              "attributes": {
+                "level": 48,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_maxdurability_trap_t01"
+                ],
+                "durability": 24,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f325c-dfe7-74d3-9055-fd8498fc5b49": {
+              "templateId": "Trap:tid_floor_flamegrill_vr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_fire_intrin_t04",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_damage_t05"
+                ],
+                "durability": 22,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f3258-e843-7057-9e63-027f8d390c90": {
+              "templateId": "Trap:tid_wall_darts_vr_t05",
+              "attributes": {
+                "level": 46,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_critdamage_t04",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 41,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "dfdd6e6e-ee8b-4036-a96a-c573fddae5f3": {
+              "templateId": "WorldItem:wooditemdata",
+              "attributes": {},
+              "quantity": 4800
+            },
+            "12c3af72-0e0c-1417-0028-0014989bdec8": {
+              "templateId": "Ingredient:ingredient_resin",
+              "attributes": {
+                "loadedAmmo": 0,
+                "level": 0,
+                "itemSource": "None"
+              },
+              "quantity": 455
+            },
+            "1cca1705-08d5-bf85-b20f-08400ab8dde3": {
+              "templateId": "Ammo:ammodatabulletsmedium",
+              "attributes": {
+                "loadedAmmo": 0,
+                "level": 0,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 4000
+            },
+            "019f55cf-103e-7a73-ae2b-6ec6ffec9b00": {
+              "templateId": "Trap:tid_wall_darts_vr_t05",
+              "attributes": {
+                "level": 40,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_critdamage_t05"
+                ],
+                "durability": 41,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019eca6f-3819-71ea-8eba-fca71de61137": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019e4760-8dda-7d34-82a5-f42d1e0d89b3": {
+              "templateId": "Ingredient:ingredient_mechanical_parts_t05",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019da727-0c39-77fa-92bd-44726f00d417": {
+              "templateId": "Ingredient:ingredient_flowers",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Container, EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 903
+            },
+            "019f55d2-7e65-724d-9bc0-4533c801c2a0": {
+              "templateId": "Trap:tid_wall_speaker_sr_t05",
+              "attributes": {
+                "level": 41,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_buildingmaxhealth_t01"
+                ],
+                "durability": 24,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "0995f22e-1b0c-0e17-0016-00a8e3b63c14": {
+              "templateId": "Weapon:edittool",
+              "attributes": {
+                "loadedAmmo": 0,
+                "inventory_overflow_date": false,
+                "level": 0,
+                "alterationDefinitions": [],
+                "durability": 1,
+                "itemSource": ""
+              },
+              "quantity": 1
+            },
+            "019dab89-bad6-7657-9765-eebd5209514b": {
+              "templateId": "Ingredient:ingredient_powder_t05",
+              "attributes": {},
+              "quantity": 999
+            },
+            "09b32870-1b0c-0e17-0016-00bbe3b681ba": {
+              "templateId": "Ammo:ammodatashells",
+              "attributes": {
+                "loadedAmmo": 0,
+                "level": 0,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1129
+            },
+            "019f3256-34c1-75af-a960-aeb819811624": {
+              "templateId": "Trap:tid_wall_darts_vr_t05",
+              "attributes": {
+                "level": 41,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t04",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_damage_t05"
+                ],
+                "durability": 41,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019e6575-0e10-7225-a051-4efbb46c1bfe": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::AI, EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f2738-36c7-7ba7-97e7-0a0c9e381f7b": {
+              "templateId": "Trap:tid_ceiling_electric_single_sr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_nature_intrin_t04",
+                  "Alteration:aid_att_critchance_t04",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_buildingmaxhealth_t01"
+                ],
+                "durability": 24,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f0a18-f1c9-7358-bb9a-04a701a4a8bd": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f55cc-7a1b-71ef-9207-3cdeb31cdcc5": {
+              "templateId": "Trap:tid_floor_health_vr_t05",
+              "attributes": {
+                "level": 45,
+                "durability": 7,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019f4b2b-9cc7-779a-b74e-2348ce305b52": {
+              "templateId": "Trap:tid_wall_darts_vr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_critchance_t04",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 41,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019eb5dc-37cc-7b1b-8c51-f2a2a552290f": {
+              "templateId": "Trap:tid_wall_launcher_sr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_buildingheal_t05"
+                ],
+                "durability": 24,
+                "itemSource": "None"
+              },
+              "quantity": 177
+            },
+            "019ed1f6-9535-7d94-b53a-2d6f91b66844": {
+              "templateId": "Trap:tid_wall_speaker_sr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 24,
+                "itemSource": "None"
+              },
+              "quantity": 30
+            },
+            "019f462a-c057-7e1a-8554-7476e2ffc5f2": {
+              "templateId": "Trap:tid_ceiling_electric_single_c_t02",
+              "attributes": {
+                "level": 10,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_energy_intrin_t01",
+                  "Alteration:aid_att_damage_t01"
+                ],
+                "durability": 16,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 2
+            },
+            "019e740f-301f-7538-a80d-0bf92420d743": {
+              "templateId": "Weapon:wid_blunt_hammer_stormking_sr_ore_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_g_onhit_chargestormkinghammer",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_firerate_melee_t05",
+                  "Alteration:aid_att_damage_t05"
+                ],
+                "durability": 353.67059326171875,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019f325f-d022-78f8-9e60-3c2fefb783f2": {
+              "templateId": "Trap:tid_floor_freeze_vr_t05",
+              "attributes": {
+                "level": 44,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_knockbackimpact_t05"
+                ],
+                "durability": 22,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "01a174f2-59fe-7216-a8de-27332ea58e67": {
+              "templateId": "Trap:tid_floor_spikes_wood_uc_t02",
+              "attributes": {
+                "level": 11,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t01",
+                  "Alteration:aid_att_damage_t01",
+                  "Alteration:aid_att_critdamage_t01"
+                ],
+                "durability": 202,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019e36bd-2feb-7748-a858-3876cba481c5": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f509d-07ad-79b9-bede-e2d634ade51d": {
+              "templateId": "Trap:tid_floor_spikes_vr_t05",
+              "attributes": {
+                "level": 44,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_damage_t05"
+                ],
+                "durability": 33,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f5095-fa52-7945-94dd-943f63d8a6a0": {
+              "templateId": "Trap:tid_floor_spikes_wood_vr_t05",
+              "attributes": {
+                "level": 46,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_critdamage_t04",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_damage_t05"
+                ],
+                "durability": 245,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f55ce-976a-7f47-a110-f37f85e9c30d": {
+              "templateId": "Trap:tid_floor_spikes_wood_vr_t05",
+              "attributes": {
+                "level": 46,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_damage_t05"
+                ],
+                "durability": 245,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "01a174f2-59cc-7a01-826c-d18d45f07895": {
+              "templateId": "Trap:tid_floor_spikes_wood_uc_t03",
+              "attributes": {
+                "level": 20,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t01",
+                  "Alteration:aid_att_damage_t01",
+                  "Alteration:aid_att_damage_t01"
+                ],
+                "durability": 202,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "20551666-1903-0419-0008-0203dc9b4a0a": {
+              "templateId": "Ingredient:ingredient_rare_mechanism",
+              "attributes": {
+                "loadedAmmo": 0,
+                "level": 0
+              },
+              "quantity": 550
+            },
+            "019fc8e3-fe6c-7015-b097-168e9792ed91": {
+              "templateId": "Trap:tid_floor_ward_uc_t02",
+              "attributes": {
+                "level": 11,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_t01",
+                  "Alteration:aid_att_critdamage_t01",
+                  "Alteration:aid_att_damage_t01"
+                ],
+                "durability": 15,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f3256-371f-7805-a152-731e16ec9fb9": {
+              "templateId": "Trap:tid_floor_spikes_vr_t05",
+              "attributes": {
+                "level": 41,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_damage_t04",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_damage_t05"
+                ],
+                "durability": 33,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019da9ef-627e-7f82-b081-8fe19ce61ac2": {
+              "templateId": "Ingredient:ingredient_mechanical_parts_t05",
+              "attributes": {
+                "itemSource": "None"
+              },
+              "quantity": 999
+            },
+            "019de328-a9fa-787e-8e5c-291999309ccf": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::AI, EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019e3d9a-432c-7732-93e0-6fc7427c5059": {
+              "templateId": "Ingredient:ingredient_blastpowder",
+              "attributes": {},
+              "quantity": 2
+            },
+            "019f509c-fcb4-76e7-87ed-393213895ceb": {
+              "templateId": "Trap:tid_floor_flamegrill_vr_t05",
+              "attributes": {
+                "level": 46,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_fire_intrin_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 22,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019fc8f0-647d-7c85-a4aa-f04e89d7222d": {
+              "templateId": "Trap:tid_floor_ward_uc_t02",
+              "attributes": {
+                "level": 11,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_maxdurability_trap_t01",
+                  "Alteration:aid_att_maxdurability_trap_t01",
+                  "Alteration:aid_att_maxdurability_trap_t01"
+                ],
+                "durability": 15,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019e3dd1-cfa9-77c9-86ab-29352c6fdab7": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {},
+              "quantity": 999
+            },
+            "1135b20f-0c14-4877-9319-97c22619744e": {
+              "templateId": "Weapon:wid_blunt_hammer_stormking_sr_ore_t04",
+              "attributes": {
+                "loadedAmmo": 0,
+                "level": 40,
+                "alterationDefinitions": [
+                  "Alteration:aid_g_onhit_chargestormkinghammer",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_firerate_melee_t05",
+                  "Alteration:aid_att_damage_t05"
+                ],
+                "durability": 343.74993896484375
+              },
+              "quantity": 1
+            },
+            "019f4b2b-9e57-7628-b952-11fb409bd29e": {
+              "templateId": "Trap:tid_ceiling_electric_aoe_vr_t05",
+              "attributes": {
+                "level": 48,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_energy_intrin_t04",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 33,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "0869db01-000c-0f17-0036-01eff10cc35f": {
+              "templateId": "Ingredient:ingredient_powder_t01",
+              "attributes": {
+                "loadedAmmo": 0,
+                "level": 0,
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 90
+            },
+            "019e1977-aa09-7534-8986-686847cdc028": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019e5297-8199-735d-bb47-c8e60b1ab6a2": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019db9bf-e19a-79c2-b003-4017ad90673b": {
+              "templateId": "Ingredient:ingredient_mechanical_parts_t03",
+              "attributes": {},
+              "quantity": 229
+            },
+            "019f17f3-b341-765c-84cb-82295b05b13f": {
+              "templateId": "Weapon:wid_explosive_fleming_sr_ore_t05",
+              "attributes": {
+                "loadedAmmo": 6,
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_conditional_boss_dmgbonus_t05",
+                  "Alteration:aid_g_standstill_stackbuff_damage"
+                ],
+                "baseClipSize": 6,
+                "durability": 97,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019f4b2b-9a3b-7652-b309-e5cef00d9f58": {
+              "templateId": "Trap:tid_floor_health_vr_t05",
+              "attributes": {
+                "level": 46,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_healing_t05",
+                  "Alteration:aid_att_healing_t05",
+                  "Alteration:aid_att_healing_t05",
+                  "Alteration:aid_att_healing_t05"
+                ],
+                "durability": 7,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019e2cc9-82ed-7ff8-ab63-7f63119fd857": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019f5095-edcc-7620-8fd2-689773753333": {
+              "templateId": "Trap:tid_floor_campfire_vr_t05",
+              "attributes": {
+                "level": 41,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_healing_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_healing_t05",
+                  "Alteration:aid_att_healing_t05"
+                ],
+                "durability": 54,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019e0694-f9a9-74e8-8130-87d2ed31efdd": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "d500ddd3-6d5d-47cd-b027-5e51bf608057": {
+              "templateId": "Weapon:wid_sniper_vacuumtube_bow_sr_crystal_t05",
+              "attributes": {
+                "loadedAmmo": 1,
+                "level": 52,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_nature_intrin_t04",
+                  "Alteration:aid_att_critdamage_t04",
+                  "Alteration:aid_att_damage_t04",
+                  "Alteration:aid_att_headshotdamage_t04",
+                  "Alteration:aid_att_critchance_t04",
+                  "Alteration:aid_g_onkill_chainlightning"
+                ],
+                "baseClipSize": 1,
+                "durability": 38.982627868652344
+              },
+              "quantity": 1
+            },
+            "01a17506-7fa7-7824-aaf1-b2bb28dc96ee": {
+              "templateId": "Weapon:buildingitemdata_floor",
+              "attributes": {},
+              "quantity": 1
+            },
+            "019f3255-1277-7c11-bfe1-5fa98437a592": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 444
+            },
+            "019da727-0c39-7386-ac43-776f7af72822": {
+              "templateId": "Ingredient:ingredient_herbs",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019f2c64-69a7-76ff-9168-23d63883ad0e": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::AI, EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019eab92-92f9-7997-99f8-1f4692428be8": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019da72d-3d84-727a-ad7d-a3a640760f9c": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Destruction"
+              },
+              "quantity": 999
+            },
+            "019dab89-cdb4-7c5c-99f3-4ad0cc4f4810": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "None"
+              },
+              "quantity": 999
+            },
+            "019f4632-7a7c-7b0e-83de-5009adcb0486": {
+              "templateId": "Trap:tid_wall_wood_spikes_c_t02",
+              "attributes": {
+                "level": 10,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t02",
+                  "Alteration:aid_att_maxdurability_trap_t01"
+                ],
+                "durability": 180,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "2ba96673-5f78-44f7-b4be-a8e4f73c5b90": {
+              "templateId": "Ingredient:ingredient_crystal_quartz",
+              "attributes": {
+                "itemSource": "None"
+              },
+              "quantity": 893
+            },
+            "019df02d-a61a-76c0-b0ba-ec41f72ba504": {
+              "templateId": "Ingredient:ingredient_crystal_shadowshard",
+              "attributes": {
+                "itemSource": "None"
+              },
+              "quantity": 80
+            },
+            "019f273f-5333-7b9f-b337-898711eaf2c8": {
+              "templateId": "Trap:tid_ceiling_gas_sr_t05",
+              "attributes": {
+                "level": 50,
+                "durability": 36,
+                "itemSource": "EFortPickupSourceTypeFlag::AI"
+              },
+              "quantity": 1
+            },
+            "019d9ab3-5cb2-7312-b47e-9e01eca8959d": {
+              "templateId": "Ingredient:ingredient_twine_t02",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 303
+            },
+            "019e351b-6e6c-7935-87fe-f54faf7aa5e2": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019eca99-097d-7067-9dde-2a1f75abeafb": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019e7ba9-6ba3-7925-b9d0-ac6c0d05ce1a": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f509d-07ad-778a-814a-212fd419a763": {
+              "templateId": "Trap:tid_floor_player_jump_pad_free_direction",
+              "attributes": {
+                "level": 1,
+                "durability": 620,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019eca98-ef3f-7619-8633-619367b73922": {
+              "templateId": "Weapon:wid_explosive_stormking_sr_ore_t05",
+              "attributes": {
+                "level": 52,
+                "alterationDefinitions": [
+                  "Alteration:aid_g_stormkinglaunchercharge",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_firerate_ranged_t05"
+                ],
+                "durability": 49.26338195800781,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019f0d77-72fc-765d-be8b-5c0ab1144249": {
+              "templateId": "Trap:tid_floor_health_sr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_healing_t05",
+                  "Alteration:aid_att_healing_t05",
+                  "Alteration:aid_att_healing_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_buildingheal_t05"
+                ],
+                "durability": 8,
+                "itemSource": "None"
+              },
+              "quantity": 44
+            },
+            "019ec57c-c713-78df-9fc8-63cc51ebbba3": {
+              "templateId": "Ingredient:ingredient_twine_t05",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019ed999-d65b-7761-85a9-400ed05fd7dc": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019fc8e3-fe6c-74bc-bafe-d6607d4bd5b2": {
+              "templateId": "Trap:tid_ceiling_gas_uc_t02",
+              "attributes": {
+                "level": 10,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t01",
+                  "Alteration:aid_att_damage_t01",
+                  "Alteration:aid_att_maxdurability_trap_t01"
+                ],
+                "durability": 27,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019fc8e3-fd3f-75c5-968e-b8b5752c778e": {
+              "templateId": "Trap:tid_ceiling_electric_single_uc_t03",
+              "attributes": {
+                "level": 20,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_energy_intrin_t01",
+                  "Alteration:aid_att_damage_t01",
+                  "Alteration:aid_att_maxdurability_trap_t01"
+                ],
+                "durability": 18,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019e8c7d-649b-7f31-bf61-b2d0ae69be82": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f5093-12f1-7343-9b17-c42acb9c5f01": {
+              "templateId": "Trap:tid_floor_freeze_sr_t05",
+              "attributes": {
+                "level": 45,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_buildingheal_t01"
+                ],
+                "durability": 24,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019db998-7d09-7687-85e7-dad2773858ab": {
+              "templateId": "Ingredient:ingredient_twine_t03",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 461
+            },
+            "9b0d8989-9106-44fd-8d71-253edf337e58": {
+              "templateId": "Ingredient:ingredient_ore_malachite",
+              "attributes": {
+                "level": 0
+              },
+              "quantity": 84
+            },
+            "019da9e2-d118-7186-bef6-859e78fa7ba6": {
+              "templateId": "Ingredient:ingredient_batteries",
+              "attributes": {},
+              "quantity": 563
+            },
+            "019e3025-e6c0-7069-b483-80a78edb3ef7": {
+              "templateId": "Ingredient:ingredient_powder_t05",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::AI, EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 614
+            },
+            "019f2c42-913c-77f0-8ea4-6a1c34f7e75d": {
+              "templateId": "Trap:tid_floor_launcher_sr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 24,
+                "itemSource": "None"
+              },
+              "quantity": 195
+            },
+            "019f55d3-239d-7a46-9044-2a3d2f7a8adc": {
+              "templateId": "Trap:tid_ceiling_gas_vr_t05",
+              "attributes": {
+                "level": 40,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t04",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_critdamage_t04"
+                ],
+                "durability": 33,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f2c48-91d0-75bf-922d-43b067d589a9": {
+              "templateId": "Trap:tid_wall_cannons_sr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t01"
+                ],
+                "durability": 36,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f5095-edcd-7ae0-8eb2-0aca0a40ba22": {
+              "templateId": "Trap:tid_wall_launcher_vr_t05",
+              "attributes": {
+                "level": 48,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_knockbackimpact_t04",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t04",
+                  "Alteration:aid_att_knockbackimpact_t05"
+                ],
+                "durability": 22,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "34035aa8-08d6-d108-1f42-2c0a436c1779": {
+              "templateId": "Ingredient:ingredient_powder_t02",
+              "attributes": {
+                "loadedAmmo": 0,
+                "level": 0,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 93
+            },
+            "019e3045-9612-754c-a5f4-10405103c689": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019dc970-9f74-788d-b104-aea9acfbb6a9": {
+              "templateId": "Ingredient:ingredient_powder_t04",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::AI, EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 704
+            },
+            "019eca6f-3818-7dce-aaac-a4ca99e64b81": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019ddbae-a8d0-7b9c-ba17-4f82e09fcf8a": {
+              "templateId": "Ingredient:ingredient_ore_silver",
+              "attributes": {
+                "itemSource": "None"
+              },
+              "quantity": 24
+            },
+            "3dfb7cf5-08d5-bf87-4cfb-a4ac33d084a2": {
+              "templateId": "Ammo:ammodataenergycell",
+              "attributes": {
+                "loadedAmmo": 0,
+                "level": 0,
+                "itemSource": "None"
+              },
+              "quantity": 2941
+            },
+            "019f5096-2ea7-7696-bc60-e49c2d7590cb": {
+              "templateId": "Trap:tid_wall_launcher_vr_t05",
+              "attributes": {
+                "level": 46,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_knockbackimpact_t04",
+                  "Alteration:aid_att_maxdurability_trap_t04"
+                ],
+                "durability": 22,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f0d77-bbde-7756-91e5-6c666a9c4a23": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019dab8d-13cc-7d60-a12b-bdd5705f1189": {
+              "templateId": "Ingredient:ingredient_mechanical_parts_t05",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Destruction"
+              },
+              "quantity": 999
+            },
+            "019f3366-c9bb-7f8a-8e64-2e392e8e3baa": {
+              "templateId": "Trap:tid_wall_launcher_uc_t01",
+              "attributes": {
+                "level": 1,
+                "durability": 18,
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 1
+            },
+            "01a17506-7fa7-7280-aebb-182422237406": {
+              "templateId": "Weapon:buildingitemdata_stair_w",
+              "attributes": {},
+              "quantity": 1
+            },
+            "019dbfd3-8636-74df-9a39-d771d80bcdda": {
+              "templateId": "Ingredient:ingredient_powder_t03",
+              "attributes": {},
+              "quantity": 348
+            },
+            "019ed23c-a49f-7d88-accc-c8e337222761": {
+              "templateId": "Trap:tid_floor_spikes_wood_sr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_buildingheal_t05"
+                ],
+                "durability": 270,
+                "itemSource": "None"
+              },
+              "quantity": 31
+            },
+            "019f2f5b-0da1-7f22-82e5-e02b0d7eafa3": {
+              "templateId": "Weapon:wid_sniper_shredder_vr_ore_t05",
+              "attributes": {
+                "loadedAmmo": 8,
+                "level": 42,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_critdamage_t04",
+                  "Alteration:aid_att_stability_t05",
+                  "Alteration:aid_ele_nature_t05",
+                  "Alteration:aid_att_headshotdamage_t05",
+                  "Alteration:aid_conditional_afflicted_dmgbonus_t05"
+                ],
+                "baseClipSize": 8,
+                "durability": 280,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019ebd15-2cab-79b0-8432-53752c4c6e9d": {
+              "templateId": "Ingredient:ingredient_powder_t05",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Destruction"
+              },
+              "quantity": 999
+            },
+            "019e355c-8bf5-75ab-8565-deb94e6a9992": {
+              "templateId": "Ingredient:ingredient_mechanical_parts_t05",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f55d1-2e3d-7bb5-9076-402edc52dd69": {
+              "templateId": "Trap:tid_wall_launcher_vr_t05",
+              "attributes": {
+                "level": 40,
+                "durability": 22,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019f5099-3dcc-729a-b9e5-0736e12f1f1b": {
+              "templateId": "Trap:tid_wall_darts_vr_t05",
+              "attributes": {
+                "level": 40,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_critdamage_t05"
+                ],
+                "durability": 41,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019e87a8-362a-7226-b45c-4d607fd2abb6": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019fc8eb-9d11-78d6-b139-fa43768827ea": {
+              "templateId": "Trap:tid_floor_ward_r_t01",
+              "attributes": {
+                "level": 6,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_t01",
+                  "Alteration:aid_att_maxdurability_trap_t01"
+                ],
+                "durability": 16,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f509c-fe44-766f-b37c-fc365c26f17b": {
+              "templateId": "Trap:tid_floor_health_sr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_healing_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t04",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_buildingheal_t01"
+                ],
+                "durability": 8,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f3258-e6b6-7517-89b7-0137fdd60f47": {
+              "templateId": "Trap:tid_floor_tar_vr_t05",
+              "attributes": {
+                "level": 40,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_fire_intrin_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_critdamage_t05"
+                ],
+                "durability": 22,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f4b2f-0a02-7fe1-86ed-0e66779ec450": {
+              "templateId": "Trap:tid_wall_darts_vr_t05",
+              "attributes": {
+                "level": 40,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05"
+                ],
+                "durability": 41,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019eab80-1a5a-7fb8-b503-271d3af44368": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019dab8b-29f9-767e-afae-9d56159c7b0b": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Destruction"
+              },
+              "quantity": 999
+            },
+            "01a17506-7fa7-7ff8-a163-69bdcb6725a5": {
+              "templateId": "Weapon:buildingitemdata_wall",
+              "attributes": {},
+              "quantity": 1
+            },
+            "019f17ed-025a-7aa9-8bca-51079d594290": {
+              "templateId": "Weapon:wid_sniper_boltaction_scope_vr_ore_t04",
+              "attributes": {
+                "loadedAmmo": 5,
+                "level": 31,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_firerate_ranged_t03",
+                  "Alteration:aid_att_maxdurability_t03",
+                  "Alteration:aid_ele_water_t03",
+                  "Alteration:aid_att_damage_t03",
+                  "Alteration:aid_conditional_slowed_dmgbonus_t04"
+                ],
+                "baseClipSize": 5,
+                "durability": 70,
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 1
+            },
+            "019f3366-fdf1-7be1-8faf-836dcf6c9ac2": {
+              "templateId": "Trap:tid_wall_wood_spikes_uc_t01",
+              "attributes": {
+                "level": 3,
+                "durability": 202,
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 1
+            },
+            "019f55cc-78f0-7f03-b6a4-f7e31d3f4028": {
+              "templateId": "Trap:tid_ceiling_gas_vr_t05",
+              "attributes": {
+                "level": 45,
+                "durability": 33,
+                "itemSource": "None"
+              },
+              "quantity": 2
+            },
+            "019e63b6-118e-7d3a-b997-3e78c680127a": {
+              "templateId": "Ingredient:ingredient_twine_t05",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019eb5de-0b14-7323-87c0-25970d71d5aa": {
+              "templateId": "Trap:tid_wall_cannons_sr_t05",
+              "attributes": {
+                "level": 52,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 36,
+                "itemSource": "None"
+              },
+              "quantity": 173
+            },
+            "019da72d-3eb2-7d63-a7ef-a60eedde110a": {
+              "templateId": "Ingredient:ingredient_ore_copper",
+              "attributes": {
+                "durability": 0
+              },
+              "quantity": 52
+            },
+            "019f55cf-0edf-79a0-b7b4-223c8e0dc1ef": {
+              "templateId": "Trap:tid_ceiling_falling_vr_t05",
+              "attributes": {
+                "level": 46,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_damage_t05"
+                ],
+                "durability": 22,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f55cc-94e7-72a3-9fa1-e98cb76c21a9": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Destruction"
+              },
+              "quantity": 110
+            },
+            "019f55cf-0c22-74c9-9599-dc6fe7f51d6e": {
+              "templateId": "Trap:tid_floor_spikes_wood_vr_t05",
+              "attributes": {
+                "level": 43,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t04",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_damage_t04",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_damage_t05"
+                ],
+                "durability": 245,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019dab8d-1335-7f15-9cd9-a6da1a2b0d4d": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019e359e-a279-74ea-a13a-06e370cca6f7": {
+              "templateId": "Ingredient:ingredient_crystal_quartz",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019e4bb0-490d-792e-9094-1460baba7d38": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019ed241-1b93-709b-a354-a141ddf3a317": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f4627-c287-720b-ad73-ebdb59f5cad1": {
+              "templateId": "Trap:tid_ceiling_electric_single_c_t01",
+              "attributes": {
+                "level": 3,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_nature_intrin_t02"
+                ],
+                "durability": 16,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019fc8f0-647d-7828-a507-206dcc7f54c0": {
+              "templateId": "Trap:tid_wall_darts_uc_t02",
+              "attributes": {
+                "level": 10,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t01",
+                  "Alteration:aid_att_critchance_t01",
+                  "Alteration:aid_att_reloadspeed_trap_t01"
+                ],
+                "durability": 34,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019fc8f0-64b1-7476-a71d-02e6249b30fe": {
+              "templateId": "Trap:tid_floor_health_uc_t02",
+              "attributes": {
+                "level": 11,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_maxdurability_trap_t01",
+                  "Alteration:aid_att_maxdurability_trap_t01"
+                ],
+                "durability": 5,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019da72d-3eb1-7514-81ea-244eeb319e84": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Destruction"
+              },
+              "quantity": 999
+            },
+            "019e9c64-9f22-7f5b-8db4-828bedda8203": {
+              "templateId": "Ingredient:ingredient_nuts_bolts",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "01a17506-7fa7-7845-abf7-f0de9aa6284c": {
+              "templateId": "Weapon:buildingitemdata_roofs",
+              "attributes": {},
+              "quantity": 1
+            },
+            "019e63c3-f448-7206-8b14-1e5103da8a97": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Destruction"
+              },
+              "quantity": 999
+            },
+            "019ebd83-5f9e-72d1-ae5d-85b51b3c5c79": {
+              "templateId": "Trap:tid_floor_ward_sr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_traprange_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_buildingheal_t05"
+                ],
+                "durability": 20,
+                "itemSource": "None"
+              },
+              "quantity": 13
+            },
+            "4d1ed4d3-a547-400d-b4f4-de670d05604d": {
+              "templateId": "WorldItem:metalitemdata",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 5000
+            },
+            "019ebd8c-6507-700b-9d6a-adc6f62e3c69": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019e72a5-9b82-702c-9f9e-faae8da076b9": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019f03dc-b7a1-79da-8903-2246d191e495": {
+              "templateId": "Trap:tid_wall_electric_sr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_nature_intrin_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 36,
+                "itemSource": "None"
+              },
+              "quantity": 22
+            },
+            "019f5099-3d9b-7192-b954-5ac2aff98a1d": {
+              "templateId": "Trap:tid_wall_cannons_vr_t05",
+              "attributes": {
+                "level": 45,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05"
+                ],
+                "durability": 33,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f509c-fcb3-720b-b41f-3714dd7a3795": {
+              "templateId": "Trap:tid_wall_darts_vr_t05",
+              "attributes": {
+                "level": 49,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_damage_t04",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 41,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019eca87-78ac-7e82-b470-c4cf14ab49d0": {
+              "templateId": "Ingredient:ingredient_herbs",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::AI, EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 207
+            },
+            "019f55cf-5f05-724d-b383-ca7985e8ea67": {
+              "templateId": "Trap:tid_ceiling_falling_vr_t05",
+              "attributes": {
+                "level": 47,
+                "durability": 22,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019f3365-d7f6-72b8-a7b0-c2615ea6034c": {
+              "templateId": "Trap:tid_wall_wood_spikes_uc_t01",
+              "attributes": {
+                "level": 1,
+                "durability": 202,
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 1
+            },
+            "019eeb86-5749-7be3-840a-bfef65734c2e": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f55ce-97a1-7345-a1e5-d3aaba611302": {
+              "templateId": "Trap:tid_wall_wood_spikes_vr_t05",
+              "attributes": {
+                "level": 45,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t04",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 245,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 2
+            },
+            "3b04abb4-5900-402e-8a44-0bff0cd0ce88": {
+              "templateId": "Weapon:wid_explosive_stormking_sr_ore_t04",
+              "attributes": {
+                "loadedAmmo": 0,
+                "level": 40,
+                "alterationDefinitions": [
+                  "Alteration:aid_g_stormkinglaunchercharge",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_firerate_ranged_t05"
+                ],
+                "durability": 55.815391540527344
+              },
+              "quantity": 1
+            },
+            "019f4627-c0fe-7120-92af-c1b390100593": {
+              "templateId": "Trap:tid_wall_speaker_uc_t01",
+              "attributes": {
+                "level": 4,
+                "durability": 18,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019eeb37-0939-75c0-bf2e-ae7a3616faac": {
+              "templateId": "Trap:tid_wall_darts_sr_t05",
+              "attributes": {
+                "level": 54,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05"
+                ],
+                "durability": 45,
+                "itemSource": "None"
+              },
+              "quantity": 158
+            },
+            "019e6f8a-de5a-7d16-bb80-eea652f08541": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Destruction"
+              },
+              "quantity": 999
+            },
+            "019f55cf-5dd7-7308-99ed-f60dc58e6e10": {
+              "templateId": "Trap:tid_wall_launcher_vr_t05",
+              "attributes": {
+                "level": 47,
+                "durability": 22,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019eeb91-c44a-70a8-8090-f9c0c942a311": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019f3361-8d29-77cc-8c8d-2249ed383a9e": {
+              "templateId": "Trap:tid_wall_speaker_uc_t01",
+              "attributes": {
+                "level": 3,
+                "durability": 18,
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 1
+            },
+            "019f5096-2fd7-72f3-8444-c4b3f5a77954": {
+              "templateId": "Trap:tid_floor_flamegrill_vr_t05",
+              "attributes": {
+                "level": 42,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_fire_intrin_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_critdamage_t05"
+                ],
+                "durability": 22,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f08c9-d4da-70f3-a3fc-18af2a1b99c4": {
+              "templateId": "Ingredient:ingredient_ore_alloy",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019dafac-c5b5-76d3-a431-31ae6575054e": {
+              "templateId": "Ingredient:ingredient_mechanical_parts_t05",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::AI, EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019de32f-7619-72cc-bf04-0681b524b8a2": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019ed054-7323-7815-9e59-63444ffa05c2": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019f55d3-22a1-7d03-9895-eb9bdb4a4e9a": {
+              "templateId": "Trap:tid_floor_freeze_vr_t05",
+              "attributes": {
+                "level": 42,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_knockbackimpact_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_maxdurability_trap_t04"
+                ],
+                "durability": 22,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f2f4b-bac6-7cee-9ab5-c01cc4f512b0": {
+              "templateId": "Weapon:wid_sniper_neon_bow_sr_ore_t05",
+              "attributes": {
+                "loadedAmmo": 1,
+                "level": 52,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_energy_intrin_t05",
+                  "Alteration:aid_att_reloadspeed_ranged_t05",
+                  "Alteration:aid_att_firerate_ranged_t05",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_g_weapon_ondmg_applysnare_v2"
+                ],
+                "baseClipSize": 1,
+                "durability": 43.34038162231445,
+                "itemSource": "None"
+              },
+              "quantity": 1
+            },
+            "019f4634-a1f6-7d8d-871a-61ce9d436d52": {
+              "templateId": "Weapon:wid_shotgun_break_c_ore_t02",
+              "attributes": {
+                "loadedAmmo": 2,
+                "level": 10,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_reloadspeed_ranged_t02"
+                ],
+                "baseClipSize": 2,
+                "durability": 31.25,
+                "itemSource": "EFortPickupSourceTypeFlag::Container"
+              },
+              "quantity": 1
+            },
+            "019fc8eb-9caa-7479-a374-dd93fcc676ec": {
+              "templateId": "Trap:tid_floor_hoverboard_speed_r_t01",
+              "attributes": {
+                "level": 7,
+                "durability": 620,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019f55d2-7c10-7402-9f1c-3efc7cbc1f1f": {
+              "templateId": "Trap:tid_wall_darts_vr_t05",
+              "attributes": {
+                "level": 46,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t04",
+                  "Alteration:aid_att_maxdurability_trap_t04",
+                  "Alteration:aid_att_critdamage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05"
+                ],
+                "durability": 41,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            },
+            "019ebb5c-fc53-7bd7-833b-aca618fb1f4b": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {},
+              "quantity": 999
+            },
+            "019da9ee-ec60-71ca-b954-01d177ee75f0": {
+              "templateId": "Ingredient:ingredient_twine_t05",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019df4a0-a36b-7294-ad7c-3e1f31ab9c92": {
+              "templateId": "Ingredient:ingredient_planks",
+              "attributes": {
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 999
+            },
+            "019f4632-7887-7c72-8709-ef171bd0cc78": {
+              "templateId": "Trap:tid_ceiling_electric_single_c_t02",
+              "attributes": {
+                "level": 10,
+                "alterationDefinitions": [
+                  "Alteration:aid_ele_energy_intrin_t02",
+                  "Alteration:aid_att_critchance_t02"
+                ],
+                "durability": 16,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 2
+            },
+            "019f5095-f8bf-7776-81fb-3013c0041f06": {
+              "templateId": "Trap:tid_floor_spikes_vr_t05",
+              "attributes": {
+                "level": 50,
+                "alterationDefinitions": [
+                  "Alteration:aid_att_damage_physical_t05",
+                  "Alteration:aid_att_damage_t05",
+                  "Alteration:aid_att_maxdurability_trap_t05",
+                  "Alteration:aid_att_critchance_t05",
+                  "Alteration:aid_att_reloadspeed_trap_t05"
+                ],
+                "durability": 33,
+                "itemSource": "EFortPickupSourceTypeFlag::Tossed"
+              },
+              "quantity": 1
+            }
+          }
+        }
+      }
+    ],
+    "profileCommandRevision": 2037,
+    "creationTime": "2017-11-19T21:00:54.972Z",
+    "serverTime": "2026-12-02T10:11:42.870Z",
+    "responseVersion": 1
+  }
+}

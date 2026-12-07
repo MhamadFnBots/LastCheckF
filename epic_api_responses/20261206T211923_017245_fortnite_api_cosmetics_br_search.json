@@ -1,0 +1,2153 @@
+{
+  "tag": "fortnite_api_cosmetics_br_search",
+  "method": "GET",
+  "url": "https://fortnite-api.com/v2/cosmetics/br/search/ids?language=en&id=pickaxe_prankcarbon&id=pickaxe_sunshine&id=pickaxe_soilblend&id=pickaxe_apprentice&id=pickaxe_heavycrown_bass&id=pickaxe_id_493_nauticalpajamasmale&id=pickaxe_id_513_shapeshifterfemale1h&id=pickaxe_saltybrim_pin&id=pickaxe_grizzlydemise&id=pickaxe_id_616_innovatorfemale&id=pickaxe_id_160_icecream&id=pickaxe_fitvapor&id=pickaxe_id_732_shovelmale&id=pickaxe_id_135_snowninja&id=pickaxe_sleepyuni&id=pickaxe_id_713_gumballmale&id=pickaxe_peacefulpoem_bass&id=pickaxe_rankedtrooper&id=pickaxe_season_42reload&id=pickaxe_mimicglean&id=pickaxe_indiebucket&id=pickaxe_voidredemption&id=pickaxe_photographer_holiday_female&id=pickaxe_swoopclasp&id=pickaxe_id_730_renegaderaidericefemale&id=pickaxe_chiliabide&id=pickaxe_id_725_jurassicarchaeologywinterfemale&id=pickaxe_hunsting&id=pickaxe_id_587_bicyclemale&id=pickaxe_wealthlambfate&id=pickaxe_id_606_shrapnelfemale&id=pickaxe_jollytroll&id=pickaxe_debitscent_mic&id=pickaxe_spillstrikereward&id=pickaxe_id_150_icequeen&id=pickaxe_id_564_cubeninjamale&id=pickaxe_rustedblade_guitar&id=pickaxe_localtalent_flare&id=pickaxe_pizzaparty&id=pickaxe_bites&id=pickaxe_facetblom&id=pickaxe_hydrobeam_guitar&id=pickaxe_hornedwretch&id=pickaxe_boldtouch&id=pickaxe_badbear&id=pickaxe_mincepounce&id=pickaxe_platypusbranch&id=pickaxe_noblespear&id=pickaxe_rankedbayonet&id=pickaxe_nebula",
+  "status": 200,
+  "saved_at_utc": "2026-12-06T21:19:23.017283+00:00",
+  "response": {
+    "status": 200,
+    "data": [
+      {
+        "id": "Pickaxe_PrankCarbon",
+        "name": "ELFCALIBUR",
+        "description": "Forged in magic. Fueled by cookies.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "The Elf on the Shelf",
+          "text": "Part of the The Elf on the Shelf set.",
+          "backendValue": "CerealShip"
+        },
+        "introduction": {
+          "chapter": "8",
+          "season": "1",
+          "text": "Introduced in Chapter 8, Season 1.",
+          "backendValue": 44
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_prankcarbon/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_prankcarbon/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_prankcarbon/featured.png"
+        },
+        "dynamicPakId": "1024",
+        "added": "2026-12-06T00:00:00Z"
+      },
+      {
+        "id": "Pickaxe_SunShine",
+        "name": "Stellar Striker",
+        "description": "Strike joy into their hearts!!",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Solar Sweetheart",
+          "text": "Part of the Solar Sweetheart set.",
+          "backendValue": "SunSweetie"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "1",
+          "text": "Introduced in Chapter 5, Season 1.",
+          "backendValue": 28
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sunshine/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sunshine/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sunshine/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Default",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sunshine/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Cold Fusion",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sunshine/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "22FFsOwm6pg",
+        "added": "2023-12-07T17:39:21Z"
+      },
+      {
+        "id": "Pickaxe_SoilBlend",
+        "name": "Illusionist's Blades",
+        "description": "Dazzle them all.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "marvel",
+          "displayValue": "MARVEL SERIES",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "MARVEL SERIES",
+          "colors": [
+            "ed1c24ff",
+            "d60203ff",
+            "b30102ff",
+            "610709ff",
+            "280102ff"
+          ],
+          "backendValue": "MarvelSeries"
+        },
+        "set": {
+          "value": "Mysterio",
+          "text": "Part of the Mysterio set.",
+          "backendValue": "MedievalSmoke"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "4",
+          "text": "Introduced in Chapter 5, Season 4.",
+          "backendValue": 31
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_soilblend/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_soilblend/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_soilblend/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Illusionist's Blades",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_soilblend/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Supernatural",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_soilblend/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2024-08-17T06:38:59Z"
+      },
+      {
+        "id": "Pickaxe_Apprentice",
+        "name": "Fanged Foresight",
+        "description": "Sometimes to see, you must first clear the path.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Sight Beyond",
+          "text": "Part of the Sight Beyond set.",
+          "backendValue": "KindaAhead"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "1",
+          "text": "Introduced in Chapter 4, Season 1.",
+          "backendValue": 23
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_apprentice/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_apprentice/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_apprentice/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Mesh",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Fanged Foresight",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_apprentice/variants/mesh/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Exile",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_apprentice/variants/mesh/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2022-12-04T18:22:30Z"
+      },
+      {
+        "id": "Pickaxe_HeavyCrown_Bass",
+        "name": "Shamisen Electric",
+        "description": "Tradition reinvented. ",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heavycrown_bass/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heavycrown_bass/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_heavycrown_bass/featured.png"
+        },
+        "added": "2025-05-22T01:55:14Z"
+      },
+      {
+        "id": "Pickaxe_ID_493_NauticalPajamasMale",
+        "name": "Stuffie Smasher",
+        "description": "Tuck into the competition.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Bedhead Brigade",
+          "text": "Part of the Bedhead Brigade set.",
+          "backendValue": "SleepyArmy"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "4",
+          "text": "Introduced in Chapter 2, Season 4.",
+          "backendValue": 14
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_493_nauticalpajamasmale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_493_nauticalpajamasmale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_493_nauticalpajamasmale/featured.png"
+        },
+        "showcaseVideo": "wqlxHIHH2hk",
+        "added": "2020-12-01T00:00:00Z"
+      },
+      {
+        "id": "Pickaxe_ID_513_ShapeshifterFemale1H",
+        "name": "Beastfang",
+        "description": "Passed down through the generations.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "The Wildheart",
+          "text": "Part of the The Wildheart set.",
+          "backendValue": "CrazyLung"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "5",
+          "text": "Introduced in Chapter 2, Season 5.",
+          "backendValue": 15
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_513_shapeshifterfemale1h/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_513_shapeshifterfemale1h/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_513_shapeshifterfemale1h/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Mesh",
+            "type": "Pickaxe Type",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Default",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_513_shapeshifterfemale1h/variants/mesh/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Harpy's Claw",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_513_shapeshifterfemale1h/variants/mesh/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "Sharktooth Spear",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_513_shapeshifterfemale1h/variants/mesh/stage3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2020-12-08T19:08:39Z"
+      },
+      {
+        "id": "Pickaxe_SaltyBrim_Pin",
+        "name": "Sonic Ring",
+        "description": "D-d-ding!",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "gaminglegends",
+          "displayValue": "Gaming Legends Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Gaming Legends Series",
+          "colors": [
+            "8078ffff",
+            "5328d6ff",
+            "3e1398ff",
+            "28085fff",
+            "0d0027ff"
+          ],
+          "backendValue": "PlatformSeries"
+        },
+        "set": {
+          "value": "Sonic the Hedgehog",
+          "text": "Part of the Sonic the Hedgehog set.",
+          "backendValue": "LiftPurple"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "4",
+          "text": "Introduced in Chapter 7, Season 4.",
+          "backendValue": 42
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_saltybrim_pin/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_saltybrim_pin/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_saltybrim_pin/featured.png"
+        },
+        "added": "2026-08-21T15:01:57Z"
+      },
+      {
+        "id": "Pickaxe_GrizzlyDemise",
+        "name": "Scythe of the Pale",
+        "description": "Send your opponents Beyond.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Dawning Apocalypse",
+          "text": "Part of the Dawning Apocalypse set.",
+          "backendValue": "AridUnicorn"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "4",
+          "text": "Introduced in Chapter 7, Season 4.",
+          "backendValue": 42
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_grizzlydemise/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_grizzlydemise/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_grizzlydemise/featured.png"
+        },
+        "added": "2026-09-17T16:17:14Z"
+      },
+      {
+        "id": "Pickaxe_ID_616_InnovatorFemale",
+        "name": "IO Eradicator",
+        "description": "Glowing with top-secret IO technology.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "IO Inquest",
+          "text": "Part of the IO Inquest set.",
+          "backendValue": "NewHotness"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "7",
+          "text": "Introduced in Chapter 2, Season 7.",
+          "backendValue": 17
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_616_innovatorfemale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_616_innovatorfemale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_616_innovatorfemale/featured.png"
+        },
+        "added": "2021-06-08T06:27:37Z"
+      },
+      {
+        "id": "Pickaxe_ID_160_IceCream",
+        "name": "Ice Pop",
+        "description": "It can take a lickin'.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Two Scoops",
+          "text": "Part of the Two Scoops set.",
+          "backendValue": "IceCream"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_160_icecream/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_160_icecream/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_160_icecream/featured.png"
+        },
+        "showcaseVideo": "SMJGrqz_A6M",
+        "added": "2019-11-20T12:50:51Z"
+      },
+      {
+        "id": "Pickaxe_FitVapor",
+        "name": "Crimson Codeblade",
+        "description": "01000011 01110101 01110100 00100001",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Virtual Warrior",
+          "text": "Part of the Virtual Warrior set.",
+          "backendValue": "FightSprite"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "1",
+          "text": "Introduced in Chapter 6, Season 1.",
+          "backendValue": 33
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_fitvapor/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_fitvapor/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_fitvapor/featured.png"
+        },
+        "added": "2025-01-31T14:25:34Z"
+      },
+      {
+        "id": "Pickaxe_ID_732_ShovelMale",
+        "name": "Snowplower",
+        "description": "Snow 'em under.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Winterfest '21",
+          "text": "Part of the Winterfest '21 set.",
+          "backendValue": "ColdCompete"
+        },
+        "introduction": {
+          "chapter": "3",
+          "season": "1",
+          "text": "Introduced in Chapter 3, Season 1.",
+          "backendValue": 19
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_732_shovelmale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_732_shovelmale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_732_shovelmale/featured.png"
+        },
+        "added": "2021-12-16T13:16:08Z"
+      },
+      {
+        "id": "Pickaxe_ID_135_SnowNinja",
+        "name": "Inverted Blade",
+        "description": "Sharp from any direction.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Snow Clan",
+          "text": "Part of the Snow Clan set.",
+          "backendValue": "SnowNinja"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_135_snowninja/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_135_snowninja/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_135_snowninja/featured.png"
+        },
+        "showcaseVideo": "Pgd_q1Nga-Q",
+        "added": "2019-11-20T12:50:52Z"
+      },
+      {
+        "id": "Pickaxe_SleepyUni",
+        "name": "Plaque Punisher",
+        "description": "Give 'em a good brushing.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Good Night, Sweet Dreams",
+          "text": "Part of the Good Night, Sweet Dreams set.",
+          "backendValue": "SleepyNap"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "5",
+          "text": "Introduced in Chapter 6, Season 5.",
+          "backendValue": 37
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sleepyuni/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sleepyuni/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_sleepyuni/featured.png"
+        },
+        "added": "2025-10-02T12:10:53Z"
+      },
+      {
+        "id": "Pickaxe_ID_713_GumballMale",
+        "name": "Gum Brawler",
+        "description": "Long-lasting sticky sledge action.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Chew It Yourself",
+          "text": "Part of the Chew It Yourself set.",
+          "backendValue": "ChompSelf"
+        },
+        "introduction": {
+          "chapter": "3",
+          "season": "1",
+          "text": "Introduced in Chapter 3, Season 1.",
+          "backendValue": 19
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_713_gumballmale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_713_gumballmale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_713_gumballmale/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Gum Brawler",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_713_gumballmale/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Bitter Gum Brawler",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_713_gumballmale/variants/particle/particle2.png"
+              },
+              {
+                "tag": "Particle3",
+                "name": "Sour Gum Brawler",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_713_gumballmale/variants/particle/particle3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2021-12-08T05:10:57Z"
+      },
+      {
+        "id": "Pickaxe_PeacefulPoem_Bass",
+        "name": "The Kuro Kabuto",
+        "description": "Forged from tokens of defeated bassists.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "TMNT",
+          "text": "Part of the TMNT set.",
+          "backendValue": "TumbleCourt"
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_peacefulpoem_bass/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_peacefulpoem_bass/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_peacefulpoem_bass/featured.png"
+        },
+        "added": "2025-05-22T01:55:14Z"
+      },
+      {
+        "id": "Pickaxe_RankedTrooper",
+        "name": "Zadie's Blade",
+        "description": "Never waver from your purpose.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "The Elites",
+          "text": "Part of the The Elites set.",
+          "backendValue": "BetterPeople"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "2",
+          "text": "Introduced in Chapter 6, Season 2.",
+          "backendValue": 34
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rankedtrooper/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rankedtrooper/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rankedtrooper/featured.png"
+        },
+        "added": "2025-04-08T08:41:18Z"
+      },
+      {
+        "id": "Pickaxe_Season_42Reload",
+        "name": "Eclipse's Fang",
+        "description": "Refined specially for a revenant of taste.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "4",
+          "text": "Introduced in Chapter 7, Season 4.",
+          "backendValue": 42
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_season_42reload/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_season_42reload/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_season_42reload/featured.png"
+        },
+        "added": "2026-09-03T15:24:18Z"
+      },
+      {
+        "id": "Pickaxe_MimicGlean",
+        "name": "Asta's Demon-Slayer Sword",
+        "description": "A blade from the page.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Black Clover",
+          "text": "Part of the Black Clover set.",
+          "backendValue": "JollyGeyser"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "4",
+          "text": "Introduced in Chapter 7, Season 4.",
+          "backendValue": 42
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mimicglean/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mimicglean/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mimicglean/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Asta's Demon-Slayer Sword",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mimicglean/variants/particle/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Transformed Demon-Slayer Sword",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mimicglean/variants/particle/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-10-03T13:00:46Z"
+      },
+      {
+        "id": "Pickaxe_IndieBucket",
+        "name": "The Original Bonk Bunny",
+        "description": "It's the pocket pet you feed with bonks! (;3;)",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "4d0rabl3!",
+          "text": "Part of the 4d0rabl3! set.",
+          "backendValue": "CuteHack"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "4",
+          "text": "Introduced in Chapter 4, Season 4.",
+          "backendValue": 26
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_indiebucket/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_indiebucket/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_indiebucket/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "The Original Bonk Bunny",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_indiebucket/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Dark Mode",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_indiebucket/variants/particle/particle2.png"
+              }
+            ]
+          },
+          {
+            "channel": "Material",
+            "type": "shading",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "Cel",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_indiebucket/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Outlined Gradient",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_indiebucket/variants/material/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "Gradient",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_indiebucket/variants/material/mat3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2023-08-25T17:49:31Z"
+      },
+      {
+        "id": "Pickaxe_VoidRedemption",
+        "name": "Secret Scimitars",
+        "description": "Kept in reserve for sticky situations.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "The Underground",
+          "text": "Part of the The Underground set.",
+          "backendValue": "BuriedUnder"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "1",
+          "text": "Introduced in Chapter 5, Season 1.",
+          "backendValue": 28
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_voidredemption/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_voidredemption/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_voidredemption/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Secret Scimitars",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_voidredemption/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Chic Secret Scimitars",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_voidredemption/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2023-12-04T16:12:17Z"
+      },
+      {
+        "id": "Pickaxe_Photographer_Holiday_Female",
+        "name": "Legendary Blade of Insight",
+        "description": "Found only in the Winged Realm of Levolia.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Quest Updated",
+          "text": "Part of the Quest Updated set.",
+          "backendValue": "JobAdjust"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "1",
+          "text": "Introduced in Chapter 4, Season 1.",
+          "backendValue": 23
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_photographer_holiday_female/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_photographer_holiday_female/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_photographer_holiday_female/featured.png"
+        },
+        "showcaseVideo": "GS7Qdml7ST8",
+        "added": "2022-12-04T18:22:30Z"
+      },
+      {
+        "id": "Pickaxe_SwoopClasp",
+        "name": "Electro-Pincers",
+        "description": "Assume pincer formation.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "O.X.R. Commander",
+          "text": "Part of the O.X.R. Commander set.",
+          "backendValue": "PlatoonLead"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "5",
+          "text": "Introduced in Chapter 6, Season 5.",
+          "backendValue": 37
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_swoopclasp/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_swoopclasp/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_swoopclasp/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Electro-Pincers",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_swoopclasp/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Hunter Electro-Pincers",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_swoopclasp/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-08-07T09:33:19Z"
+      },
+      {
+        "id": "Pickaxe_ID_730_RenegadeRaiderIceFemale",
+        "name": "Glacial Slasher",
+        "description": "Frozen in the winds of an icy storm.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "frozen",
+          "displayValue": "Frozen Series",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "series": {
+          "value": "Frozen Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/frozenseries.png",
+          "colors": [
+            "d8edffff",
+            "0059edff",
+            "009bd4ff",
+            "0059edff",
+            "86ddffff"
+          ],
+          "backendValue": "FrozenSeries"
+        },
+        "set": {
+          "value": "Black Ice",
+          "text": "Part of the Black Ice set.",
+          "backendValue": "FrozenForward"
+        },
+        "introduction": {
+          "chapter": "3",
+          "season": "1",
+          "text": "Introduced in Chapter 3, Season 1.",
+          "backendValue": 19
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_730_renegaderaidericefemale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_730_renegaderaidericefemale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_730_renegaderaidericefemale/featured.png"
+        },
+        "added": "2021-12-14T09:10:43Z"
+      },
+      {
+        "id": "Pickaxe_ChiliAbide",
+        "name": "Beskar Spear",
+        "description": "An iconic Mandalorian weapon.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "starwars",
+          "displayValue": "Star Wars Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Star Wars Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+          "colors": [
+            "ffd800ff",
+            "2555b2ff",
+            "0a1833ff",
+            "040a14ff",
+            "050500ff"
+          ],
+          "backendValue": "ColumbusSeries"
+        },
+        "set": {
+          "value": "The Mandalorian",
+          "text": "Part of the The Mandalorian set.",
+          "backendValue": "ProcessNotebook"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_chiliabide/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_chiliabide/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_chiliabide/featured.png"
+        },
+        "added": "2026-05-18T16:00:58Z"
+      },
+      {
+        "id": "Pickaxe_ID_725_JurassicArchaeologyWinterFemale",
+        "name": "Ice Carver",
+        "description": "Excavate the frozen past.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "frozen",
+          "displayValue": "Frozen Series",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "series": {
+          "value": "Frozen Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/frozenseries.png",
+          "colors": [
+            "d8edffff",
+            "0059edff",
+            "009bd4ff",
+            "0059edff",
+            "86ddffff"
+          ],
+          "backendValue": "FrozenSeries"
+        },
+        "set": {
+          "value": "Black Ice",
+          "text": "Part of the Black Ice set.",
+          "backendValue": "FrozenForward"
+        },
+        "introduction": {
+          "chapter": "3",
+          "season": "1",
+          "text": "Introduced in Chapter 3, Season 1.",
+          "backendValue": 19
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_725_jurassicarchaeologywinterfemale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_725_jurassicarchaeologywinterfemale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_725_jurassicarchaeologywinterfemale/featured.png"
+        },
+        "added": "2021-12-14T09:10:43Z"
+      },
+      {
+        "id": "Pickaxe_HunSting",
+        "name": "Wrapped Axe",
+        "description": "This way up.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "1",
+          "text": "Introduced in Chapter 7, Season 1.",
+          "backendValue": 39
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hunsting/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hunsting/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hunsting/featured.png"
+        },
+        "added": "2025-12-18T10:38:26Z"
+      },
+      {
+        "id": "Pickaxe_ID_587_BicycleMale",
+        "name": "Jaguar Strike",
+        "description": "Gotta work hard to be the best.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "Neymar Jr",
+          "text": "Part of the Neymar Jr set.",
+          "backendValue": "GoodParachute"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "6",
+          "text": "Introduced in Chapter 2, Season 6.",
+          "backendValue": 16
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_587_bicyclemale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_587_bicyclemale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_587_bicyclemale/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Default",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_587_bicyclemale/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Jaguar Strike (Exhibition)",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_587_bicyclemale/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2021-04-27T08:24:16Z"
+      },
+      {
+        "id": "Pickaxe_WealthLambFate",
+        "name": "Crystal Smasher",
+        "description": "A hammer crafted using Kryptonian crystals and technology.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "dc",
+          "displayValue": "DC SERIES",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "DC SERIES",
+          "image": "https://fortnite-api.com/images/cosmetics/series/dcuseries.png",
+          "colors": [
+            "007af1ff",
+            "0053a9ff",
+            "003f82ff",
+            "003169ff",
+            "001f47ff"
+          ],
+          "backendValue": "DCUSeries"
+        },
+        "set": {
+          "value": "Superman",
+          "text": "Part of the Superman set.",
+          "backendValue": "GooseBall"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "4",
+          "text": "Introduced in Chapter 6, Season 4.",
+          "backendValue": 36
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_wealthlambfate/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_wealthlambfate/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_wealthlambfate/featured.png"
+        },
+        "added": "2025-06-18T09:06:01Z"
+      },
+      {
+        "id": "Pickaxe_ID_606_ShrapnelFemale",
+        "name": "Rebel Slice",
+        "description": "Everyone's got their limits.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Dizzie's Domain",
+          "text": "Part of the Dizzie's Domain set.",
+          "backendValue": "SpinHouse"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "7",
+          "text": "Introduced in Chapter 2, Season 7.",
+          "backendValue": 17
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_606_shrapnelfemale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_606_shrapnelfemale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_606_shrapnelfemale/featured.png"
+        },
+        "added": "2021-05-25T08:48:30Z"
+      },
+      {
+        "id": "Pickaxe_JollyTroll",
+        "name": "Sledgecracker",
+        "description": "It's about to get nuts.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Winterfest 2022",
+          "text": "Part of the Winterfest 2022 set.",
+          "backendValue": "ColderCompete"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "1",
+          "text": "Introduced in Chapter 4, Season 1.",
+          "backendValue": 23
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_jollytroll/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_jollytroll/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_jollytroll/featured.png"
+        },
+        "added": "2022-12-13T10:43:37Z"
+      },
+      {
+        "id": "Pickaxe_DebitScent_Mic",
+        "name": "Carmen's Microphone",
+        "description": "No more holding back!",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "gaminglegends",
+          "displayValue": "Gaming Legends Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Gaming Legends Series",
+          "colors": [
+            "8078ffff",
+            "5328d6ff",
+            "3e1398ff",
+            "28085fff",
+            "0d0027ff"
+          ],
+          "backendValue": "PlatformSeries"
+        },
+        "set": {
+          "value": "Persona 5 Royal",
+          "text": "Part of the Persona 5 Royal set.",
+          "backendValue": "LatePebble"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "4",
+          "text": "Introduced in Chapter 7, Season 4.",
+          "backendValue": 42
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_debitscent_mic/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_debitscent_mic/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_debitscent_mic/featured.png"
+        },
+        "added": "2026-09-25T13:00:42Z"
+      },
+      {
+        "id": "Pickaxe_SpillStrikeReward",
+        "name": "Solid Gold Rugahand",
+        "description": "Gauntlets fit for a treasure hunter.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "A$AP Rocky",
+          "text": "Part of the A$AP Rocky set.",
+          "backendValue": "MutedVolunteer"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "5",
+          "text": "Introduced in Chapter 7, Season 5.",
+          "backendValue": 43
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_spillstrikereward/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_spillstrikereward/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_spillstrikereward/featured.png"
+        },
+        "added": "2026-11-01T23:10:43Z"
+      },
+      {
+        "id": "Pickaxe_ID_150_IceQueen",
+        "name": "Icebringer",
+        "description": "Bitter cold.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Ice Kingdom",
+          "text": "Part of the Ice Kingdom set.",
+          "backendValue": "IceKing"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_150_icequeen/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_150_icequeen/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_150_icequeen/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Emissive",
+            "type": "FX COLOR",
+            "options": [
+              {
+                "tag": "Emissive0",
+                "name": "Blue",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_150_icequeen/variants/emissive/emissive0.png"
+              },
+              {
+                "tag": "Emissive1",
+                "name": "Black",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_150_icequeen/variants/emissive/emissive1.png"
+              },
+              {
+                "tag": "Emissive2",
+                "name": "Silver",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_150_icequeen/variants/emissive/emissive2.png"
+              },
+              {
+                "tag": "Emissive3",
+                "name": "Gold",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_150_icequeen/variants/emissive/emissive3.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "6jFab-gCThQ",
+        "added": "2019-11-20T12:50:53Z"
+      },
+      {
+        "id": "Pickaxe_ID_564_CubeNinjaMale",
+        "name": "Crystal Axe of the Masters",
+        "description": "The blade is carved from a single Zero Point crystal.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Spire's Call",
+          "text": "Part of the Spire's Call set.",
+          "backendValue": "SpiralsCry"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "6",
+          "text": "Introduced in Chapter 2, Season 6.",
+          "backendValue": 16
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_564_cubeninjamale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_564_cubeninjamale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_id_564_cubeninjamale/featured.png"
+        },
+        "added": "2021-03-17T11:14:28Z"
+      },
+      {
+        "id": "Pickaxe_RustedBlade_Guitar",
+        "name": "Thresher",
+        "description": "Thresh. Thrash. Shred. Destroy.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Storm Scavenger",
+          "text": "Part of the Storm Scavenger set.",
+          "backendValue": "StormScavenger"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "4",
+          "text": "Introduced in Chapter 7, Season 4.",
+          "backendValue": 42
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rustedblade_guitar/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rustedblade_guitar/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rustedblade_guitar/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Thresher",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rustedblade_guitar/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle4",
+                "name": "Ferrous Thresher",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rustedblade_guitar/variants/particle/particle4.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Night Thresher",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rustedblade_guitar/variants/particle/particle2.png"
+              },
+              {
+                "tag": "Particle3",
+                "name": "Rusty Thresher",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rustedblade_guitar/variants/particle/particle3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-09-03T15:24:18Z"
+      },
+      {
+        "id": "Pickaxe_LocalTalent_Flare",
+        "name": "Soundwave Basher",
+        "description": "Can't stop the beatdown.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Radio Runner",
+          "text": "Part of the Radio Runner set.",
+          "backendValue": "BasinForge"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_localtalent_flare/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_localtalent_flare/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_localtalent_flare/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Soundwave Basher",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_localtalent_flare/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Nightwave Basher",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_localtalent_flare/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "metaTags": [
+          "Cosmetics.MetaTags.LocalTalent_Flare"
+        ],
+        "added": "2026-06-06T03:03:15Z"
+      },
+      {
+        "id": "Pickaxe_PizzaParty",
+        "name": "Spin-It Slicer",
+        "description": "Cut the competition into eight perfectly pepperoni'd slices.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Clutch Delivery",
+          "text": "Part of the Clutch Delivery set.",
+          "backendValue": "GoodDrop"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "4",
+          "text": "Introduced in Chapter 4, Season 4.",
+          "backendValue": 26
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_pizzaparty/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_pizzaparty/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_pizzaparty/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Spin-It Slicer",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_pizzaparty/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Hyperspace",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_pizzaparty/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2023-08-25T17:49:31Z"
+      },
+      {
+        "id": "Pickaxe_Bites",
+        "name": "The Nothing's Gift",
+        "description": "It must be earned.",
+        "customExclusiveCallout": "Appears as the Default Pickaxe when not equipped along with the Bytes Outfit.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Into Nothing",
+          "text": "Part of the Into Nothing set.",
+          "backendValue": "GoingNowhere"
+        },
+        "introduction": {
+          "chapter": "3",
+          "season": "4",
+          "text": "Introduced in Chapter 3, Season 4.",
+          "backendValue": 22
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bites/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bites/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bites/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Mesh",
+            "type": "Form",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Siren's Spear",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bites/variants/mesh/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Reaper's Lament",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bites/variants/mesh/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "The Dread Claw",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bites/variants/mesh/stage3.png"
+              },
+              {
+                "tag": "Stage4",
+                "name": "Sharpened Sunburst",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bites/variants/mesh/stage4.png"
+              },
+              {
+                "tag": "Stage5",
+                "name": "Chaotic Edge",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bites/variants/mesh/stage5.png"
+              },
+              {
+                "tag": "Stage6",
+                "name": "Razer Thorn",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bites/variants/mesh/stage6.png"
+              },
+              {
+                "tag": "Stage7",
+                "name": "Skewer",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bites/variants/mesh/stage7.png"
+              },
+              {
+                "tag": "Stage8",
+                "name": "The Thrasher",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_bites/variants/mesh/stage8.png"
+              }
+            ]
+          }
+        ],
+        "metaTags": [
+          "Cosmetics.MetaTags.Bites"
+        ],
+        "added": "2022-09-18T10:05:15Z"
+      },
+      {
+        "id": "Pickaxe_FacetBlom",
+        "name": "Ryū Ichimonji",
+        "description": "The blade of the North Dragon.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "gaminglegends",
+          "displayValue": "Gaming Legends Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Gaming Legends Series",
+          "colors": [
+            "8078ffff",
+            "5328d6ff",
+            "3e1398ff",
+            "28085fff",
+            "0d0027ff"
+          ],
+          "backendValue": "PlatformSeries"
+        },
+        "set": {
+          "value": "Overwatch",
+          "text": "Part of the Overwatch set.",
+          "backendValue": "AlpineSaturn"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_facetblom/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_facetblom/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_facetblom/featured.png"
+        },
+        "added": "2026-05-14T09:00:00Z"
+      },
+      {
+        "id": "Pickaxe_HydroBeam_Guitar",
+        "name": "Sonic Splash",
+        "description": "Play it, don't spray it. ",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Sprayhem",
+          "text": "Part of the Sprayhem set.",
+          "backendValue": "WaterSplash"
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hydrobeam_guitar/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hydrobeam_guitar/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hydrobeam_guitar/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Sonic Splash",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hydrobeam_guitar/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Chug Blast",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hydrobeam_guitar/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-06-18T09:06:01Z"
+      },
+      {
+        "id": "Pickaxe_HornedWretch",
+        "name": "Occularian Blades",
+        "description": "Liberate your darkness.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Eternal Arcana",
+          "text": "Part of the Eternal Arcana set.",
+          "backendValue": "UnseenForce"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "1",
+          "text": "Introduced in Chapter 7, Season 1.",
+          "backendValue": 39
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hornedwretch/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hornedwretch/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_hornedwretch/featured.png"
+        },
+        "added": "2026-01-22T14:03:14Z"
+      },
+      {
+        "id": "Pickaxe_BoldTouch",
+        "name": "Catrin Claws",
+        "description": "Control your claws.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Cat Gamer",
+          "text": "Part of the Cat Gamer set.",
+          "backendValue": "WhiskerTelevision"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "5",
+          "text": "Introduced in Chapter 6, Season 5.",
+          "backendValue": 37
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_boldtouch/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_boldtouch/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_boldtouch/featured.png"
+        },
+        "added": "2025-09-18T13:08:36Z"
+      },
+      {
+        "id": "Pickaxe_BadBear",
+        "name": "Grrizzy Gooper",
+        "description": "Maliciously moist Slurp slammer.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Growlin' Grriz",
+          "text": "Part of the Growlin' Grriz set.",
+          "backendValue": "GnarlBear"
+        },
+        "introduction": {
+          "chapter": "3",
+          "season": "4",
+          "text": "Introduced in Chapter 3, Season 4.",
+          "backendValue": 22
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_badbear/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_badbear/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_badbear/featured.png"
+        },
+        "added": "2022-09-18T10:05:15Z"
+      },
+      {
+        "id": "Pickaxe_MincePounce",
+        "name": "Void Walker's Claws",
+        "description": "Pounce through the dark.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Void Visionary",
+          "text": "Part of the Void Visionary set.",
+          "backendValue": "EmptyEye"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "1",
+          "text": "Introduced in Chapter 7, Season 1.",
+          "backendValue": 39
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mincepounce/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mincepounce/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mincepounce/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Void Walker's Claws",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mincepounce/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Cyberlight Claws",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_mincepounce/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "metaTags": [
+          "Cosmetics.MetaTags.AgentSherbert"
+        ],
+        "added": "2025-12-11T16:07:07Z"
+      },
+      {
+        "id": "Pickaxe_PlatypusBranch",
+        "name": "Electro Pairing Blades",
+        "description": "Highly charged. Evie-modified.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "starwars",
+          "displayValue": "Star Wars Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Star Wars Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/columbusseries.png",
+          "colors": [
+            "ffd800ff",
+            "2555b2ff",
+            "0a1833ff",
+            "040a14ff",
+            "050500ff"
+          ],
+          "backendValue": "ColumbusSeries"
+        },
+        "set": {
+          "value": "Galactic Syndicate",
+          "text": "Part of the Galactic Syndicate set.",
+          "backendValue": "SpaceCrime"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "3",
+          "text": "Introduced in Chapter 6, Season 3.",
+          "backendValue": 35
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_platypusbranch/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_platypusbranch/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_platypusbranch/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Electro Pairing Blades",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_platypusbranch/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Sith Pairing Blades",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_platypusbranch/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-05-02T13:15:59Z"
+      },
+      {
+        "id": "Pickaxe_NobleSpear",
+        "name": "Nyte Knives",
+        "description": "Cut through the night.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Supernova Academy",
+          "text": "Part of the Supernova Academy set.",
+          "backendValue": "PowerfulStudent"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "4",
+          "text": "Introduced in Chapter 6, Season 4.",
+          "backendValue": 36
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_noblespear/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_noblespear/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_noblespear/featured.png"
+        },
+        "added": "2025-07-29T08:28:45Z"
+      },
+      {
+        "id": "Pickaxe_RankedBayonet",
+        "name": "Felinos' Claw",
+        "description": "Reap what they've sowed.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Kat's M.E.O.W.",
+          "text": "Part of the Kat's M.E.O.W. set.",
+          "backendValue": "ThinkerMixture"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "5",
+          "text": "Introduced in Chapter 6, Season 5.",
+          "backendValue": 37
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rankedbayonet/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rankedbayonet/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rankedbayonet/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "Ranked",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rankedbayonet/variants/material/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_rankedbayonet/variants/material/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-09-18T13:08:36Z"
+      },
+      {
+        "id": "Pickaxe_Nebula",
+        "name": "The Ashglow Blade",
+        "description": "A blade's purpose is not to conquer, but to protect.",
+        "type": {
+          "value": "pickaxe",
+          "displayValue": "Pickaxe",
+          "backendValue": "AthenaPickaxe"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "The Luminaries",
+          "text": "Part of the The Luminaries set.",
+          "backendValue": "AdventureGroup"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "2",
+          "text": "Introduced in Chapter 4, Season 2.",
+          "backendValue": 24
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_nebula/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/pickaxe_nebula/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/pickaxe_nebula/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "The Ashglow Blade",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_nebula/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Crimsonbloom",
+                "image": "https://fortnite-api.com/images/cosmetics/br/pickaxe_nebula/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2023-03-12T08:46:29Z"
+      }
+    ]
+  }
+}

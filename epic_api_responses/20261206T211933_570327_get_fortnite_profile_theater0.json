@@ -1,0 +1,127 @@
+{
+  "tag": "get_fortnite_profile_theater0",
+  "method": "POST",
+  "url": "https://fortnite-public-service-prod11.ol.epicgames.com/fortnite/api/game/v2/profile/28a9add029d8433cb7ebc5a3be5690b5/client/QueryProfile?profileId=theater0&rvn=-1",
+  "status": 200,
+  "saved_at_utc": "2026-12-06T21:19:33.570359+00:00",
+  "response": {
+    "profileRevision": 4,
+    "profileId": "theater0",
+    "profileChangesBaseRevision": 4,
+    "profileChanges": [
+      {
+        "changeType": "fullProfileUpdate",
+        "enableConstructDelta": true,
+        "profile": {
+          "created": "2021-11-25T12:19:50.775Z",
+          "updated": "2026-12-06T21:19:26.231Z",
+          "rvn": 4,
+          "wipeNumber": 9,
+          "accountId": "28a9add029d8433cb7ebc5a3be5690b5",
+          "profileId": "theater0",
+          "version": "season40_4020_ConsumeDefenderPostSchematic_April_2026",
+          "stats": {
+            "attributes": {
+              "player_loadout": {
+                "primaryQuickBarRecord": {
+                  "slots": [
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    }
+                  ]
+                },
+                "secondaryQuickBarRecord": {
+                  "slots": [
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    },
+                    {
+                      "items": []
+                    }
+                  ]
+                },
+                "zonesCompleted": 0,
+                "bPlayerIsNew": true
+              }
+            }
+          },
+          "commandRevision": 1,
+          "_id": "053ebc83636a40d8a9925052f1f43b51",
+          "items": {
+            "4b09f2be-ea3d-427e-b8ae-f30c93fa1141": {
+              "templateId": "Weapon:buildingitemdata_roofs",
+              "attributes": {},
+              "quantity": 1
+            },
+            "c170ed42-b163-4ef2-957d-ec4537806ed4": {
+              "templateId": "Weapon:buildingitemdata_wall",
+              "attributes": {},
+              "quantity": 1
+            },
+            "d53df728-5acc-4ab7-b879-6b0472571161": {
+              "templateId": "Weapon:buildingitemdata_stair_w",
+              "attributes": {},
+              "quantity": 1
+            },
+            "685a08a5-d6b0-4734-8772-fb6f73769955": {
+              "templateId": "Weapon:buildingitemdata_floor",
+              "attributes": {},
+              "quantity": 1
+            },
+            "fa93d2c9-5010-41bf-ac3f-a407eac528fd": {
+              "templateId": "Weapon:edittool",
+              "attributes": {},
+              "quantity": 1
+            }
+          }
+        }
+      }
+    ],
+    "profileCommandRevision": 1,
+    "creationTime": "2021-11-25T12:19:50.775Z",
+    "serverTime": "2026-12-06T21:19:26.235Z",
+    "responseVersion": 1
+  }
+}

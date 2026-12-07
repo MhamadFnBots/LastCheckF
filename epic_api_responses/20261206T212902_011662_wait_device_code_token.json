@@ -1,0 +1,17 @@
+{
+  "tag": "wait_device_code_token",
+  "method": "POST",
+  "url": "https://account-public-service-prod03.ol.epicgames.com/account/api/oauth/token",
+  "status": 400,
+  "saved_at_utc": "2026-12-06T21:29:02.011694+00:00",
+  "response": {
+    "errorCode": "errors.com.epicgames.not_found",
+    "errorMessage": "PIN grant data not found.",
+    "messageVars": [],
+    "numericErrorCode": 1012,
+    "originatingService": "com.epicgames.account.public",
+    "intent": "prod",
+    "error_description": "PIN grant data not found.",
+    "error": "invalid_grant"
+  }
+}

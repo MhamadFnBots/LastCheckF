@@ -1,0 +1,19 @@
+{
+  "tag": "get_account_email_info",
+  "method": "GET",
+  "url": "https://account-public-service-prod.ol.epicgames.com/account/api/public/account/28a9add029d8433cb7ebc5a3be5690b5/email",
+  "status": 200,
+  "saved_at_utc": "2026-12-06T21:19:27.346461+00:00",
+  "response": {
+    "accountId": "28a9add029d8433cb7ebc5a3be5690b5",
+    "emails": [
+      {
+        "email": "a7maudiscord@gmail.com",
+        "verified": true,
+        "default": true
+      }
+    ],
+    "lastEmailUpdate": "2026-05-23T08:43:25.858Z",
+    "canUpdateEmail": true
+  }
+}

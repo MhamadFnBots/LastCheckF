@@ -1,0 +1,59 @@
+{
+  "tag": "fetch_public_device_auth",
+  "method": "GET",
+  "url": "https://account-public-service-prod.ol.epicgames.com/account/api/public/account/28a9add029d8433cb7ebc5a3be5690b5/deviceAuth",
+  "status": 200,
+  "saved_at_utc": "2026-12-06T21:19:28.533208+00:00",
+  "response": [
+    {
+      "deviceId": "83ea5fe0f1ac4e7c9ec344856375892e",
+      "accountId": "28a9add029d8433cb7ebc5a3be5690b5",
+      "userAgent": "Fortnite/++Fortnite+Release-43.10-CL-60278837 IOS/27.2",
+      "deviceInfo": {
+        "type": "iPhone15ProMax",
+        "model": "iPhone15ProMax",
+        "os": "27.2"
+      },
+      "created": {
+        "location": "Sulaymaniyah, Iraq",
+        "ipAddress": "185.95.206.123",
+        "dateTime": "2026-11-21T00:22:24.451Z"
+      },
+      "lastAccess": {
+        "location": "Sulaymaniyah, Iraq",
+        "ipAddress": "185.95.206.95",
+        "dateTime": "2026-12-06T18:04:40.041Z"
+      }
+    },
+    {
+      "deviceId": "67f85b2a26804db2b8d93ea29053be7f",
+      "accountId": "28a9add029d8433cb7ebc5a3be5690b5",
+      "userAgent": "Python/3.12 aiohttp/3.14.5",
+      "created": {
+        "location": "Los Angeles, United States",
+        "ipAddress": "172.89.5.100",
+        "dateTime": "2026-12-05T21:29:28.749Z"
+      },
+      "lastAccess": {
+        "location": "South River, United States",
+        "ipAddress": "73.10.170.254",
+        "dateTime": "2026-12-06T13:52:55.642Z"
+      }
+    },
+    {
+      "deviceId": "0c3de02b1b784e6f9c67debfc3d00849",
+      "accountId": "28a9add029d8433cb7ebc5a3be5690b5",
+      "userAgent": "Fortnite/++Fortnite+Release-35.10-CL-42517454 IOS/18.4.1",
+      "deviceInfo": {
+        "type": "iPhoneXSMax",
+        "model": "iPhoneXSMax",
+        "os": "18.4.1"
+      },
+      "created": {
+        "location": "Frankfurt am Main, Germany",
+        "ipAddress": "193.108.119.35",
+        "dateTime": "2025-05-22T17:29:02.040Z"
+      }
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "tag": "get_fortnite_profile_campaign",
+  "method": "POST",
+  "url": "https://fortnite-public-service-prod11.ol.epicgames.com/fortnite/api/game/v2/profile/056ad8e632fb48fca5323abb7194c825/client/QueryProfile?profileId=campaign&rvn=-1",
+  "status": 200,
+  "saved_at_utc": "2026-12-01T20:49:09.991078+00:00",
+  "response": {
+    "profileRevision": 8,
+    "profileId": "campaign",
+    "profileChangesBaseRevision": 8,
+    "profileChanges": [
+      {
+        "changeType": "fullProfileUpdate",
+        "enableConstructDelta": true,
+        "profile": {
+          "created": "2025-12-26T14:26:49.573Z",
+          "updated": "2026-11-14T13:28:40.096Z",
+          "rvn": 8,
+          "wipeNumber": 9,
+          "accountId": "056ad8e632fb48fca5323abb7194c825",
+          "profileId": "campaign",
+          "version": "season43_4310_FounderWeaponPerksReset_November_2026",
+          "stats": {
+            "attributes": {
+              "mission_alert_redemption_record": {
+                "lastClaimedGuidPerTheater": null,
+                "lastClaimTimesMap": null
+              },
+              "level": 1
+            }
+          },
+          "commandRevision": 1,
+          "_id": "3a0c9ff705ce4cc4b48b311737e9b546",
+          "items": {
+            "c240f1fa-f195-49a6-a83a-baacf8098463": {
+              "templateId": "Schematic:ammo_bulletsmedium",
+              "attributes": {
+                "starting_level": 1,
+                "level": 1,
+                "starting_tier": "i",
+                "starting_rarity": "Uncommon"
+              },
+              "quantity": 1
+            },
+            "d3cd232a-c2b8-47b3-9dc8-f91162aae7cf": {
+              "templateId": "Hero:hid_commando_grenadegun_uc_t01",
+              "attributes": {
+                "hero_name": "DefaultHeroName",
+                "starting_level": 1,
+                "level": 1,
+                "squad_slot_idx": -1,
+                "starting_tier": "i",
+                "starting_rarity": "Uncommon",
+                "building_slot_used": -1
+              },
+              "quantity": 1
+            },
+            "c112948a-d07b-4b0b-99aa-467f9f1ef387": {
+              "templateId": "Schematic:ammo_explosive",
+              "attributes": {
+                "starting_level": 1,
+                "level": 1,
+                "starting_tier": "i",
+                "starting_rarity": "Uncommon"
+              },
+              "quantity": 1
+            },
+            "74745983-d74e-4415-96e2-959942167bf2": {
+              "templateId": "AccountResource:voucher_item_buyback",
+              "attributes": {
+                "level": 1
+              },
+              "quantity": 1
+            },
+            "42d8117f-636c-47a6-b1aa-70ae7a3cb2a2": {
+              "templateId": "AccountResource:reagent_promotion_traps",
+              "attributes": {
+                "level": 1
+              },
+              "quantity": 1
+            },
+            "f07bb0ed-577d-409a-9544-7c4234a919aa": {
+              "templateId": "Quest:achievement_protectthesurvivors",
+              "attributes": {
+                "creation_time": "2025-12-26T14:26:49.572Z",
+                "quest_state": "Active",
+                "last_state_change_time": "2025-12-26T14:26:49.572Z",
+                "level": -1,
+                "quest_rarity": "uncommon"
+              },
+              "quantity": 1
+            },
+            "2a909b10-8eb3-4f01-89b5-0ea542440303": {
+              "templateId": "HomebaseNode:startnode_commandcenter",
+              "attributes": {},
+              "quantity": 1
+            },
+            "d38d731c-c350-432b-919f-ac941db1d303": {
+              "templateId": "AccountResource:reagent_promotion_weapons",
+              "attributes": {
+                "level": 1
+              },
+              "quantity": 1
+            },
+            "71898235-0069-4fcf-b868-bf59343f5533": {
+              "templateId": "Quest:outpostquest_t1_l1",
+              "attributes": {
+                "creation_time": "2026-04-27T13:17:54.629Z",
+                "quest_state": "Completed",
+                "last_state_change_time": "2026-04-27T13:17:54.629Z",
+                "level": -1,
+                "completion_custom_supplydropreceived": 1,
+                "completion_complete_outpost_1_1": 1,
+                "completion_custom_deployoutpost": 1,
+                "quest_rarity": "uncommon"
+              },
+              "quantity": 1
+            },
+            "2a3c042f-db2e-4942-93c1-0ddf312331ef": {
+              "templateId": "AccountResource:reagent_promotion_heroes",
+              "attributes": {
+                "level": 1
+              },
+              "quantity": 1
+            },
+            "0c8ac03f-9d6a-4a82-9dca-d012169316d8": {
+              "templateId": "Quest:homebaseonboarding",
+              "attributes": {
+                "creation_time": "2025-12-26T14:26:49.572Z",
+                "quest_state": "Completed",
+                "last_state_change_time": "2026-04-27T13:17:54.629Z",
+                "completion_hbonboarding_namehomebase": 1,
+                "level": -1,
+                "completion_hbonboarding_completezone": 1,
+                "completion_hbonboarding_watchsatellitecine": 1,
+                "quest_rarity": "uncommon"
+              },
+              "quantity": 1
+            },
+            "454f7353-5e5b-477d-a99d-4ec065cbb81c": {
+              "templateId": "AccountResource:eventcurrency_scaling",
+              "attributes": {
+                "level": 1
+              },
+              "quantity": 10000
+            },
+            "145446e2-6efa-4984-9b6a-4b34b8db333a": {
+              "templateId": "AccountResource:voucher_herobuyback",
+              "attributes": {
+                "level": 1
+              },
+              "quantity": 1
+            },
+            "3b0da8d5-64ac-4e55-a820-117eee58ffcd": {
+              "templateId": "AccountResource:reagent_promotion_survivors",
+              "attributes": {
+                "level": 1
+              },
+              "quantity": 5
+            },
+            "322e70b4-2c63-4938-ba89-ee0a4d724533": {
+              "templateId": "GiftBox:gb_stwmakegood",
+              "attributes": {
+                "lootList": [
+                  {
+                    "itemType": "AccountResource:reagent_promotion_weapons",
+                    "itemGuid": "d38d731c-c350-432b-919f-ac941db1d303",
+                    "itemProfile": "campaign",
+                    "quantity": 1
+                  },
+                  {
+                    "itemType": "AccountResource:eventcurrency_scaling",
+                    "itemGuid": "454f7353-5e5b-477d-a99d-4ec065cbb81c",
+                    "itemProfile": "campaign",
+                    "quantity": 10000
+                  },
+                  {
+                    "itemType": "AccountResource:reagent_promotion_survivors",
+                    "itemGuid": "3b0da8d5-64ac-4e55-a820-117eee58ffcd",
+                    "itemProfile": "campaign",
+                    "quantity": 5
+                  },
+                  {
+                    "itemType": "AccountResource:reagent_promotion_traps",
+                    "itemGuid": "42d8117f-636c-47a6-b1aa-70ae7a3cb2a2",
+                    "itemProfile": "campaign",
+                    "quantity": 1
+                  },
+                  {
+                    "itemType": "AccountResource:voucher_herobuyback",
+                    "itemGuid": "145446e2-6efa-4984-9b6a-4b34b8db333a",
+                    "itemProfile": "campaign",
+                    "quantity": 1
+                  },
+                  {
+                    "itemType": "AccountResource:reagent_promotion_heroes",
+                    "itemGuid": "2a3c042f-db2e-4942-93c1-0ddf312331ef",
+                    "itemProfile": "campaign",
+                    "quantity": 1
+                  },
+                  {
+                    "itemType": "AthenaLoadingScreen:loadingscreen_stw_ogkeyart",
+                    "itemGuid": "acffe250-667b-4ae5-b676-3fccb41bc294",
+                    "itemProfile": "athena",
+                    "quantity": 1
+                  },
+                  {
+                    "itemType": "AccountResource:voucher_item_buyback",
+                    "itemGuid": "74745983-d74e-4415-96e2-959942167bf2",
+                    "itemProfile": "campaign",
+                    "quantity": 1
+                  }
+                ],
+                "level": 1,
+                "giftedOn": "2026-04-27T13:17:54.663Z",
+                "params": {
+                  "subGame": "Campaign",
+                  "BodyAssetString": "Reward.StW.Special",
+                  "HeaderAssetString": "Header.Thanks"
+                }
+              },
+              "quantity": 1
+            },
+            "e6b27a4b-a937-4c07-b9ed-d32fc1466821": {
+              "templateId": "Schematic:ammo_bulletslight",
+              "attributes": {
+                "starting_level": 1,
+                "level": 1,
+                "starting_tier": "i",
+                "starting_rarity": "Uncommon"
+              },
+              "quantity": 1
+            },
+            "e5db9c1d-6d4a-4833-a0b9-b1e5c3ad4f67": {
+              "templateId": "CampaignHeroLoadout:defaultloadout",
+              "attributes": {
+                "level": 1,
+                "crew_members": {
+                  "followerslot5": "",
+                  "followerslot4": "",
+                  "followerslot3": "",
+                  "followerslot2": "",
+                  "followerslot1": "",
+                  "commanderslot": "d3cd232a-c2b8-47b3-9dc8-f91162aae7cf"
+                },
+                "loadout_index": 0
+              },
+              "quantity": 1
+            },
+            "2c70b788-5c0e-49c2-94f8-6c9388049cbd": {
+              "templateId": "Schematic:ammo_shells",
+              "attributes": {
+                "starting_level": 1,
+                "level": 1,
+                "starting_tier": "i",
+                "starting_rarity": "Uncommon"
+              },
+              "quantity": 1
+            },
+            "e02f3846-5a59-4862-aa95-c4c7af6c6ba5": {
+              "templateId": "Quest:tutorial_loadout_gadgets",
+              "attributes": {
+                "creation_time": "2026-04-27T13:17:54.664Z",
+                "quest_state": "Claimed",
+                "last_state_change_time": "2026-04-27T13:17:54.664Z",
+                "completion_commander_gadgets_guardscreen1": 1,
+                "level": -1,
+                "completion_commander_gadgets_intro": 1,
+                "completion_heroloadout_gadgets_intro": 1,
+                "quest_rarity": "uncommon"
+              },
+              "quantity": 1
+            },
+            "548058a9-a4bd-470a-b8e0-9bdb6e244582": {
+              "templateId": "Quest:homebaseonboardinggrantschematics",
+              "attributes": {
+                "creation_time": "2026-04-27T13:17:54.629Z",
+                "quest_state": "Completed",
+                "last_state_change_time": "2026-04-27T13:17:54.629Z",
+                "level": -1,
+                "completion_questcomplete_outpostquest_t1_l1": 1,
+                "quest_rarity": "uncommon"
+              },
+              "quantity": 1
+            },
+            "91354935-2c19-45e5-b9df-2fff76303133": {
+              "templateId": "Quest:achievement_craftfirstweapon",
+              "attributes": {
+                "creation_time": "2025-12-26T14:26:49.572Z",
+                "quest_state": "Active",
+                "last_state_change_time": "2025-12-26T14:26:49.572Z",
+                "level": -1,
+                "quest_rarity": "uncommon"
+              },
+              "quantity": 1
+            },
+            "4d0a84d6-8b8f-4e6e-a942-83eb3140b80b": {
+              "templateId": "Schematic:ammo_bulletsheavy",
+              "attributes": {
+                "starting_level": 1,
+                "level": 1,
+                "starting_tier": "i",
+                "starting_rarity": "Uncommon"
+              },
+              "quantity": 1
+            },
+            "0860a1e7-6872-43a7-bb09-6635ccdae300": {
+              "templateId": "Schematic:sid_assault_auto_c_ore_t00",
+              "attributes": {
+                "starting_level": 1,
+                "level": 1,
+                "starting_tier": "i",
+                "starting_rarity": "Common"
+              },
+              "quantity": 1
+            }
+          }
+        }
+      }
+    ],
+    "profileCommandRevision": 1,
+    "creationTime": "2025-12-26T14:26:49.573Z",
+    "serverTime": "2026-12-01T20:49:03.365Z",
+    "responseVersion": 1
+  }
+}

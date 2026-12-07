@@ -1,0 +1,538 @@
+{
+  "tag": "fortnite_api_cosmetics_br_search",
+  "method": "GET",
+  "url": "https://fortnite-api.com/v2/cosmetics/br/search/ids?language=en&id=cid_093_athena_commando_m_dinosaur&id=cid_220_athena_commando_f_clown&id=cid_016_athena_commando_f&id=character_critterbran&id=cid_348_athena_commando_f_medusa&id=cid_027_athena_commando_f&id=cid_109_athena_commando_m_pizza&id=cid_380_athena_commando_f_darkviking_fire&id=cid_031_athena_commando_m_retro&id=cid_288_athena_commando_m_iceking",
+  "status": 200,
+  "saved_at_utc": "2026-12-02T10:11:39.418198+00:00",
+  "response": {
+    "status": 200,
+    "data": [
+      {
+        "id": "CID_093_Athena_Commando_M_Dinosaur",
+        "name": "Rex",
+        "description": "Hunting the competition to extinction.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Dino Guard",
+          "text": "Part of the Dino Guard set.",
+          "backendValue": "DinoGuard"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "3",
+          "text": "Introduced in Chapter 1, Season 3.",
+          "backendValue": 3
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_093_athena_commando_m_dinosaur/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_093_athena_commando_m_dinosaur/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_093_athena_commando_m_dinosaur/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_093_athena_commando_m_dinosaur/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_093_athena_commando_m_dinosaur/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_093_athena_commando_m_dinosaur/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_dinosaur/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_dinosaur/large.png"
+          }
+        },
+        "showcaseVideo": "Uy1ooazYJlA",
+        "added": "2019-11-20T12:50:26Z"
+      },
+      {
+        "id": "CID_220_Athena_Commando_F_Clown",
+        "name": "Peekaboo",
+        "description": "I see you!",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Party Parade",
+          "text": "Part of the Party Parade set.",
+          "backendValue": "Balloon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "5",
+          "text": "Introduced in Chapter 1, Season 5.",
+          "backendValue": 5
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_220_athena_commando_f_clown/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_220_athena_commando_f_clown/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_220_athena_commando_f_clown/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_220_athena_commando_f_clown/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_220_athena_commando_f_clown/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_220_athena_commando_f_clown/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_clownb/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_clownb/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Parts",
+            "type": "STYLE",
+            "options": [
+              {
+                "tag": "Stage0",
+                "name": "CREEPY",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_220_athena_commando_f_clown/variants/parts/stage0.png"
+              },
+              {
+                "tag": "Stage1",
+                "name": "CREEPIER",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_220_athena_commando_f_clown/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "SNEAKY PEEK",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_220_athena_commando_f_clown/variants/parts/stage2.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "IW49kIGQCqg",
+        "added": "2019-11-20T12:50:17Z"
+      },
+      {
+        "id": "CID_016_Athena_Commando_F",
+        "name": "Commando ",
+        "description": "Uncommon commando outfit. ",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "1",
+          "text": "Introduced in Chapter 1, Season 1.",
+          "backendValue": 1
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_016_athena_commando_f/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_016_athena_commando_f/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_016_athena_commando_f/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_016_athena_commando_f/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_016_athena_commando_f/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_016_athena_commando_f/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_commando/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_commando/large.png"
+          }
+        },
+        "showcaseVideo": "HB2HjFRI9Ok",
+        "added": "2019-11-20T12:50:30Z"
+      },
+      {
+        "id": "Character_CritterBran",
+        "name": "Storm-Wild Raven",
+        "description": "The haunted envoy of the Storm King.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "1",
+          "text": "Introduced in Chapter 6, Season 1.",
+          "backendValue": 33
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/character_critterbran/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/character_critterbran/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/character_critterbran/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/character_critterbran/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/character_critterbran/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/character_critterbran/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_critterbran/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_critterbran/large.png"
+          }
+        },
+        "added": "2024-12-01T03:58:22Z"
+      },
+      {
+        "id": "CID_348_Athena_Commando_F_Medusa",
+        "name": "Sidewinder",
+        "description": "Coiled and ready to strike gold.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Snakepit",
+          "text": "Part of the Snakepit set.",
+          "backendValue": "Medusa"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "8",
+          "text": "Introduced in Chapter 1, Season 8.",
+          "backendValue": 8
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_348_athena_commando_f_medusa/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_348_athena_commando_f_medusa/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_348_athena_commando_f_medusa/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_348_athena_commando_f_medusa/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_348_athena_commando_f_medusa/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_348_athena_commando_f_medusa/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_medusa/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_medusa/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "STYLE",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "DEFAULT",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_348_athena_commando_f_medusa/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "DARK",
+                "unlockRequirements": "During Season 8 Complete 2 Overtime Challenges",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_348_athena_commando_f_medusa/variants/material/mat2.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "yefkxdY8I8A",
+        "added": "2019-11-20T12:50:05Z"
+      },
+      {
+        "id": "CID_027_Athena_Commando_F",
+        "name": "Survival Specialist",
+        "description": "Rare Survival Specialist outfit. ",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "1",
+          "text": "Introduced in Chapter 1, Season 1.",
+          "backendValue": 1
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_027_athena_commando_f/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_027_athena_commando_f/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_027_athena_commando_f/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_027_athena_commando_f/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_027_athena_commando_f/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_027_athena_commando_f/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_survivalspecialistb/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_survivalspecialistb/large.png"
+          }
+        },
+        "showcaseVideo": "8IlFDgmSus8",
+        "added": "2019-11-20T12:48:05Z"
+      },
+      {
+        "id": "CID_109_Athena_Commando_M_Pizza",
+        "name": "Tomatohead",
+        "description": "Extra saucy.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Pizza Pit",
+          "text": "Part of the Pizza Pit set.",
+          "backendValue": "PizzaPit"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "3",
+          "text": "Introduced in Chapter 1, Season 3.",
+          "backendValue": 3
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_109_athena_commando_m_pizza/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_109_athena_commando_m_pizza/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_109_athena_commando_m_pizza/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_109_athena_commando_m_pizza/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_109_athena_commando_m_pizza/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_109_athena_commando_m_pizza/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_pizza/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_pizza/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "STYLE",
+            "options": [
+              {
+                "tag": "Mat0",
+                "name": "DEFAULT",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_109_athena_commando_m_pizza/variants/material/mat0.png"
+              },
+              {
+                "tag": "Mat1",
+                "name": "CROWN",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_109_athena_commando_m_pizza/variants/material/mat1.png"
+              }
+            ]
+          }
+        ],
+        "metaTags": [
+          "Cosmetics.Emote.CharacterGroup.BigHead"
+        ],
+        "showcaseVideo": "AsNOJrhDqng",
+        "added": "2019-11-20T12:50:25Z"
+      },
+      {
+        "id": "CID_380_Athena_Commando_F_DarkViking_Fire",
+        "name": "Molten Valkyrie",
+        "description": "A fiery revelation.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "lava",
+          "displayValue": "Lava Series",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "series": {
+          "value": "Lava Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/lavaseries.png",
+          "colors": [
+            "face36ff",
+            "dc240fff",
+            "9a0035ff",
+            "5d005eff",
+            "3f0043ff"
+          ],
+          "backendValue": "LavaSeries"
+        },
+        "set": {
+          "value": "Lava Legends",
+          "text": "Part of the Lava Legends set.",
+          "backendValue": "Molten"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "8",
+          "text": "Introduced in Chapter 1, Season 8.",
+          "backendValue": 8
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_380_athena_commando_f_darkviking_fire/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_380_athena_commando_f_darkviking_fire/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_380_athena_commando_f_darkviking_fire/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_380_athena_commando_f_darkviking_fire/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_380_athena_commando_f_darkviking_fire/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_380_athena_commando_f_darkviking_fire/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_darkvikingfireb/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_darkvikingfireb/large.png"
+          }
+        },
+        "added": "2019-11-20T12:50:03Z"
+      },
+      {
+        "id": "CID_031_Athena_Commando_M_Retro",
+        "name": "Raptor",
+        "description": "Royale Air Force test pilot.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "1",
+          "text": "Introduced in Chapter 1, Season 1.",
+          "backendValue": 1
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_031_athena_commando_m_retro/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_031_athena_commando_m_retro/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_031_athena_commando_m_retro/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_031_athena_commando_m_retro/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_031_athena_commando_m_retro/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_031_athena_commando_m_retro/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_retro/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_retro/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "STYLE",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "DEFAULT",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_031_athena_commando_m_retro/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "GLOW",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_031_athena_commando_m_retro/variants/material/mat2.png"
+              }
+            ]
+          }
+        ],
+        "showcaseVideo": "4owEW4-8h74",
+        "added": "2019-11-20T12:50:30Z"
+      },
+      {
+        "id": "CID_288_Athena_Commando_M_IceKing",
+        "name": "The Ice King",
+        "description": "All hail the ruler of ice and snow.",
+        "type": {
+          "value": "outfit",
+          "displayValue": "Outfit",
+          "backendValue": "AthenaCharacter"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Ice Kingdom",
+          "text": "Part of the Ice Kingdom set.",
+          "backendValue": "IceKing"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/cid_288_athena_commando_m_iceking/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/cid_288_athena_commando_m_iceking/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/cid_288_athena_commando_m_iceking/featured.png",
+          "lego": {
+            "small": "https://fortnite-api.com/images/cosmetics/lego/cid_288_athena_commando_m_iceking/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/lego/cid_288_athena_commando_m_iceking/large.png",
+            "wide": "https://fortnite-api.com/images/cosmetics/lego/cid_288_athena_commando_m_iceking/wide.png"
+          },
+          "bean": {
+            "small": "https://fortnite-api.com/images/cosmetics/beans/bean_iceking/small.png",
+            "large": "https://fortnite-api.com/images/cosmetics/beans/bean_iceking/large.png"
+          }
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "COLOR",
+            "options": [
+              {
+                "tag": "Mat0",
+                "name": "Blue",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_288_athena_commando_m_iceking/variants/particle/mat0.png"
+              },
+              {
+                "tag": "Mat1",
+                "name": "Black",
+                "unlockRequirements": "Outlast 1,000 Opponents",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_288_athena_commando_m_iceking/variants/particle/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Silver",
+                "unlockRequirements": "Outlast 7,500 Opponents",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_288_athena_commando_m_iceking/variants/particle/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "Gold",
+                "unlockRequirements": "Outlast 25,000 Opponents",
+                "image": "https://fortnite-api.com/images/cosmetics/br/cid_288_athena_commando_m_iceking/variants/particle/mat3.png"
+              }
+            ]
+          }
+        ],
+        "metaTags": [
+          "Cosmetics.MetaTags.Special.Large",
+          "Cosmetics.MetaTags.Special.BodySwap.Full"
+        ],
+        "showcaseVideo": "RFW-0ZoxwDU",
+        "added": "2019-11-20T12:50:10Z"
+      }
+    ]
+  }
+}

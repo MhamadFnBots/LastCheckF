@@ -1,0 +1,2280 @@
+{
+  "tag": "fortnite_api_cosmetics_br_search",
+  "method": "GET",
+  "url": "https://fortnite-api.com/v2/cosmetics/br/search/ids?language=en&id=backpack_tideking&id=backpack_musketslinger&id=backpack_citadel&id=backpack_gatehound&id=backpack_liftingaura&id=bid_176_nautilusmale&id=backpack_galaxylevel&id=backpack_hornedjudgmentcape&id=bid_053_jailbirdmale&id=backpack_strontiumspark&id=bid_166_ravenwintermale&id=bid_620_teriyakifishprincess&id=bid_589_ladyatlantis&id=backpack_fearlessflighthero&id=backpack_denimequip&id=backpack_armyflour&id=backpack_megatoof&id=backpack_nebula&id=backpack_blondejaw&id=bid_a_057_staminacatmale&id=backpack_spacefeline&id=bid_168_cupidwintermale&id=bid_a_055_staminamale&id=backpack_slickintel&id=backpack_polishedjade&id=backpack_floodplain&id=backpack_jadetowelgloss&id=backpack_tacticalrecon&id=backpack_doubleduty_guitar&id=bid_221_aztecmale&id=backpack_debitscent&id=backpack_summerducky&id=backpack_pinetrimsurge&id=bid_048_graffiti&id=backpack_nitroflow&id=backpack_oysterknock&id=backpack_ivystub_mic&id=backpack_velvetdeskcam&id=backpack_livelydomino&id=bid_a_047_summerbreeze_male&id=bid_199_icequeen&id=backpack_berrytartbrunt&id=backpack_lemoncart_mic&id=backpack_skippingclouds&id=backpack_jadetowelhope&id=backpack_tikitorch&id=backpack_anvilalarmmoth_mic&id=backpack_bolddormmum&id=bid_032_foundermale&id=backpack_bengalbasher",
+  "status": 200,
+  "saved_at_utc": "2026-12-05T18:42:47.670547+00:00",
+  "response": {
+    "status": 200,
+    "data": [
+      {
+        "id": "Backpack_TideKing",
+        "name": "Cozy Conch",
+        "description": "Protect your pearlescent pal from the deepest depths.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "slurp",
+          "displayValue": "Slurp Series",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "series": {
+          "value": "Slurp Series",
+          "colors": [
+            "1df9f7ff",
+            "37daadff",
+            "00c3f1ff",
+            "1b91ffff",
+            "1c8bdaff"
+          ],
+          "backendValue": "SlurpSeries"
+        },
+        "set": {
+          "value": "Tidal King",
+          "text": "Part of the Tidal King set.",
+          "backendValue": "OceanRoyalty"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "2",
+          "text": "Introduced in Chapter 5, Season 2.",
+          "backendValue": 29
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_tideking/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_tideking/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_tideking/featured.png"
+        },
+        "added": "2024-03-08T13:32:49Z"
+      },
+      {
+        "id": "Backpack_MusketSlinger",
+        "name": "Luxury Lockbox",
+        "description": "Everything you need to pull off the job.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Maverick Mastermind",
+          "text": "Part of the Maverick Mastermind set.",
+          "backendValue": "RadicalBrain"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "4",
+          "text": "Introduced in Chapter 4, Season 4.",
+          "backendValue": 26
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_musketslinger/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_musketslinger/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_musketslinger/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Luxury Lockbox",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_musketslinger/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Tactical",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_musketslinger/variants/progressive/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2023-08-25T17:49:31Z"
+      },
+      {
+        "id": "Backpack_Citadel",
+        "name": "Protector of the Pledge",
+        "description": "Hold fast against all enemies.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Dominion's Dawn",
+          "text": "Part of the Dominion's Dawn set.",
+          "backendValue": "PowerLight"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "1",
+          "text": "Introduced in Chapter 4, Season 1.",
+          "backendValue": 23
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_citadel/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_citadel/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_citadel/featured.png"
+        },
+        "added": "2022-12-04T18:22:30Z"
+      },
+      {
+        "id": "Backpack_GateHound",
+        "name": "Hadean Gate",
+        "description": "Guard the gate, by bark or by bite.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Grim Gatekeeper",
+          "text": "Part of the Grim Gatekeeper set.",
+          "backendValue": "MorbidWatch"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "2",
+          "text": "Introduced in Chapter 5, Season 2.",
+          "backendValue": 29
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_gatehound/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_gatehound/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_gatehound/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Hadean Gate",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_gatehound/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Immortal Hadean Gate",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_gatehound/variants/progressive/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2024-03-08T13:32:49Z"
+      },
+      {
+        "id": "Backpack_LiftingAura",
+        "name": "Heart's Rest",
+        "description": "Take heart.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "uncommon",
+          "displayValue": "Uncommon",
+          "backendValue": "EFortRarity::Uncommon"
+        },
+        "set": {
+          "value": "Goddess of the Heart",
+          "text": "Part of the Goddess of the Heart set.",
+          "backendValue": "QueenLove"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "2",
+          "text": "Introduced in Chapter 5, Season 2.",
+          "backendValue": 29
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_liftingaura/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_liftingaura/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_liftingaura/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Heart's Rest",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_liftingaura/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Immortal Heart's Rest",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_liftingaura/variants/progressive/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2024-03-08T13:32:49Z"
+      },
+      {
+        "id": "BID_176_NautilusMale",
+        "name": "Rebreather",
+        "description": "Shelling out air on demand.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Deep Sea",
+          "text": "Part of the Deep Sea set.",
+          "backendValue": "Nautilus"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_176_nautilusmale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/bid_176_nautilusmale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/bid_176_nautilusmale/featured.png"
+        },
+        "added": "2019-11-20T12:48:04Z"
+      },
+      {
+        "id": "Backpack_GalaxyLevel",
+        "name": "Electro Grin Charger",
+        "description": "Charge up and get amped.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "J Balvin",
+          "text": "Part of the J Balvin set.",
+          "backendValue": "FlockInsure"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "4",
+          "text": "Introduced in Chapter 4, Season 4.",
+          "backendValue": 26
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_galaxylevel/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_galaxylevel/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_galaxylevel/featured.png"
+        },
+        "added": "2023-09-14T11:51:18Z"
+      },
+      {
+        "id": "Backpack_HornedJudgmentCape",
+        "name": "Apocalypse Shroud",
+        "description": "Handed down from the ever-vengeful ancients.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Omega Harbinger",
+          "text": "Part of the Omega Harbinger set.",
+          "backendValue": "AlphaOmen"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "OG",
+          "text": "Introduced in Chapter 4, Season OG.",
+          "backendValue": 27
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_hornedjudgmentcape/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_hornedjudgmentcape/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_hornedjudgmentcape/featured.png"
+        },
+        "added": "2023-11-03T09:12:39Z"
+      },
+      {
+        "id": "BID_053_JailbirdMale",
+        "name": "Strongbox",
+        "description": "Get crackin'.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Jailbird",
+          "text": "Part of the Jailbird set.",
+          "backendValue": "Jailbird"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "4",
+          "text": "Introduced in Chapter 1, Season 4.",
+          "backendValue": 4
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_053_jailbirdmale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/bid_053_jailbirdmale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/bid_053_jailbirdmale/featured.png"
+        },
+        "added": "2019-11-20T12:50:40Z"
+      },
+      {
+        "id": "Backpack_StrontiumSpark",
+        "name": "Porta-Panopticon",
+        "description": "The Society is always watching.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Society Operator",
+          "text": "Part of the Society Operator set.",
+          "backendValue": "CultureDriver"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "1",
+          "text": "Introduced in Chapter 5, Season 1.",
+          "backendValue": 28
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_strontiumspark/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_strontiumspark/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_strontiumspark/featured.png"
+        },
+        "added": "2023-12-07T17:39:21Z"
+      },
+      {
+        "id": "BID_166_RavenWinterMale",
+        "name": "Frozen Iron Cage",
+        "description": "There is no escape from the cold.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "frozen",
+          "displayValue": "Frozen Series",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "series": {
+          "value": "Frozen Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/frozenseries.png",
+          "colors": [
+            "d8edffff",
+            "0059edff",
+            "009bd4ff",
+            "0059edff",
+            "86ddffff"
+          ],
+          "backendValue": "FrozenSeries"
+        },
+        "set": {
+          "value": "Frozen Legends",
+          "text": "Part of the Frozen Legends set.",
+          "backendValue": "FrozenLegends"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_166_ravenwintermale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/bid_166_ravenwintermale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/bid_166_ravenwintermale/featured.png"
+        },
+        "added": "2019-11-20T12:48:04Z"
+      },
+      {
+        "id": "BID_620_TeriyakiFishPrincess",
+        "name": "Flutterfish",
+        "description": "Designed exclusively for her royal fishness.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Fishy Kingdom",
+          "text": "Part of the Fishy Kingdom set.",
+          "backendValue": "FishCastle"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "6",
+          "text": "Introduced in Chapter 2, Season 6.",
+          "backendValue": 16
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_620_teriyakifishprincess/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/bid_620_teriyakifishprincess/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/bid_620_teriyakifishprincess/featured.png"
+        },
+        "added": "2021-04-13T08:51:15Z"
+      },
+      {
+        "id": "BID_589_LadyAtlantis",
+        "name": "Coral Cowl",
+        "description": "Regal, but impossible to keep dry.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Reef Royalty",
+          "text": "Part of the Reef Royalty set.",
+          "backendValue": "ShoalKing"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "3",
+          "text": "Introduced in Chapter 2, Season 3.",
+          "backendValue": 13
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_589_ladyatlantis/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/bid_589_ladyatlantis/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/bid_589_ladyatlantis/featured.png"
+        },
+        "added": "2020-08-05T08:09:19Z"
+      },
+      {
+        "id": "Backpack_FearlessFlightHero",
+        "name": "Spider-Verse Portal",
+        "description": "When just one dimension won't do.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "marvel",
+          "displayValue": "MARVEL SERIES",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "series": {
+          "value": "MARVEL SERIES",
+          "colors": [
+            "ed1c24ff",
+            "d60203ff",
+            "b30102ff",
+            "610709ff",
+            "280102ff"
+          ],
+          "backendValue": "MarvelSeries"
+        },
+        "set": {
+          "value": "Across the Spider-Verse",
+          "text": "Part of the Across the Spider-Verse set.",
+          "backendValue": "TransferLegend"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "2",
+          "text": "Introduced in Chapter 4, Season 2.",
+          "backendValue": 24
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_fearlessflighthero/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_fearlessflighthero/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_fearlessflighthero/featured.png"
+        },
+        "added": "2023-05-21T19:16:19Z"
+      },
+      {
+        "id": "Backpack_DenimEquip",
+        "name": "Snap-A-Zoomatic",
+        "description": "Treasure perfect moments! (Perfect moments not guaranteed.)",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Mighty Questie",
+          "text": "Part of the Mighty Questie set.",
+          "backendValue": "StrongWalk"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "Remix",
+          "text": "Introduced in Chapter 2, Season Remix.",
+          "backendValue": 32
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_denimequip/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_denimequip/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_denimequip/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Snap-A-Zoomatic",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_denimequip/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Midnight Snap-A-Zoomatic",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_denimequip/variants/progressive/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2024-11-02T17:09:31Z"
+      },
+      {
+        "id": "Backpack_ArmyFlour",
+        "name": "Genos' Core",
+        "description": "Inspired by Genos' core.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "One-Punch Man",
+          "text": "Part of the One-Punch Man set.",
+          "backendValue": "BaldFist"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "5",
+          "text": "Introduced in Chapter 6, Season 5.",
+          "backendValue": 37
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_armyflour/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_armyflour/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_armyflour/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Parts",
+            "type": "reactivity",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "on",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_armyflour/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_armyflour/variants/parts/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-08-27T16:19:21Z"
+      },
+      {
+        "id": "Backpack_MegaToof",
+        "name": "Megalopak",
+        "description": "Get the Nitro juice flowing!",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Hunt of the Leviathan",
+          "text": "Part of the Hunt of the Leviathan set.",
+          "backendValue": "BigSnake"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "3",
+          "text": "Introduced in Chapter 5, Season 3.",
+          "backendValue": 30
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_megatoof/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_megatoof/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_megatoof/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Megalopak",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_megatoof/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Oasis Megalopak",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_megatoof/variants/progressive/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2024-05-24T08:11:50Z"
+      },
+      {
+        "id": "Backpack_Nebula",
+        "name": "Remnant Blossom",
+        "description": "The last-living bloom from Mystica's home.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "The Luminaries",
+          "text": "Part of the The Luminaries set.",
+          "backendValue": "AdventureGroup"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "2",
+          "text": "Introduced in Chapter 4, Season 2.",
+          "backendValue": 24
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_nebula/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_nebula/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_nebula/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Remnant Blossom",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_nebula/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Crimsonbloom",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_nebula/variants/progressive/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2023-03-12T08:46:29Z"
+      },
+      {
+        "id": "Backpack_BlondeJaw",
+        "name": "Godzilla's Exo-Spine",
+        "description": "Ultra-destructive dorsal plates.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Monarch's Titans",
+          "text": "Part of the Monarch's Titans set.",
+          "backendValue": "GiantRoyalty"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "1",
+          "text": "Introduced in Chapter 6, Season 1.",
+          "backendValue": 33
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_blondejaw/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_blondejaw/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_blondejaw/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Godzilla's Exo-Spine",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_blondejaw/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Energized Exo-Spine",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_blondejaw/variants/progressive/stage2.png"
+              }
+            ]
+          },
+          {
+            "channel": "Emissive",
+            "type": "Reactivity",
+            "options": [
+              {
+                "tag": "Emissive0",
+                "name": "Reactivity On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_blondejaw/variants/emissive/emissive0.png"
+              },
+              {
+                "tag": "Emissive1",
+                "name": "Reactivity Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_blondejaw/variants/emissive/emissive1.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-01-14T09:36:24Z"
+      },
+      {
+        "id": "BID_A_057_StaminaCatMale",
+        "name": "The Seer Fish",
+        "description": "Beerus's forgetful prophet fish.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Dragon Ball",
+          "text": "Part of the Dragon Ball set.",
+          "backendValue": "WordRemark"
+        },
+        "introduction": {
+          "chapter": "3",
+          "season": "3",
+          "text": "Introduced in Chapter 3, Season 3.",
+          "backendValue": 21
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_a_057_staminacatmale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/bid_a_057_staminacatmale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/bid_a_057_staminacatmale/featured.png"
+        },
+        "added": "2022-08-16T08:00:00Z"
+      },
+      {
+        "id": "Backpack_SpaceFeline",
+        "name": "Ro-boy",
+        "description": "Oh boy, it's Ro-boy!",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "series": {
+          "value": "CREW SERIES",
+          "colors": [
+            "bacaf2ff",
+            "bacaf2ff",
+            "b30102ff",
+            "3f386dff",
+            "3f386dff"
+          ],
+          "backendValue": "CrewSeries"
+        },
+        "set": {
+          "value": "Kataclysm",
+          "text": "Part of the Kataclysm set.",
+          "backendValue": "Kalamity"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "1",
+          "text": "Introduced in Chapter 5, Season 1.",
+          "backendValue": 28
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_spacefeline/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_spacefeline/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_spacefeline/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Particle0",
+                "name": "Ro-boy",
+                "unlockRequirements": "Ro-boy",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_spacefeline/variants/particle/particle0.png"
+              },
+              {
+                "tag": "Particle1",
+                "name": "Kataclysm Legacy",
+                "unlockRequirements": "Ro-boy",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_spacefeline/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Auric Legacy",
+                "unlockRequirements": "Ro-boy",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_spacefeline/variants/particle/particle2.png"
+              },
+              {
+                "tag": "Particle3",
+                "name": "Phase Legacy",
+                "unlockRequirements": "Ro-boy",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_spacefeline/variants/particle/particle3.png"
+              },
+              {
+                "tag": "Particle4",
+                "name": "Rimebound Legacy",
+                "unlockRequirements": "Ro-boy",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_spacefeline/variants/particle/particle4.png"
+              },
+              {
+                "tag": "Particle5",
+                "name": "Cosmic Legacy",
+                "unlockRequirements": "Ro-boy",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_spacefeline/variants/particle/particle5.png"
+              }
+            ]
+          }
+        ],
+        "added": "2024-02-22T11:00:40Z"
+      },
+      {
+        "id": "BID_168_CupidWinterMale",
+        "name": "Frozen Love Wings",
+        "description": "Freeze love in its tracks.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "frozen",
+          "displayValue": "Frozen Series",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "series": {
+          "value": "Frozen Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/frozenseries.png",
+          "colors": [
+            "d8edffff",
+            "0059edff",
+            "009bd4ff",
+            "0059edff",
+            "86ddffff"
+          ],
+          "backendValue": "FrozenSeries"
+        },
+        "set": {
+          "value": "Frozen Legends",
+          "text": "Part of the Frozen Legends set.",
+          "backendValue": "FrozenLegends"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_168_cupidwintermale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/bid_168_cupidwintermale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/bid_168_cupidwintermale/featured.png"
+        },
+        "added": "2019-11-20T12:50:37Z"
+      },
+      {
+        "id": "BID_A_055_StaminaMale",
+        "name": "Power Pole (Nyoibo)",
+        "description": "A mysterious staff given to Goku by grandpa Gohan.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Dragon Ball",
+          "text": "Part of the Dragon Ball set.",
+          "backendValue": "WordRemark"
+        },
+        "introduction": {
+          "chapter": "3",
+          "season": "3",
+          "text": "Introduced in Chapter 3, Season 3.",
+          "backendValue": 21
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_a_055_staminamale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/bid_a_055_staminamale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/bid_a_055_staminamale/featured.png"
+        },
+        "added": "2022-08-16T08:00:00Z"
+      },
+      {
+        "id": "Backpack_SlickIntel",
+        "name": "Serpentine Kit",
+        "description": "A true expert's stealth kit.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Stealth’s Crowne",
+          "text": "Part of the Stealth’s Crowne set.",
+          "backendValue": "RingCookie"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "4",
+          "text": "Introduced in Chapter 7, Season 4.",
+          "backendValue": 42
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_slickintel/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_slickintel/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_slickintel/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Serpentine Kit",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_slickintel/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Infiltrator's Kit",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_slickintel/variants/progressive/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "Serpentine Kit",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_slickintel/variants/progressive/stage3.png"
+              },
+              {
+                "tag": "Stage4",
+                "name": "Undercover Kit",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_slickintel/variants/progressive/stage4.png"
+              }
+            ]
+          },
+          {
+            "channel": "Material",
+            "type": "goggles",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "on",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_slickintel/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_slickintel/variants/material/mat2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-08-21T15:01:57Z"
+      },
+      {
+        "id": "Backpack_PolishedJade",
+        "name": "Mr. Daruma",
+        "description": "He's lucky!",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Cursed Guardian",
+          "text": "Part of the Cursed Guardian set.",
+          "backendValue": "AuraBlocker"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "1",
+          "text": "Introduced in Chapter 6, Season 1.",
+          "backendValue": 33
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_polishedjade/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_polishedjade/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_polishedjade/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Mr. Daruma",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_polishedjade/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Cursed Daruma",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_polishedjade/variants/progressive/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2024-12-01T03:58:22Z"
+      },
+      {
+        "id": "Backpack_FloodPlain",
+        "name": "Sweet Selection",
+        "description": "Help yourself to one.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Jujutsu Kaisen",
+          "text": "Part of the Jujutsu Kaisen set.",
+          "backendValue": "CleanWard"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "3",
+          "text": "Introduced in Chapter 4, Season 3.",
+          "backendValue": 25
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_floodplain/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_floodplain/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_floodplain/featured.png"
+        },
+        "added": "2023-08-08T08:00:00Z"
+      },
+      {
+        "id": "Backpack_JadeTowelGloss",
+        "name": "Pack-sune Miku",
+        "description": "Packed with Miku's tour essentials.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "Hatsune Miku",
+          "text": "Part of the Hatsune Miku set.",
+          "backendValue": "LifeForce"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "1",
+          "text": "Introduced in Chapter 6, Season 1.",
+          "backendValue": 33
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_jadetowelgloss/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_jadetowelgloss/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_jadetowelgloss/featured.png"
+        },
+        "added": "2025-01-14T09:00:00Z"
+      },
+      {
+        "id": "Backpack_TacticalRecon",
+        "name": "High Tide Handcannon",
+        "description": "Heavy artillery for a loose cannon.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Jones on the Hunt",
+          "text": "Part of the Jones on the Hunt set.",
+          "backendValue": "TiredHarpie"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "5",
+          "text": "Introduced in Chapter 7, Season 5.",
+          "backendValue": 43
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_tacticalrecon/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_tacticalrecon/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_tacticalrecon/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "Styles",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "High Tide Handcannon",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_tacticalrecon/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Helmsman's Handcannon",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_tacticalrecon/variants/progressive/stage2.png"
+              }
+            ]
+          },
+          {
+            "channel": "Material",
+            "type": "Shading",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "Cel",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_tacticalrecon/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Outlined Gradient",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_tacticalrecon/variants/material/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "Gradient",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_tacticalrecon/variants/material/mat3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-11-01T23:10:43Z"
+      },
+      {
+        "id": "Backpack_DoubleDuty_Guitar",
+        "name": "Dramyin",
+        "description": "Fresh from the world tour of Trustfully in Love!",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Avatar",
+          "text": "Part of the Avatar set.",
+          "backendValue": "HarshPat"
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_doubleduty_guitar/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_doubleduty_guitar/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_doubleduty_guitar/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "Element",
+            "options": [
+              {
+                "tag": "Mat0",
+                "name": "Water Dramyin",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_doubleduty_guitar/variants/material/mat0.png"
+              },
+              {
+                "tag": "Mat1",
+                "name": "Earth Dramyin",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_doubleduty_guitar/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Fire Dramyin",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_doubleduty_guitar/variants/material/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "Air Dramyin",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_doubleduty_guitar/variants/material/mat3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-05-22T01:55:14Z"
+      },
+      {
+        "id": "BID_221_AztecMale",
+        "name": "Hypnotic",
+        "description": "Look into my eyes...",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Sun Soldiers",
+          "text": "Part of the Sun Soldiers set.",
+          "backendValue": "Aztec"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "8",
+          "text": "Introduced in Chapter 1, Season 8.",
+          "backendValue": 8
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_221_aztecmale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/bid_221_aztecmale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/bid_221_aztecmale/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "STYLE",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "DEFAULT",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_221_aztecmale/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "MOON",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_221_aztecmale/variants/material/mat2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2019-11-20T12:50:35Z"
+      },
+      {
+        "id": "Backpack_DebitScent",
+        "name": "Carmen's Heart",
+        "description": "Dance Carmen!",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "gaminglegends",
+          "displayValue": "Gaming Legends Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Gaming Legends Series",
+          "colors": [
+            "8078ffff",
+            "5328d6ff",
+            "3e1398ff",
+            "28085fff",
+            "0d0027ff"
+          ],
+          "backendValue": "PlatformSeries"
+        },
+        "set": {
+          "value": "Persona 5 Royal",
+          "text": "Part of the Persona 5 Royal set.",
+          "backendValue": "LatePebble"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "4",
+          "text": "Introduced in Chapter 7, Season 4.",
+          "backendValue": 42
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_debitscent/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_debitscent/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_debitscent/featured.png"
+        },
+        "added": "2026-09-25T13:00:42Z"
+      },
+      {
+        "id": "Backpack_SummerDucky",
+        "name": "Deck Ducky",
+        "description": "For feather flips, tail stalls, and egg plants.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "3",
+          "text": "Introduced in Chapter 5, Season 3.",
+          "backendValue": 30
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_summerducky/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_summerducky/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_summerducky/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "Deck Ducky",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_summerducky/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "With Seeds",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_summerducky/variants/material/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "Flamingo",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_summerducky/variants/material/mat3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2024-06-22T08:21:26Z"
+      },
+      {
+        "id": "Backpack_PineTrimSurge",
+        "name": "Siren Legacy",
+        "description": "Honor forged in battle. ",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "MrSavage",
+          "text": "Part of the MrSavage set.",
+          "backendValue": "HardFight"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "5",
+          "text": "Introduced in Chapter 6, Season 5.",
+          "backendValue": 37
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_pinetrimsurge/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_pinetrimsurge/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_pinetrimsurge/featured.png"
+        },
+        "added": "2025-09-23T15:31:36Z"
+      },
+      {
+        "id": "BID_048_Graffiti",
+        "name": "Tag Bag",
+        "description": "Paint the town red... and white... and purple...",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Aerosol Assassins",
+          "text": "Part of the Aerosol Assassins set.",
+          "backendValue": "AerosolAssassins"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "4",
+          "text": "Introduced in Chapter 1, Season 4.",
+          "backendValue": 4
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_048_graffiti/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/bid_048_graffiti/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/bid_048_graffiti/featured.png"
+        },
+        "added": "2019-11-20T12:50:40Z"
+      },
+      {
+        "id": "Backpack_NitroFlow",
+        "name": "River Guardian",
+        "description": "An ancient relic of the River Guard.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "River Guard",
+          "text": "Part of the River Guard set.",
+          "backendValue": "WaterWatch"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "2",
+          "text": "Introduced in Chapter 4, Season 2.",
+          "backendValue": 24
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_nitroflow/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_nitroflow/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_nitroflow/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Progressive",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "River Guardian",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_nitroflow/variants/progressive/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Regal",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_nitroflow/variants/progressive/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2023-03-12T08:46:29Z"
+      },
+      {
+        "id": "Backpack_OysterKnock",
+        "name": "Megabot",
+        "description": "Not quite what it seems.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Big Hero 6",
+          "text": "Part of the Big Hero 6 set.",
+          "backendValue": "StandardGrid"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "1",
+          "text": "Introduced in Chapter 6, Season 1.",
+          "backendValue": 33
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_oysterknock/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_oysterknock/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_oysterknock/featured.png"
+        },
+        "added": "2024-12-01T03:58:22Z"
+      },
+      {
+        "id": "Backpack_IvyStub_Mic",
+        "name": "Psychokinesis Mic",
+        "description": "Unleash a tornado of sound.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "One-Punch Man",
+          "text": "Part of the One-Punch Man set.",
+          "backendValue": "BaldFist"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "5",
+          "text": "Introduced in Chapter 6, Season 5.",
+          "backendValue": 37
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_ivystub_mic/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_ivystub_mic/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_ivystub_mic/featured.png"
+        },
+        "added": "2025-08-27T16:19:21Z"
+      },
+      {
+        "id": "Backpack_VelvetDeskCam",
+        "name": "Decoy",
+        "description": "The ultimate catch partner.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "Shohei Ohtani",
+          "text": "Part of the Shohei Ohtani set.",
+          "backendValue": "StandingDesk"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "2",
+          "text": "Introduced in Chapter 6, Season 2.",
+          "backendValue": 34
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_velvetdeskcam/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_velvetdeskcam/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_velvetdeskcam/featured.png"
+        },
+        "showcaseVideo": "GB3Gh0t9U7E",
+        "added": "2025-03-11T08:32:47Z"
+      },
+      {
+        "id": "Backpack_LivelyDomino",
+        "name": "Wilson",
+        "description": "Now Wilson will be eternal.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "Rubius",
+          "text": "Part of the Rubius set.",
+          "backendValue": "LockDose"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "4",
+          "text": "Introduced in Chapter 5, Season 4.",
+          "backendValue": 31
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_livelydomino/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_livelydomino/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_livelydomino/featured.png"
+        },
+        "showcaseVideo": "lz8-sRMI18M",
+        "added": "2024-09-17T08:31:42Z"
+      },
+      {
+        "id": "BID_A_047_SummerBreeze_Male",
+        "name": "Ice-Blasted Snow Crunchem",
+        "description": "Overwhelm your tastebuds.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Refreshing Beverage",
+          "text": "Part of the Refreshing Beverage set.",
+          "backendValue": "CrispDrink"
+        },
+        "introduction": {
+          "chapter": "3",
+          "season": "3",
+          "text": "Introduced in Chapter 3, Season 3.",
+          "backendValue": 21
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_a_047_summerbreeze_male/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/bid_a_047_summerbreeze_male/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/bid_a_047_summerbreeze_male/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Parts",
+            "type": "style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Ice-Blasted Snow Crunchem",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_a_047_summerbreeze_male/variants/parts/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Cuddle Cerise",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_a_047_summerbreeze_male/variants/parts/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "Meowscles' Tail",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_a_047_summerbreeze_male/variants/parts/stage3.png"
+              },
+              {
+                "tag": "Stage4",
+                "name": "Nana Frost",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_a_047_summerbreeze_male/variants/parts/stage4.png"
+              },
+              {
+                "tag": "Stage5",
+                "name": "Fishy Flurry",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_a_047_summerbreeze_male/variants/parts/stage5.png"
+              },
+              {
+                "tag": "Stage6",
+                "name": "Goopy Guff",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_a_047_summerbreeze_male/variants/parts/stage6.png"
+              }
+            ]
+          }
+        ],
+        "added": "2022-07-18T12:38:54Z"
+      },
+      {
+        "id": "BID_199_IceQueen",
+        "name": "Ice Spikes",
+        "description": "Clad yourself in jagged ice.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Ice Kingdom",
+          "text": "Part of the Ice Kingdom set.",
+          "backendValue": "IceKing"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "7",
+          "text": "Introduced in Chapter 1, Season 7.",
+          "backendValue": 7
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_199_icequeen/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/bid_199_icequeen/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/bid_199_icequeen/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "COLOR",
+            "options": [
+              {
+                "tag": "Mat0",
+                "name": "Blue",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_199_icequeen/variants/material/mat0.png"
+              },
+              {
+                "tag": "Mat1",
+                "name": "Black",
+                "unlockRequirements": "Outlast 1,000 Opponents",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_199_icequeen/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Silver",
+                "unlockRequirements": "Outlast 5,000 Opponents",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_199_icequeen/variants/material/mat2.png"
+              },
+              {
+                "tag": "Mat3",
+                "name": "Gold",
+                "unlockRequirements": "Outlast 10,000 Opponents",
+                "image": "https://fortnite-api.com/images/cosmetics/br/bid_199_icequeen/variants/material/mat3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2019-11-20T12:50:37Z"
+      },
+      {
+        "id": "Backpack_BerryTartBrunt",
+        "name": "Ice Spice Mini",
+        "description": "Add a lil' spice to it.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "Ice Spice",
+          "text": "Part of the Ice Spice set.",
+          "backendValue": "HomeSkeleton"
+        },
+        "introduction": {
+          "chapter": "2",
+          "season": "Remix",
+          "text": "Introduced in Chapter 2, Season Remix.",
+          "backendValue": 32
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_berrytartbrunt/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_berrytartbrunt/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_berrytartbrunt/featured.png"
+        },
+        "added": "2024-11-13T10:14:32Z"
+      },
+      {
+        "id": "Backpack_LemonCart_Mic",
+        "name": "Masterpiece",
+        "description": "Be the boss.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "Snoop Dogg",
+          "text": "Part of the Snoop Dogg set.",
+          "backendValue": "MassiveGlass"
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_lemoncart_mic/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_lemoncart_mic/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_lemoncart_mic/featured.png"
+        },
+        "added": "2025-05-22T01:55:14Z"
+      },
+      {
+        "id": "Backpack_SkippingClouds",
+        "name": "Stab-O-Lantern",
+        "description": "Freshly-carved.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "The Shape",
+          "text": "Part of the The Shape set.",
+          "backendValue": "MedalOwner"
+        },
+        "introduction": {
+          "chapter": "4",
+          "season": "4",
+          "text": "Introduced in Chapter 4, Season 4.",
+          "backendValue": 26
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_skippingclouds/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_skippingclouds/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_skippingclouds/featured.png"
+        },
+        "added": "2023-10-10T11:59:07Z"
+      },
+      {
+        "id": "Backpack_JadeTowelHope",
+        "name": "Leek-to-Go",
+        "description": "Ready to twirl.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "Hatsune Miku",
+          "text": "Part of the Hatsune Miku set.",
+          "backendValue": "LifeForce"
+        },
+        "introduction": {
+          "chapter": "6",
+          "season": "1",
+          "text": "Introduced in Chapter 6, Season 1.",
+          "backendValue": 33
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_jadetowelhope/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_jadetowelhope/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_jadetowelhope/featured.png"
+        },
+        "added": "2025-01-14T09:36:24Z"
+      },
+      {
+        "id": "Backpack_TikiTorch",
+        "name": "Zuko's Scabbard",
+        "description": "Worthy of a prince.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Avatar",
+          "text": "Part of the Avatar set.",
+          "backendValue": "HarshPat"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "2",
+          "text": "Introduced in Chapter 5, Season 2.",
+          "backendValue": 29
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_tikitorch/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_tikitorch/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_tikitorch/featured.png"
+        },
+        "added": "2024-04-09T08:00:00Z"
+      },
+      {
+        "id": "Backpack_AnvilAlarmMoth_Mic",
+        "name": "Tecca's Dopa-mic",
+        "description": "Ready for the tour.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "Lil Tecca",
+          "text": "Part of the Lil Tecca set.",
+          "backendValue": "SpeakerLocation"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_anvilalarmmoth_mic/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_anvilalarmmoth_mic/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_anvilalarmmoth_mic/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Tecca's Dopa-mic",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_anvilalarmmoth_mic/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Iridescent Tecca's Dopa-mic",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_anvilalarmmoth_mic/variants/particle/particle2.png"
+              }
+            ]
+          },
+          {
+            "channel": "Mesh",
+            "type": "Reactivity",
+            "options": [
+              {
+                "tag": "Particle3",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_anvilalarmmoth_mic/variants/mesh/particle3.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/backpack_anvilalarmmoth_mic/variants/mesh/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-07-30T13:11:09Z"
+      },
+      {
+        "id": "Backpack_BoldDormMum",
+        "name": "Lion Shield",
+        "description": "The protector of allies.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "icon",
+          "displayValue": "Icon Series",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "series": {
+          "value": "Icon Series",
+          "image": "https://fortnite-api.com/images/cosmetics/series/creatorcollabseries.png",
+          "colors": [
+            "5cf2f3ff",
+            "2bc9caff",
+            "004c71ff",
+            "025253ff",
+            "000f2bff"
+          ],
+          "backendValue": "CreatorCollabSeries"
+        },
+        "set": {
+          "value": "CouRage",
+          "text": "Part of the CouRage set.",
+          "backendValue": "SpiritPower"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "1",
+          "text": "Introduced in Chapter 7, Season 1.",
+          "backendValue": 39
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_bolddormmum/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_bolddormmum/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_bolddormmum/featured.png"
+        },
+        "added": "2025-12-11T16:07:07Z"
+      },
+      {
+        "id": "BID_032_FounderMale",
+        "name": "Pursuit",
+        "description": "On the trail.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Warpaint",
+          "text": "Part of the Warpaint set.",
+          "backendValue": "Warpaint"
+        },
+        "introduction": {
+          "chapter": "1",
+          "season": "3",
+          "text": "Introduced in Chapter 1, Season 3.",
+          "backendValue": 3
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/bid_032_foundermale/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/bid_032_foundermale/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/bid_032_foundermale/featured.png"
+        },
+        "added": "2019-11-20T12:50:41Z"
+      },
+      {
+        "id": "Backpack_BengalBasher",
+        "name": "Clawbox",
+        "description": "A true hunter's slash cache.",
+        "type": {
+          "value": "backpack",
+          "displayValue": "Back Bling",
+          "backendValue": "AthenaBackpack"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Big Cat Brawler",
+          "text": "Part of the Big Cat Brawler set.",
+          "backendValue": "HugeKittyFight"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "1",
+          "text": "Introduced in Chapter 5, Season 1.",
+          "backendValue": 28
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/backpack_bengalbasher/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/backpack_bengalbasher/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/backpack_bengalbasher/featured.png"
+        },
+        "added": "2023-12-04T16:12:17Z"
+      }
+    ]
+  }
+}

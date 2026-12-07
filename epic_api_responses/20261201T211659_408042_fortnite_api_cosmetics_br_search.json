@@ -1,0 +1,1323 @@
+{
+  "tag": "fortnite_api_cosmetics_br_search",
+  "method": "GET",
+  "url": "https://fortnite-api.com/v2/cosmetics/br/search/ids?language=en&id=glider_localtalent&id=glider_shimpilon&id=umbrella_matteblack&id=glider_foundkelp&id=glider_cozymechanic&id=umbrella_shinglestole&id=umbrella_season_40_reload&id=glider_season_42reload&id=glider_dragonpry&id=glider_shinysear&id=umbrella_blastberry_season_30&id=glider_zencrash&id=glider_surgeraven&id=solo_umbrella&id=glider_rowliaison&id=glider_lemonwrath_ochre&id=glider_season_41reload&id=glider_floralmane&id=defaultglider&id=glider_funkyfeather_cap&id=glider_paveryoung&id=glider_phoenixkick&id=glider_rosychuckle&id=umbrella_rankedtandem_reload&id=umbrella_season_br43_victory&id=glider_blockstack&id=glider_tallchore&id=glider_mincepounce",
+  "status": 200,
+  "saved_at_utc": "2026-12-01T21:16:59.408087+00:00",
+  "response": {
+    "status": 200,
+    "data": [
+      {
+        "id": "Glider_LocalTalent",
+        "name": "Radio Rider",
+        "description": "Always on your frequency.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Radio Runner",
+          "text": "Part of the Radio Runner set.",
+          "backendValue": "BasinForge"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_localtalent/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_localtalent/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_localtalent/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Radio Rider",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_localtalent/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Night Radio Rider",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_localtalent/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-06-06T03:03:15Z"
+      },
+      {
+        "id": "Glider_ShimPilon",
+        "name": "Stormbearer",
+        "description": "Borne by the storm.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Fox Clan",
+          "text": "Part of the Fox Clan set.",
+          "backendValue": "HoundGroup"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "4",
+          "text": "Introduced in Chapter 7, Season 4.",
+          "backendValue": 42
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_shimpilon/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_shimpilon/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_shimpilon/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Stormbearer",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_shimpilon/variants/particle/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Snowsleek Stormbearer",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_shimpilon/variants/particle/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "Fox Clan Stormbearer",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_shimpilon/variants/particle/stage3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-09-03T15:24:18Z"
+      },
+      {
+        "id": "Umbrella_MatteBlack",
+        "name": "Community 'Brella",
+        "description": "Squad up, together. ",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "common",
+          "displayValue": "Common",
+          "backendValue": "EFortRarity::Common"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/umbrella_matteblack/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/umbrella_matteblack/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/umbrella_matteblack/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Material",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Mat1",
+                "name": "Community 'Brella",
+                "image": "https://fortnite-api.com/images/cosmetics/br/umbrella_matteblack/variants/material/mat1.png"
+              },
+              {
+                "tag": "Mat2",
+                "name": "Prime (May 30)",
+                "image": "https://fortnite-api.com/images/cosmetics/br/umbrella_matteblack/variants/material/mat2.png"
+              }
+            ]
+          }
+        ],
+        "searchTags": [
+          "Umbrella"
+        ],
+        "added": "2026-05-28T22:47:57Z"
+      },
+      {
+        "id": "Glider_FoundKelp",
+        "name": "New Classic Plasmaboard",
+        "description": "For the most determined droppers.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "The New Seven",
+          "text": "Part of the The New Seven set.",
+          "backendValue": "JusticeWall"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_foundkelp/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_foundkelp/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_foundkelp/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "New Classic Plasmaboard",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_foundkelp/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Ice-Touched Plasmaboard",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_foundkelp/variants/particle/particle2.png"
+              },
+              {
+                "tag": "Particle3",
+                "name": "Stealth Tech Plasmaboard",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_foundkelp/variants/particle/particle3.png"
+              },
+              {
+                "tag": "Particle4",
+                "name": "Foundation's Plasmaboard",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_foundkelp/variants/particle/particle4.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-03-19T06:29:28Z"
+      },
+      {
+        "id": "Glider_CozyMechanic",
+        "name": "Jules' Tech Board",
+        "description": "Customized by Jules herself.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "The Elites",
+          "text": "Part of the The Elites set.",
+          "backendValue": "BetterPeople"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_cozymechanic/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_cozymechanic/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_cozymechanic/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Jules' Tech Board",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_cozymechanic/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Jules' Elite Board",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_cozymechanic/variants/particle/particle2.png"
+              },
+              {
+                "tag": "Particle3",
+                "name": "Jules' Violet Board",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_cozymechanic/variants/particle/particle3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-03-19T06:29:28Z"
+      },
+      {
+        "id": "Umbrella_ShingleStole",
+        "name": "Winter 'Brella",
+        "description": "Drift on the snowy breeze.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "common",
+          "displayValue": "Common",
+          "backendValue": "EFortRarity::Common"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "1",
+          "text": "Introduced in Chapter 7, Season 1.",
+          "backendValue": 39
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/umbrella_shinglestole/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/umbrella_shinglestole/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/umbrella_shinglestole/featured.png"
+        },
+        "searchTags": [
+          "Umbrella"
+        ],
+        "added": "2025-12-11T16:07:07Z"
+      },
+      {
+        "id": "Umbrella_Season_40_Reload",
+        "name": "New Seven 'Brella Reloaded",
+        "description": "Come back for another round.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/umbrella_season_40_reload/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/umbrella_season_40_reload/icon.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "New Seven 'Brella Reloaded",
+                "image": "https://fortnite-api.com/images/cosmetics/br/umbrella_season_40_reload/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Tech Projection Reloaded",
+                "image": "https://fortnite-api.com/images/cosmetics/br/umbrella_season_40_reload/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-04-16T08:20:44Z"
+      },
+      {
+        "id": "Glider_Season_42Reload",
+        "name": "Eclipse 'Brella Reloaded",
+        "description": "A perilous parasol of doom.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "4",
+          "text": "Introduced in Chapter 7, Season 4.",
+          "backendValue": 42
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_season_42reload/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_season_42reload/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_season_42reload/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Eclipse 'Brella Reloaded",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_season_42reload/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Bladed Eclipse 'Brella Reloaded",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_season_42reload/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-09-03T15:24:18Z"
+      },
+      {
+        "id": "Glider_DragonPry",
+        "name": "Draconic Drifter",
+        "description": "On wings of the dragon.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Brood",
+          "text": "Part of the Brood set.",
+          "backendValue": "DragonNinja"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_dragonpry/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_dragonpry/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_dragonpry/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Draconic Drifter",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_dragonpry/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Glacial Draconic Drifter",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_dragonpry/variants/particle/particle2.png"
+              },
+              {
+                "tag": "Particle3",
+                "name": "Dark Draconic Drifter",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_dragonpry/variants/particle/particle3.png"
+              },
+              {
+                "tag": "Particle4",
+                "name": "Dragonblood Draconic Drifter",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_dragonpry/variants/particle/particle4.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-04-01T08:41:08Z"
+      },
+      {
+        "id": "Glider_ShinySear",
+        "name": "Golden Vaultwings",
+        "description": "Guard in style.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Gold Blooded",
+          "text": "Part of the Gold Blooded set.",
+          "backendValue": "MindCoin"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_shinysear/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_shinysear/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_shinysear/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Golden Vaultwings",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_shinysear/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Silver Vaultwings",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_shinysear/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-04-01T08:41:08Z"
+      },
+      {
+        "id": "Umbrella_BlastBerry_Season_30",
+        "name": "The Rezzbrella",
+        "description": "Get back in the action.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "common",
+          "displayValue": "Common",
+          "backendValue": "EFortRarity::Common"
+        },
+        "introduction": {
+          "chapter": "5",
+          "season": "3",
+          "text": "Introduced in Chapter 5, Season 3.",
+          "backendValue": 30
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/umbrella_blastberry_season_30/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/umbrella_blastberry_season_30/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/umbrella_blastberry_season_30/featured.png"
+        },
+        "searchTags": [
+          "Umbrella"
+        ],
+        "added": "2024-06-22T08:21:26Z"
+      },
+      {
+        "id": "Glider_ZenCrash",
+        "name": "Stuntcopter",
+        "description": "Always on location.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Stunt Master",
+          "text": "Part of the Stunt Master set.",
+          "backendValue": "BreakFall"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "1",
+          "text": "Introduced in Chapter 7, Season 1.",
+          "backendValue": 39
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_zencrash/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_zencrash/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_zencrash/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Stuntcopter",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_zencrash/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Faceoff Stuntcopter",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_zencrash/variants/particle/particle2.png"
+              },
+              {
+                "tag": "Particle3",
+                "name": "Soaring Jade Stuntcopter",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_zencrash/variants/particle/particle3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-11-29T20:57:37Z"
+      },
+      {
+        "id": "Glider_SurgeRaven",
+        "name": "Kiddo's Moto",
+        "description": "The Bride's ride.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "The Bride's Revenge",
+          "text": "Part of the The Bride's Revenge set.",
+          "backendValue": "RedFlowers"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "1",
+          "text": "Introduced in Chapter 7, Season 1.",
+          "backendValue": 39
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_surgeraven/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_surgeraven/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_surgeraven/featured.png"
+        },
+        "added": "2025-11-29T20:57:37Z"
+      },
+      {
+        "id": "Solo_Umbrella",
+        "name": "The Umbrella",
+        "description": "The fabled victory umbrella.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "common",
+          "displayValue": "Common",
+          "backendValue": "EFortRarity::Common"
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/solo_umbrella/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/solo_umbrella/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/solo_umbrella/featured.png"
+        },
+        "searchTags": [
+          "Umbrella"
+        ],
+        "added": "2019-11-20T12:50:59Z"
+      },
+      {
+        "id": "Glider_RowLiaison",
+        "name": "Gala Glider",
+        "description": "It's a breeze to fly in for the premiere.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "common",
+          "displayValue": "Common",
+          "backendValue": "EFortRarity::Common"
+        },
+        "set": {
+          "value": "Leading Lady",
+          "text": "Part of the Leading Lady set.",
+          "backendValue": "LinePerfume"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "1",
+          "text": "Introduced in Chapter 7, Season 1.",
+          "backendValue": 39
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_rowliaison/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_rowliaison/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_rowliaison/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Gala Glider",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_rowliaison/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Silver Screen Gala Glider",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_rowliaison/variants/particle/particle2.png"
+              },
+              {
+                "tag": "Particle3",
+                "name": "Blitz Gala Glider",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_rowliaison/variants/particle/particle3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-11-29T20:57:37Z"
+      },
+      {
+        "id": "Glider_LemonWrath_Ochre",
+        "name": "Voidblade's Voyager",
+        "description": "From the heart of the void.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "The Void Unknown",
+          "text": "Part of the The Void Unknown set.",
+          "backendValue": "DistinctGrass"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_lemonwrath_ochre/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_lemonwrath_ochre/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_lemonwrath_ochre/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Voidblade's Voyager",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_lemonwrath_ochre/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Coldstar Voyager",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_lemonwrath_ochre/variants/particle/particle2.png"
+              },
+              {
+                "tag": "Particle3",
+                "name": "Starshadow Voyager",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_lemonwrath_ochre/variants/particle/particle3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-06-06T03:03:15Z"
+      },
+      {
+        "id": "Glider_Season_41Reload",
+        "name": "Dark Cube-rella Reloaded",
+        "description": "A dark voyage, reloaded.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "common",
+          "displayValue": "Common",
+          "backendValue": "EFortRarity::Common"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_season_41reload/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_season_41reload/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_season_41reload/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Dark Cube-rella Reloaded",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_season_41reload/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Glowing Cube-rella Reloaded",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_season_41reload/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "searchTags": [
+          "Umbrella"
+        ],
+        "added": "2026-07-30T13:11:09Z"
+      },
+      {
+        "id": "Glider_FloralMane",
+        "name": "Peely Surfer",
+        "description": "Every director needs a vision board.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "legendary",
+          "displayValue": "Legendary",
+          "backendValue": "EFortRarity::Legendary"
+        },
+        "set": {
+          "value": "Take the Shot",
+          "text": "Part of the Take the Shot set.",
+          "backendValue": "ScopeDot"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "1",
+          "text": "Introduced in Chapter 7, Season 1.",
+          "backendValue": 39
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_floralmane/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_floralmane/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_floralmane/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Peely Surfer",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_floralmane/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Director's Pride Surfer",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_floralmane/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2025-11-29T20:57:37Z"
+      },
+      {
+        "id": "DefaultGlider",
+        "name": "Glider",
+        "description": "Standard Battle Glider. ",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "common",
+          "displayValue": "Common",
+          "backendValue": "EFortRarity::Common"
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/defaultglider/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/defaultglider/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/defaultglider/featured.png"
+        },
+        "added": "2019-11-20T12:48:00Z"
+      },
+      {
+        "id": "Glider_FunkyFeather_Cap",
+        "name": "Quack Coaster",
+        "description": "Duck your obligations.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Lucky Duck",
+          "text": "Part of the Lucky Duck set.",
+          "backendValue": "CarbonDrift"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_funkyfeather_cap/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_funkyfeather_cap/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_funkyfeather_cap/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Quack Coaster",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_funkyfeather_cap/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Golden Quack Coaster",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_funkyfeather_cap/variants/particle/particle2.png"
+              },
+              {
+                "tag": "Particle3",
+                "name": "Night Quack Coaster",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_funkyfeather_cap/variants/particle/particle3.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-06-06T03:03:15Z"
+      },
+      {
+        "id": "Glider_PaverYoung",
+        "name": "MV-261 Orca",
+        "description": "Ready to save the world, hero?",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "gaminglegends",
+          "displayValue": "Gaming Legends Series",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "series": {
+          "value": "Gaming Legends Series",
+          "colors": [
+            "8078ffff",
+            "5328d6ff",
+            "3e1398ff",
+            "28085fff",
+            "0d0027ff"
+          ],
+          "backendValue": "PlatformSeries"
+        },
+        "set": {
+          "value": "Overwatch",
+          "text": "Part of the Overwatch set.",
+          "backendValue": "AlpineSaturn"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "2",
+          "text": "Introduced in Chapter 7, Season 2.",
+          "backendValue": 40
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_paveryoung/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_paveryoung/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_paveryoung/featured.png"
+        },
+        "added": "2026-05-14T10:11:56Z"
+      },
+      {
+        "id": "Glider_PhoenixKick",
+        "name": "King of the Serpents",
+        "description": "The guardian of the underground world.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Island Brawler XII",
+          "text": "Part of the Island Brawler XII set.",
+          "backendValue": "FieldMonth"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "4",
+          "text": "Introduced in Chapter 7, Season 4.",
+          "backendValue": 42
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_phoenixkick/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_phoenixkick/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_phoenixkick/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "King of the Serpents",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_phoenixkick/variants/particle/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Slappy Slurpwaters Serpent",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_phoenixkick/variants/particle/stage2.png"
+              },
+              {
+                "tag": "Stage3",
+                "name": "Peril Peak Serpent",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_phoenixkick/variants/particle/stage3.png"
+              }
+            ]
+          },
+          {
+            "channel": "Material",
+            "type": "Pixel",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "On",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_phoenixkick/variants/material/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Off",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_phoenixkick/variants/material/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-08-21T15:01:57Z"
+      },
+      {
+        "id": "Glider_RosyChuckle",
+        "name": "Gift 'Copter",
+        "description": "Deliver a beatdown.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Winterfest Warrior",
+          "text": "Part of the Winterfest Warrior set.",
+          "backendValue": "FreezingFist"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "1",
+          "text": "Introduced in Chapter 7, Season 1.",
+          "backendValue": 39
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_rosychuckle/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_rosychuckle/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_rosychuckle/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Gift 'Copter",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_rosychuckle/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Winterwish 'Copter",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_rosychuckle/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-01-09T09:35:34Z"
+      },
+      {
+        "id": "Umbrella_RankedTandem_Reload",
+        "name": "Fame 'Brella Reloaded",
+        "description": "Take it again, from the top.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "common",
+          "displayValue": "Common",
+          "backendValue": "EFortRarity::Common"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "1",
+          "text": "Introduced in Chapter 7, Season 1.",
+          "backendValue": 39
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/umbrella_rankedtandem_reload/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/umbrella_rankedtandem_reload/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/umbrella_rankedtandem_reload/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Default",
+                "image": "https://fortnite-api.com/images/cosmetics/br/umbrella_rankedtandem_reload/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Glowing",
+                "image": "https://fortnite-api.com/images/cosmetics/br/umbrella_rankedtandem_reload/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "searchTags": [
+          "Umbrella"
+        ],
+        "added": "2025-11-29T20:57:37Z"
+      },
+      {
+        "id": "Umbrella_Season_BR43_Victory",
+        "name": "Crow's Nest Cascade",
+        "description": "From high atop the world.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "4",
+          "text": "Introduced in Chapter 7, Season 4.",
+          "backendValue": 42
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/umbrella_season_br43_victory/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/umbrella_season_br43_victory/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/umbrella_season_br43_victory/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Mesh",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Stage1",
+                "name": "Crow's Nest Cascade",
+                "image": "https://fortnite-api.com/images/cosmetics/br/umbrella_season_br43_victory/variants/mesh/stage1.png"
+              },
+              {
+                "tag": "Stage2",
+                "name": "Wheel Wafter",
+                "image": "https://fortnite-api.com/images/cosmetics/br/umbrella_season_br43_victory/variants/mesh/stage2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-11-01T23:10:43Z"
+      },
+      {
+        "id": "Glider_BlockStack",
+        "name": "Blocky Dropper",
+        "description": "A little piece of home...",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Build-A-Ville",
+          "text": "Part of the Build-A-Ville set.",
+          "backendValue": "PartyDisk"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "4",
+          "text": "Introduced in Chapter 7, Season 4.",
+          "backendValue": 42
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_blockstack/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_blockstack/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_blockstack/featured.png"
+        },
+        "added": "2026-08-21T15:01:57Z"
+      },
+      {
+        "id": "Glider_TallChore",
+        "name": "Sword Soarer",
+        "description": "Ride the instrument of your undoing.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "epic",
+          "displayValue": "Epic",
+          "backendValue": "EFortRarity::Epic"
+        },
+        "set": {
+          "value": "Devouring Spirit",
+          "text": "Part of the Devouring Spirit set.",
+          "backendValue": "MouseParty"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "3",
+          "text": "Introduced in Chapter 7, Season 3.",
+          "backendValue": 41
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_tallchore/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_tallchore/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_tallchore/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Styles",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Sword Soarer",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_tallchore/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Darksword Soarer",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_tallchore/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-06-25T12:03:20Z"
+      },
+      {
+        "id": "Glider_MincePounce",
+        "name": "Cosmic Voyager",
+        "description": "Powered by cubic darkmatter.",
+        "type": {
+          "value": "glider",
+          "displayValue": "Glider",
+          "backendValue": "AthenaGlider"
+        },
+        "rarity": {
+          "value": "rare",
+          "displayValue": "Rare",
+          "backendValue": "EFortRarity::Rare"
+        },
+        "set": {
+          "value": "Void Visionary",
+          "text": "Part of the Void Visionary set.",
+          "backendValue": "EmptyEye"
+        },
+        "introduction": {
+          "chapter": "7",
+          "season": "1",
+          "text": "Introduced in Chapter 7, Season 1.",
+          "backendValue": 39
+        },
+        "images": {
+          "smallIcon": "https://fortnite-api.com/images/cosmetics/br/glider_mincepounce/smallicon.png",
+          "icon": "https://fortnite-api.com/images/cosmetics/br/glider_mincepounce/icon.png",
+          "featured": "https://fortnite-api.com/images/cosmetics/br/glider_mincepounce/featured.png"
+        },
+        "variants": [
+          {
+            "channel": "Particle",
+            "type": "Style",
+            "options": [
+              {
+                "tag": "Particle1",
+                "name": "Cosmic Voyager",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_mincepounce/variants/particle/particle1.png"
+              },
+              {
+                "tag": "Particle2",
+                "name": "Cyberlight Voyager",
+                "image": "https://fortnite-api.com/images/cosmetics/br/glider_mincepounce/variants/particle/particle2.png"
+              }
+            ]
+          }
+        ],
+        "added": "2026-01-09T09:35:34Z"
+      }
+    ]
+  }
+}
